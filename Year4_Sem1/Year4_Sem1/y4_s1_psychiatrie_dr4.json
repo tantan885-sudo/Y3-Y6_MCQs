@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1,
+    "question": "The WHO estimation of people suffer of mental health problem during their life is:",
+    "options": [
+      "A bout 10% of population",
+      "A bout 25% of population",
+      "A bout 35% of population",
+      "A bout 45% of population"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "The WHO reported that every year the mentally illnesses are diagnosed is:",
+    "options": [
+      "A bout 10% of population",
+      "A bout 25% of population",
+      "A bout 35% of population",
+      "A bout 45% of population"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "The WHO reported that mental illness among total disability is:",
+    "options": [
+      "More than two fifths",
+      "More than one third",
+      "More than one fourth",
+      "More than two third"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "WHO definition of health is the most probably understandable:",
+    "options": [
+      "Absence of disease or infirmity",
+      "Good communication with others",
+      "Psychological and physical well-being",
+      "Social well-being."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "Definition of mental health is the most probably understandable:",
+    "options": [
+      "Adaptation in one part of life",
+      "Ability to enjoy some activities",
+      "Balance life activities",
+      "Cope some stressful lives."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "The feeling bad and worse is:",
+    "options": [
+      "Mental disorders",
+      "Mentally illness",
+      "Mental health problem",
+      "Mental disability"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "The mental health illness can mostly affect person:",
+    "options": [
+      "Feeling, communication and making decision",
+      "Feeling, doing things and communication",
+      "Feeling, communication and sleeping",
+      "Feeling, communication and job"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "The people with mental health problem is",
+    "options": [
+      "A sign of weakness",
+      "Difficulty to recover",
+      "Not a sign of weakness",
+      "Difficulty to rehabilitate"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "To diagnose a mental health disorders, doctors will base on:",
+    "options": [
+      "The main one or two symptoms.",
+      "The groupings of certain symptoms",
+      "The only child mental development",
+      "The only patient communication"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "The insufficient sleep related to mental health problem can be:",
+    "options": [
+      "Poor organizational skills",
+      "An increase motivation",
+      "An increase attention",
+      "Better frustrated"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "The comprehensive symptoms of PTSD is:",
+    "options": [
+      "Worry over many different life events",
+      "Reliving a catastrophic event",
+      "Flight of ideas",
+      "Visual hallucination"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "What is the anxiety symptom which is defined as an “irrational fear”?",
+    "options": [
+      "Panic attack",
+      "Phobia",
+      "Compulsion",
+      "Obsession"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "Person who is always acting such light switches and locks doors at least 3-4 times/ day. What is the suitable symptom for this person:",
+    "options": [
+      "Panic attacks",
+      "Fear of crows’ situation",
+      "Bad dream, night mare",
+      "Obsession/ compulsion"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "What is the anxiety symptom which is defined as a state of extreme fear and can’t control?",
+    "options": [
+      "Panic attacks",
+      "Fear of crow’s place",
+      "Obsession/ compulsion",
+      "Night mare"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 15,
+    "question": "An anxiety disorder is:",
+    "options": [
+      "An emotional state of panic attacks",
+      "An emotional state of excessive checking",
+      "An emotional state of excessive worried",
+      "An emotional state of disordered thinking"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 16,
+    "question": "Specific phobia can be defined as:",
+    "options": [
+      "An abnormal sensitivity to light",
+      "A persistent fear of social situation",
+      "A persistent fear of being alone",
+      "A persistent fear of a specific situation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 17,
+    "question": "Which of the following physical symptom is mostly associated with panic attacks?",
+    "options": [
+      "Sweating",
+      "Cold extremities",
+      "Hyperventilation",
+      "Trembling"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "In Panic disorder anxiety sensitive refer to:",
+    "options": [
+      "Anxiety may lead to depression",
+      "Anxiety symptoms may predict self-harm",
+      "Feeling anxious leads to negative events",
+      "Anxiety may relate to the previous experience"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Chronic worrying is the main symptoms that may also accompanied by physical symptom:",
+    "options": [
+      "Headache and nausea",
+      "Daze feeling",
+      "Hopelessness",
+      "Fear of being kills"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "The main symptom of the obsessive disorders is:",
+    "options": [
+      "Repeated checking the door before leave home",
+      "Repeated washing hand before having meals",
+      "Being bathing for more than 1 hour",
+      "Being recurrently thinking of doing 1 thing"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 21,
+    "question": "Which is the main symptoms of PTSD should be considered:",
+    "options": [
+      "Startle",
+      "Anxiety",
+      "Depression",
+      "Fearful"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 22,
+    "question": "Which is the main symptoms of agoraphobia should be considered:",
+    "options": [
+      "Startle",
+      "Re-experiencing",
+      "Avoidance",
+      "Fearful"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 23,
+    "question": "Which is the main symptoms of social phobia should be considered:",
+    "options": [
+      "Hyperarousal",
+      "Re-experiencing",
+      "Being talk in grows",
+      "Fearful situation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 24,
+    "question": "One of the anxiety symptom which is related to sleep problem should be considered:",
+    "options": [
+      "Insomnia",
+      "Sleeplessness",
+      "Sleep apnea",
+      "Sleep disturbance"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 25,
+    "question": "One characteristic of sweating in anxiety disorders is:",
+    "options": [
+      "Cold sweats",
+      "Hot sweats",
+      "Workout sweats",
+      "Hard work sweats"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 26,
+    "question": "Panic attack is the psychological symptom which synonym to:",
+    "options": [
+      "Fear attack",
+      "Anxiety attack",
+      "Shock horror",
+      "Shock syndrome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "Catastrophic thinking is common to several anxiety disorders. The term describes:",
+    "options": [
+      "Focus on negative events",
+      "Taking thing very personal",
+      "All experiences as negative",
+      "Worrying that the worst will happen"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 28,
+    "question": "The one symptom of PTSD is the most consideration.",
+    "options": [
+      "Worry over many different life event",
+      "Flight of idea/ talkative",
+      "Hallucination/delusion",
+      "Reviving a catastrophic event"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "The event is may lead the Traumatic Stress Disorders. Answer which is the best.",
+    "options": [
+      "Easy to get startle",
+      "Easy to get angry",
+      "Easy to get fearful",
+      "Easy to cry"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 30,
+    "question": "A 40-year-old woman comes with depression. select the best answer A patient expresses anger about a doctor, which statements ould be the most appropriate response ?",
+    "options": [
+      "Why are you angry at this point.",
+      "Please calm down. I will help you.",
+      "What concerns about your treatment.",
+      "Why you behave like this."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 31,
+    "question": "A 40-year-old woman comes with depression. select the best answer How should doctor respond to patients who chronically miss appointments?",
+    "options": [
+      "Refer the patient to another doctor.",
+      "Why you always missed appointment.",
+      "Speak about the missed appointments.",
+      "Punish the patient by stopping treatment."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 32,
+    "question": "A 40-year-old woman comes with depression. select the best answer When communicating with a patient about suicide, which is the best challenge?",
+    "options": [
+      "Death is no born in next life.",
+      "Death is expected soon.",
+      "Start to think about end of life.",
+      "How someone will die."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 33,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “watching for signs of danger”?",
+    "options": [
+      "Fearful without any reason",
+      "Concerning of daily life",
+      "Worried about bad event happen",
+      "Excessive worry which is unable to cope."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 34,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “Feeling of apprehension or dread”?",
+    "options": [
+      "Fearful without any reason",
+      "Concerning of daily life",
+      "Worried about bad event happen",
+      "Excessive worry which is unable to cope."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 35,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “Feeling tense and Jumpy”?",
+    "options": [
+      "Fearful without any reason",
+      "Increase of startle sensation",
+      "Fear of dying in crows.",
+      "Unable to cope during a queue."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 36,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “shortness of breath”?",
+    "options": [
+      "Breath out difficulty",
+      "Breath in difficulty",
+      "Breath relaxation.",
+      "Breath as dyspnea."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 37,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “tremors and twitches”?",
+    "options": [
+      "Feeling of chill",
+      "Feeling hot in body",
+      "Feeling of lacking energy",
+      "Feeling of uncomforted."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 38,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “choking sensation”?",
+    "options": [
+      "Feeling of chill",
+      "Feeling hot in body",
+      "Feeling of lacking energy",
+      "Feeling trouble breathing."
+    ],
+    "correctAnswerIndex": 3
+  }
+]
