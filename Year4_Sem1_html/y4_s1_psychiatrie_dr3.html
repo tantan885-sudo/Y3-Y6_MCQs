@@ -300,7 +300,18 @@ function startBookmarkSession(){
   const saved=getBookmarks();
   if(!saved.length)return;
   currentMode='bookmarks';
-  initQueue(saved.map(b=>({...b,bookmarkKey:b.key,isFirstTry:true})));
+  initQueue(saved.map(b=>{
+    const original=myQuestions.find(q=>b.id!=null&&String(q.id)===String(b.id))
+      ||myQuestions.find(q=>bookmarkKey(q)===b.key)
+      ||myQuestions.find(q=>JSON.stringify([q.case||'',q.question,q.options])===JSON.stringify([b.case||'',b.question,b.options]));
+    return {...(original||{}),...b,
+      id:b.id??original?.id,
+      caseImage:b.caseImage||original?.caseImage||null,
+      questionImage:b.questionImage||original?.questionImage||null,
+      explanationImage:b.explanationImage||original?.explanationImage||null,
+      bookmarkKey:b.key,isFirstTry:true
+    };
+  }));
 }
 
 function renderCard(){
@@ -378,7 +389,7 @@ function toggleBookmark(){
   const q=answeredQuestion,key=bookmarkKey(q);
   let saved=getBookmarks();
   if(saved.some(b=>b.key===key))saved=saved.filter(b=>b.key!==key);
-  else saved.push({key,source:TEST_ID,case:q.case||null,question:q.question,options:q.options,correctAnswerIndex:q.correctAnswerIndex,explanation:q.explanation||''});
+  else saved.push({key,source:TEST_ID,id:q.id,case:q.case||null,caseImage:q.caseImage||null,question:q.question,questionImage:q.questionImage||null,options:q.options,correctAnswerIndex:q.correctAnswerIndex,explanation:q.explanation||'',explanationImage:q.explanationImage||null});
   store(BOOKMARKS_KEY,JSON.stringify(saved));
   updateBookmarkButton(q);updateBookmarkStats();
 }
