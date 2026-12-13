@@ -1,0 +1,2070 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following psychologists developed a theory of psychosocial development that comprise in eight stages from infancy to adulthood?",
+    "options": [
+      "Jean Piaget",
+      "Erik Erikson",
+      "Sigmund Freud",
+      "Lawrence Kohlberg",
+      "Carol Gilligan"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "What is the correct order of cognitive development in Jean Piaget theory?",
+    "options": [
+      "Sensorimotor, Concrete Operations, Pre-Operations, Formal Operations",
+      "Concrete Operations, Formal Operations, Sensorimotor, Pre-Operations",
+      "Sensorimotor, Pre-Operations, Concrete Operations, Formal Operations",
+      "Pre-Operations, Sensorimotor, Concrete Operations, Formal Operations",
+      "Sensorimotor, Pre-Operations, Operation, Concrete Operations, Formal Operations"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "According to Piaget, children in the preoperational stage have difficulty taking the perspective of another person. This is known as:",
+    "options": [
+      "Conservation",
+      "Egocentrism",
+      "Assimilation",
+      "Accommodation",
+      "Reversibility"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "The stage of Piaget's Cognitive Development theory characterized by the development of logical operations and conservation, where thinking is tied to real events and object.",
+    "options": [
+      "Sensorimotor",
+      "Operational",
+      "Pre-operations",
+      "Formal Operations",
+      "Concrete Operations"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "The stage of Piaget's Cognitive Development theory characterized by abstract systems of thought that allows learners to use logic, scientific reasoning and proportional reasoning.",
+    "options": [
+      "Formal Operations",
+      "Concrete Operations",
+      "Operational",
+      "Sensorimotor",
+      "Pre-operations"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Sensorimotor stage of Cognitive development start at the ages:",
+    "options": [
+      "2 – 7 years",
+      "Birth – 2 years",
+      "7 – 11 years",
+      "18 - Adult",
+      "11 - 18"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "For Cognitive development theory, the ability to search for a hidden object in diverse situations in sensorimotor stage, refer to:",
+    "options": [
+      "The object permanent",
+      "Egocentrism",
+      "Conservation",
+      "Seriation",
+      "Classification"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "For Cognitive development theory, the language and pretend to play start to develop in:",
+    "options": [
+      "Sensory motor stage",
+      "Pre operational stage",
+      "Concrete operational stage",
+      "Formal operational stage"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Characteristic of Preoperational stage of Cognitive development:",
+    "options": [
+      "Symbolic representation for events, places and people",
+      "Understand and organize the world through sensory information",
+      "Ability to search for a hidden object in diverse situations",
+      "Identify the further general knowledge"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "In concrete operational stage of Jean Piaget, the ability to group object into hierarchies of classes and subclasses refer to:",
+    "options": [
+      "Decentration",
+      "Reversibility",
+      "Classification",
+      "Seriation",
+      "Assimilation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "In Cognitive developmental theory, the ability to focus on several aspect of a problem at once and its related, refer to:",
+    "options": [
+      "Assimilation",
+      "Reversibility",
+      "Decentration",
+      "Seriation",
+      "Classification"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "Dany's mother has two crackers, both of equal size. She breaks one of the crackers up into four pieces. Dany says she wants the one with the most and immediately chooses the four pieces, even though the two amounts are equal. Dany's choice illustrates Piaget's concept of:",
+    "options": [
+      "Accomodation",
+      "Conservation",
+      "False believe",
+      "Egocentrism",
+      "Assimilation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "The ability to think abstractly and systematically solve problems emerges during the:",
+    "options": [
+      "Concrete operation stage",
+      "Sensorimotor stage",
+      "Formal operational stage",
+      "Preoperational stage",
+      "Operational"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 14,
+    "question": "Which of the following best describes the concrete operational period?",
+    "options": [
+      "Abstract thinking develops",
+      "There is no \"thinking\" in the abstract sense",
+      "Ability to solve logical problem",
+      "Imagination of self",
+      "Superego develops"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "Eric Erickson characterizes development as a series of what?",
+    "options": [
+      "Psychosexual stages",
+      "Psychosocial stages",
+      "Socio-phallic stages",
+      "Psycho-moral stages",
+      "Ethical stages"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 16,
+    "question": "What psychosocial crisis results in either a feeling of self-will or giving-up?",
+    "options": [
+      "Trust Vs. Mistrust",
+      "Autonomy Vs. Shame and doubt",
+      "Intimacy Vs. Isolation",
+      "Generality Vs. Stagnation",
+      "Industry Vs. Inferiority"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "The psychosocial crisis of early childhood is:",
+    "options": [
+      "Trust Vs. Mistrust",
+      "Intimacy Vs. Isolation",
+      "Industry Vs. Inferiority",
+      "Compromise vs. Cooperation",
+      "Secure Vs. Unsecure"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 18,
+    "question": "In Erickson theory, the psychological crisis related to the purpose of life develop in:",
+    "options": [
+      "Intimacy Vs. Isolation",
+      "Industry Vs. Inferiority",
+      "Compromise vs. Cooperation",
+      "Initiative Vs. Guilt",
+      "Autonomy Vs. Shame and doubt"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "In the stage \"Industry Vs. Inferiority\", of psychosocial development, the individual start to develop:",
+    "options": [
+      "Attachment",
+      "Autonomy",
+      "Self-image",
+      "Self-esteem",
+      "Self-efficacy"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 20,
+    "question": "Sambath spends most of his time in his retirement home and likes to visit his doctor once a month. She never wants to go out and get involved.",
+    "options": [
+      "Integrity Vs. Despair",
+      "Compromise vs. Cooperation",
+      "Generality Vs. Stagnation",
+      "Identity Vs. Role Confusion",
+      "Intimacy Vs. Isolation"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 21,
+    "question": "Bora and Bopha just got married and moved out of their houses with their parents and started living together.",
+    "options": [
+      "Generality Vs. Stagnation",
+      "Identity Vs. Role Confusion",
+      "Intimacy Vs. Isolation",
+      "Integrity Vs. Despair",
+      "Secure Vs. Unsecure"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 22,
+    "question": "Bony tried to feed himself while hanging out with his parent even he cannot hold the spoon correctly and the food is out of his mouth.",
+    "options": [
+      "Trust Vs. Mistrust",
+      "Identity Vs. Role Confusion",
+      "Compromise vs. Cooperation",
+      "Generality Vs. Stagnation",
+      "Autonomy Vs. Shame and doubt"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 23,
+    "question": "Robert wants to graduate from high school but has no plans for post secondary. He spends all his time playing video games instead of contacting with his family and friends.",
+    "options": [
+      "Identity Vs. Role Confusion",
+      "Intimacy Vs. Isolation",
+      "Compromise vs. Cooperation",
+      "Generality Vs. Stagnation",
+      "Integrity Vs. Despair"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 24,
+    "question": "The term \"Attachment\" consider to develop in the stage:",
+    "options": [
+      "Identity Vs. Role Confusion",
+      "Trust Vs. Mistrust",
+      "Integrity Vs. Despair",
+      "Generality Vs. Stagnation",
+      "Autonomy Vs. Shame and doubt"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 25,
+    "question": "In stage \"Identity vs. Role confusion\" of Psychosocial development, the individual possibly develop:",
+    "options": [
+      "Hope",
+      "Will",
+      "Purpose",
+      "Fidelity",
+      "Love"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 26,
+    "question": "\"Identity Vs. Role Confusion\" stage of Psychosocial development, the ages possibly start from:",
+    "options": [
+      "3 - 6 years",
+      "6 - 12 years",
+      "12 - 18 years",
+      "18 - 25",
+      "Late adulthood"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 27,
+    "question": "In stage \"Autonomy Vs. Shame & doubt\", of Psychosocial development, the individual possibly develop:",
+    "options": [
+      "Will",
+      "Purpose",
+      "Self-esteem",
+      "Trust",
+      "Care"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 28,
+    "question": "In Piaget theory, the hypothetical-deductive reasoning is logical thinking of individual in:",
+    "options": [
+      "Operational stage",
+      "Concrete operational stage",
+      "Formal operational stage",
+      "Conservative stage",
+      "Super-ego form"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 29,
+    "question": "In Cognitive developmental theory, the ability to order items along a quantitative dimension, such as length or weight, refer to:",
+    "options": [
+      "Reversibility",
+      "Assimilation",
+      "Decentration",
+      "Seriation",
+      "Classification"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "In Cognitive developmental theory, the ability to mentally go through a series of steps in a problem and then reverse the direction, returning to the starting point; refer to:",
+    "options": [
+      "Reversibility",
+      "Classification",
+      "Assimilation",
+      "Decentration",
+      "Seriation"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 31,
+    "question": "He said that the individual is driven by the \"pleasure principle\".",
+    "options": [
+      "Sigmund Freud",
+      "Eric Erickson",
+      "Jean Piaget",
+      "Skinner",
+      "Lawrence Kohlberg"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 32,
+    "question": "According to Freud, the unconscious love and sexual desire of male children for their mother is called:",
+    "options": [
+      "Psychosexual theory",
+      "Electra complex",
+      "Oedipus complex",
+      "Pleasure principle",
+      "Psychological conflict"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 33,
+    "question": "If a child sucks his thumb which of Freud's psychosexual stages is he stuck in?",
+    "options": [
+      "Anal stage",
+      "Latency stage",
+      "Phallic stage",
+      "Oral Stage",
+      "Genital stage"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 34,
+    "question": "This stage of development usually occurs at the age of 1-3, the Ego starts to develop and the ID is somewhat controlled",
+    "options": [
+      "Oral",
+      "Phallic",
+      "Latency",
+      "Anal",
+      "Genital"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 35,
+    "question": "Which of the Freud's three main structures of personality is described to be \"unconscious\" and \"pleasure seeking\"?",
+    "options": [
+      "Superego",
+      "Id",
+      "Projection",
+      "Ego",
+      "Subliminal perception"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 36,
+    "question": "What is not a Freudian stage of development?",
+    "options": [
+      "Latency",
+      "Oral",
+      "Repression",
+      "Genital",
+      "Phallic"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 37,
+    "question": "According to Freud, which stage of development related to the fact that potty-training is important getting the pleasure?",
+    "options": [
+      "Anal",
+      "Oral",
+      "Latency",
+      "Phallic",
+      "Genital"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 38,
+    "question": "Describes as the final stage of human psychosexual development. According to Freud's theory, this stage begins at puberty and constitutes mature adult sexuality.",
+    "options": [
+      "Anal stage",
+      "Latency stage",
+      "Genital stage",
+      "Phallic stage",
+      "Puberty stage"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 39,
+    "question": "Psychosexual development that occurs between the ages of 3 and 6. The source of pleasure at this stage is the genitals.",
+    "options": [
+      "Phallic stage",
+      "Genital period",
+      "Puberty period",
+      "Latency period",
+      "Anal stage"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 40,
+    "question": "By the division stage of Freud, the age's group of Anal stage start from:",
+    "options": [
+      "Birth to 2.5 years",
+      "1 Year to 2.5 years",
+      "Birth to 1 year",
+      "2 years to 4 years",
+      "6 years to 12 years"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 41,
+    "question": "__________________ refers to global evaluations of the self.",
+    "options": [
+      "Self-esteem",
+      "Self-perception",
+      "Self-concept",
+      "Self-efficacy",
+      "Super-Ego"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "Children in the middle and late childhood period of development are also in which Erickson's psychosocial stages?",
+    "options": [
+      "Trust Vs. Mistrust",
+      "Autonomy Vs. Shame and doubt",
+      "Initiative Vs Guilt",
+      "Industry Vs. Inferiority",
+      "Intimacy Vs. Isolation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 43,
+    "question": "Carol Gilligan (1996) has found that as girls reach adolescence they:",
+    "options": [
+      "Become increasingly moral",
+      "Adopt a justice perspective of morality",
+      "Increasingly silence their \"distinctive voice\"",
+      "Become more outspoken about their inner feeling",
+      "Understanding more about their self"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 44,
+    "question": "A child in the formal operational thought stage of cognitive development is MOST likely to engage in which of the following activities?",
+    "options": [
+      "Using building block to determine how houses are constructed",
+      "Writing a story about a clown who wants to leave the circus",
+      "Drawing pictures of a family using stick figures",
+      "Writing an essay about patriotism",
+      "Writing a novel related to the dream"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 45,
+    "question": "Which statement best reflects Erik Erickson's belief about the relation between culture and identity development?",
+    "options": [
+      "Culture plays a critical role in identity development",
+      "In some individuals, culture factors may a role in identity development",
+      "For all individuals, culture factors play a minor role in identity development",
+      "Cultural factor have no influence on identity development",
+      "There have no association between the culture and identity development"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 46,
+    "question": "The empty nest syndrome predicts that parents experience decreased marital satisfaction when the children leave home. Research has found that:",
+    "options": [
+      "Marital satisfaction does, in fact, decrease.",
+      "Marital satisfaction actually increase",
+      "Conflict between parent and their children decrease.",
+      "Conflict between parents and their children increases",
+      "There has no association between marital satisfaction and conflict."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 47,
+    "question": "លំនាំជីវ ចិត្ត សង្គម គឺ",
+    "options": [
+      "គំរូទូទៅមួយ ឬជាការសន្មត់ ដែលក្នុងនោះមានកត្តាជីវសាស្ត្រ និងកត្តាចិត្តសាស្ត្រ",
+      "គំរូទូទៅមួយ ឬជាការសន្មត់ ដែលក្នុងនោះមានកត្តាសង្គមសាស្ត្រ និង កត្តាចិត្ត សាស្ត្រ",
+      "គំរូទូទៅមួយ ឬជាការសន្មត់ ដែលក្នុងនោះមានកត្តាជីវសាស្ត្រ និងកត្តាសង្គម សាស្ត្រ",
+      "គំរូទូទៅមួយ ឬជាការសន្មត់ ដែលក្នុងនោះមានកត្តាជីវសាស្ត្រ កត្តាចិត្តសាស្ត្រ និងកត្តាសង្គមសាស្ត្រ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 48,
+    "question": "លំនាំជីវ ចិត្ត សង្គម ត្រូវបានកំណត់ជាទ្រឹស្តីដោយអ្នកឯកទេសវិកលវិទ្យាឈ្មោះ",
+    "options": [
+      "ERIC ERIKSON",
+      "GEORGE L. ENGEL",
+      "JEAN PIAGET",
+      "SIGMUND FREUD"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 49,
+    "question": "Neurotransmitter មានតួនាទី",
+    "options": [
+      "ជាអ្នកសម្របសម្រួល",
+      "ជាអ្នកជួសជុលភាពខូចខាតរបស់ខួរក្បាល",
+      "ជាសារធាតុចិញ្ចឹមខួរក្បាល",
+      "ជាអ្នកបញ្ជូន Signals ពីកោសិកាមួយទៅកោសិកាមួយទៀត"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 50,
+    "question": "ក្នុងជំងឺថប់អារម្មណ៍ Neurotransmitters ដើរតួសំខាន់មានចំនួន",
+    "options": [
+      "១",
+      "២",
+      "៣",
+      "៤"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 51,
+    "question": "ក្នុងជំងឺថប់អារម្មណ៍ Neurotransmitters ដើរតួសំខាន់មាន",
+    "options": [
+      "Norepinephrine and Serotonine",
+      "Norepinephrine Serotonine Dopamine and Gamma-aminobutyric",
+      "Dopamine and GABA",
+      "Norepinephrine Serotonine and GABA"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 52,
+    "question": "ភាពមិនធម្មតានៃផ្លូវចិត្តត្រូវបានបញ្ចូលក្នុងជំងឺផ្លូវចិត្តដោយលោក",
+    "options": [
+      "ERIC ERIKSON",
+      "GEORGE L. ENGEL",
+      "SIGMUND FREUD",
+      "JEAN PIAGET"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 53,
+    "question": "លំនាំចិត្តសាស្ត្រ មានទំនាក់ទំនងនឹង",
+    "options": [
+      "អារម្មណ៍ និងការគិត",
+      "អារម្មណ៍ ការគិត និងឥរិយាបថ",
+      "អារម្មណ៍ និង ឥរិយាបថ",
+      "ការគិត និង ឥរិយាបថ"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 54,
+    "question": "សមាសភាពនៃលំនាំចិត្តសាស្ត្រ ជាការស្វែងយល់ពីមូលហេតុដែលបង្កឲ្យមានបញ្ហាផ្លូវចិត្ត",
+    "options": [
+      "Lack of self-control",
+      "Lack of self-control and Emotional turmoil",
+      "Negative thinking",
+      "Lack of self-control, Emotional turmoil and Negative thinking"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 55,
+    "question": "កត្តាសង្គមដែលមានឥទ្ធិពលលើសុខភាព",
+    "options": [
+      "ស្ថានភាពសេដ្ឋកិច្ចសង្គម វប្បធម៌ ភាពក្រីក្រ វិទ្យាសាស្ត្រ និងសាសនា",
+      "ស្ថានភាពសេដ្ឋកិច្ចសង្គម វប្បធម៌ និងភាពក្រីក្រ",
+      "ស្ថានភាពសេដ្ឋកិច្ចសង្គម វប្បធម៌ និងសាសនា",
+      "វប្បធម៌ ភាពក្រីក្រ វិទ្យាសាស្ត្រ និងសាសនា"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 56,
+    "question": "គ្រូពេទ្យចាំបាច់យល់ឲ្យច្បាស់ពីទំនាក់ទំនងជីវ ចិត្ត និងសង្គមសាស្ត្រក្នុងប្រវត្តិជំងឺ ដើម្បី",
+    "options": [
+      "ទទួលបានការព្យាបាលដែលមានប្រសិទ្ធភាពល្អ",
+      "បង្កើតទំនាក់ទំនងល្អជាមួយអ្នកជំងឺ",
+      "ពង្រីកចំណេះដឹងបន្ថែម",
+      "ជាបទពិសោធន៍បន្ថែម"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 57,
+    "question": "ដើម្បីស្វែងយល់ និងវាយតម្លៃឲ្យបានល្អនូវកត្តាចិត្តសាស្ត្រ និងសង្គមសាស្ត្ររបស់អ្នកជំងឺ",
+    "options": [
+      "គ្រូពេទ្យត្រូវសួរនាំអ្នកជំងឺឲ្យបានច្បាស់",
+      "គ្រូពេទ្យត្រូវរាក់ទាក់ជាមួយអ្នកជំងឺ",
+      "គ្រូពេទ្យត្រូវបង្កើតទំនាក់ទំនងល្អជាមួយអ្នកជំងឺ",
+      "គ្រូពេទ្យត្រូវស្តាប់អ្នកជំងឺនិយាយរៀបរាប់តែម្យ៉ាង"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 58,
+    "question": "ដើម្បីយល់អំពីអ្នកជំងឺអោយបានស៊ីជម្រៅ យើងត្រូវសិក្សាលើកត្តាអ្វីខ្លះ?",
+    "options": [
+      "កត្តាសង្គមសាស្ត្រ",
+      "កត្តាចិត្តសាស្ត្រ",
+      "កត្តាជីវសាស្ត្រ",
+      "កត្តាទាំង៣"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 59,
+    "question": "ក្នុងជីវិតរស់នៅប្រចាំថ្ងៃ មនុស្សម្នាក់ៗ",
+    "options": [
+      "អាចមានបញ្ហាផ្លូវចិត្តដូចគ្នា",
+      "មិនអាចមានបញ្ហាផ្លូវចិត្តទេ",
+      "អាចមានខ្លះ និងមិនមានខ្លះ",
+      "មិនមានចម្លើយ"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 60,
+    "question": "តាមរយៈលំនាំជីវ ចិត្ត និងសង្គមសាស្ត្របានបញ្ជាក់ថា សកម្មភាពនៃរាងកាយអាចមានឥទ្ធិពលទៅលើចិត្ត",
+    "options": [
+      "ប៉ុន្តែសកម្មភាពនៃរាងកាយមិនអាចមានឥទ្ធិពលទៅលើរាងកាយទេ",
+      "ហើយសកម្មភាពនៃចិត្តក៏មានឥទ្ធិពលទៅលើរាងកាយដែរ",
+      "ហើយសកម្មភាពនៃចិត្តមិនអាចមានឥទ្ធិពលទៅលើរាងកាយ ប៉ុន្តែសកម្មភាពទាំង២ មានអន្តរកម្មនឹងគ្នា",
+      "សកម្មភាពទាំង២ មិនអាចមានអន្តរកម្មរវាងគ្នាឡើយ"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 61,
+    "question": "កត្តាជីវ ចិត្ត និងសង្គមសាស្ត្រ ក៏ជាបរិបទមួយសម្រាប់មនុស្សទូទៅ ក្នុងនោះមានការផ្សារភ្ជាប់គ្នារវាង",
+    "options": [
+      "ចិត្ត និងសង្គម",
+      "កាយ និងសង្គម",
+      "ចិត្ត និងកាយ (mind-body)",
+      "មិនមានចម្លើយ"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 62,
+    "question": "ធាតុផ្សំជីវសាស្ត្រនៃលំនាំជីវ ចិត្ត និងសង្គមសាស្ត្រ ជាការស្វែងយល់អំពី",
+    "options": [
+      "ជំងឺរាងកាយ",
+      "ជំងឺផ្លូវចិត្ត និងផ្លូវកាយ",
+      "មូលហេតុដើមនៃជំងឺលើមុខងាររបស់រាងកាយ",
+      "ចម្លើយទាំង៣"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 63,
+    "question": "ជំងឺដែលទាក់ទងនឹងកត្តាហ្សេនេទិច ត្រូវបានបកស្រាយក្នុងលំនាំណាមួយ?",
+    "options": [
+      "លំនាំជីវសាស្ត្រ",
+      "លំនាំសង្គមសាស្ត្រ",
+      "លំនាំចិត្តសាស្ត្រ",
+      "លំនាំទាំង៣"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 64,
+    "question": "ចំណាត់ថ្នាក់នៃជំងឺរាងកាយ ត្រូវផ្អែកលើ",
+    "options": [
+      "ការពិនិត្យ",
+      "ការសង្កេត",
+      "ការវាស់ស្ទង់",
+      "ចម្លើយទាំង៣"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 65,
+    "question": "រោគសញ្ញាដូចជា អារម្មណ៍អស់សង្ឃឹម ឮសំឡេងផ្សេងៗ និយាយម្នាក់ឯង",
+    "options": [
+      "ទាំងនេះជាសញ្ញាផ្លូវចិត្តដែលងាយស្រួលក្នុងការពិនិត្យ",
+      "ទាំងនេះជាសញ្ញាផ្លូវចិត្តដែលពិបាកក្នុងការវាស់ស្ទង់",
+      "ទាំងនេះមិនមែនជារោគសញ្ញាផ្លូវចិត្តទេ",
+      "មិនមានចម្លើយ"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 66,
+    "question": "ការធ្វើចំណាត់ថ្នាក់ជំងឺនីមួយៗ ទាំងជំងឺផ្លូវចិត្ត និងផ្លូវកាយ មានការលំបាក ដូច្នេះគ្រូពេទ្យត្រូវតែធ្វើការវិនិច្ឆ័យដោយផ្អែកលើ",
+    "options": [
+      "ការស្តាប់ការត្អូញត្អែររបស់អ្នកជំងឺ",
+      "ទ្រឹស្តីដែលបានរៀនមកតែម្យ៉ាងប៉ុណ្ណោះ",
+      "ការចំណាំតគ្នា",
+      "មូលដ្ឋានបទពិសោធន៍យ៉ាងទូលំទូលាយ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 67,
+    "question": "លំនាំជីវ ចិត្ត និងសង្គមត្រូវបានកំណត់ឡើងនៅឆ្នាំ",
+    "options": [
+      "១៩៥៧",
+      "១៩៦៧",
+      "១៩៧៧",
+      "១៩៨៧"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 68,
+    "question": "ភាពគ្មានលំនឹងនៃសារធាតុក្នុងខួរក្បាល Neurotransmitters ជាទូទៅត្រូវបានបកស្រាយនៅក្នុងលំនាំមួយណា?",
+    "options": [
+      "លំនាំជីវសាស្ត្រ",
+      "លំនាំចិត្តសាស្ត្រ",
+      "លំនាំសង្គមសាស្ត្រ",
+      "លំនាំជីវ ចិត្ត និងសង្គមសាស្ត្រ"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 69,
+    "question": "តាមរយៈលោក Sigmund Freud ឫសគល់នៃជំងឺផ្លូវចិត្ត គឺជា",
+    "options": [
+      "ជីវសាស្ត្រ",
+      "ចិត្តសាស្ត្រ",
+      "សង្គមសាស្ត្រ",
+      "ចម្លើយទាំង៣"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 70,
+    "question": "បុរសម្នាក់អាយុ៤៧ឆ្នាំ គាត់ជាអ្នកជក់បារី (២កញ្ចប់ក្នុងមួយថ្ងៃ) រយៈពេល៣០ឆ្នាំហើយ ហើយគាត់ត្រូវវះកាត់ Laryngeal Cancer ២-៣ឆ្នាំក្នុងរយៈពេល៥ឆ្នាំកន្លងមកនេះ។ ជីវិតគាត់ត្រូវបានផ្លាស់ប្តូរដូចជា ពិបាកនិយាយ ពិបាកលេបអាហារ ក្អក។ ស្ថានភាពនេះគឺជាបំរែបំរួលកត្តាអ្វី?",
+    "options": [
+      "កត្តាជីវសាស្ត្រ",
+      "កត្តាចិត្តសាស្ត្រ",
+      "កត្តាសង្គមសាស្ត្រ",
+      "ចម្លើយទាំង៣"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 71,
+    "question": "បុរសម្នាក់អាយុ៤៧ឆ្នាំ គាត់ជាអ្នកជក់បារី (២កញ្ចប់ក្នុងមួយថ្ងៃ) រយៈពេល៣០ឆ្នាំហើយ ហើយគាត់ត្រូវវះកាត់ Laryngeal Cancer ២-៣ឆ្នាំក្នុងរយៈពេល៥ឆ្នាំកន្លងមកនេះ។ ស្ថានភាពធ្ងន់ធ្ងររយៈពេល១ឆ្នាំនេះមានដូចជា មិនចង់ធ្វើអ្វី អស់សង្ឃឹម ធ្លាក់ទឹកចិត្ត យំជាញឹកញាប់ គេងមិនលក់ អារម្មណ៍ទុក្ខព្រួយ ចង់ស្លាប់ អារម្មណ៍បន្ទោសខ្លួនឯង។ល។ ស្ថានភាពទាំងនេះ ជាបំរែបំរួលកត្តាអ្វី?",
+    "options": [
+      "កត្តាជីវសាស្ត្រ",
+      "កត្តាចិត្តសាស្ត្រ",
+      "កត្តាសង្គមសាស្ត្រ",
+      "ចម្លើយទាំង៣"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 72,
+    "question": "បុរសម្នាក់អាយុ៤៧ឆ្នាំ គាត់ជាអ្នកជក់បារី (២កញ្ចប់ក្នុងមួយថ្ងៃ) រយៈពេល៣០ឆ្នាំហើយ ហើយគាត់ត្រូវវះកាត់ Laryngeal Cancer ២-៣ឆ្នាំក្នុងរយៈពេល៥ឆ្នាំកន្លងមកនេះ។ ជីវិតរបស់គាត់ត្រូវបានផ្លាស់ប្តូរដូចជា គាត់មិនអាចទៅធ្វើការបាន មិនបានចេញទៅជួបមិត្តភក្តិ ហើយប្រពន្ធកូនរបស់គាត់ត្រូវចេញទៅរកលុយកាក់ដើម្បីទំនុកបំរុងគ្រួសារ ប៉ុន្តែការរកមិនបានគ្រប់គ្រាន់ឡើយ។ ស្ថានភាពនេះ ជាបំរែបំរួលកត្តាអ្វី?",
+    "options": [
+      "កត្តាជីវសាស្ត្រ",
+      "កត្តាចិត្តសាស្ត្រ",
+      "កត្តាសង្គមសាស្ត្រ",
+      "ចម្លើយទាំង៣"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 73,
+    "question": "The definition of Eustess:",
+    "options": [
+      "Is an agent or stimulus that cause stress.",
+      "Is the good stress that motivates you to continue working.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium",
+      "Is when the good stress becomes too much to bear or cope with."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 74,
+    "question": "The definition of Stressor:",
+    "options": [
+      "Is an agent or stimulus that cause stress",
+      "Is the good stress that motivates you to continue working.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium.",
+      "Is when the good stress becomes too much to bear or cope with.",
+      "ALL"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 75,
+    "question": "The definition of Distress:",
+    "options": [
+      "Is an agent or stimulus that causes stress.",
+      "Is the good stress that motivates you to continue working.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium.",
+      "Is when the good stress becomes too much to bear or cope with.",
+      "All"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 76,
+    "question": "The definition of Trauma :",
+    "options": [
+      "Is an agent or stimulus that cause stress.",
+      "Is the good stress that motivates you to continue working.",
+      "Is an emotional response to a terrible event or unpleasant experience that causes someone to have mental problem and often involve a threat to life or safety.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium",
+      "ALL"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 77,
+    "question": "Common internal cause of stress :",
+    "options": [
+      "Chronic worry, Negative self-talk",
+      "Rigid thinking, lack of flexibility",
+      "Frustration, pressure",
+      "Life event",
+      "All above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 78,
+    "question": "ចូរអោយនិយមន័យនៃគ្រួសារតាម U.S. Census Bureau៖",
+    "options": [
+      "គឺជាខ្នាតសង្គម ដែលក្នុងនោះមានមនុស្សប្រុសស្រី រួមទាំងកូនចៅនៅក្នុងបន្ទុកចិញ្ចឹមរបស់គេ។",
+      "គឺជាក្រុមមនុស្សដែលមានវង្សត្រកូលរួមតំណជាមួយគ្នា។",
+      "គឺជាសមាជិកទាំងអស់ ដែលរស់នៅក្នុងលំនៅដ្ឋានរួមគ្នា។",
+      "គឺជាក្រុមមនុស្សពីរឬច្រើននាក់ ដែលជាសាច់សាលោហិត ឬជាប្តីប្រពន្ធ ឬជាអ្នកត្រូវបានគេយកមកចិញ្ចឹម ហើយដែលរស់នៅក្នុងលំនៅដ្ឋានជាមួយគ្នា។",
+      "មនុស្សដែលមានទំនាក់ទំនងជិតស្និទ្ធ ជួយផ្តល់ការគាំទ្រដល់គ្រួសារ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 79,
+    "question": "រោគសញ្ញា Clinical “Red Flags” ចំពោះក្មេង៖",
+    "options": [
+      "ដេកមិនលក់ អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ",
+      "ឈឺក្បាលមិនធម្មតា និងការឈឺចាប់ដែលមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន ត្អូញត្អែរអំពីវិបត្តិផ្លូវរលាយអាហាររ៉ាំរ៉ៃ និងមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន គេងមិនលក់ រពឹសនៅមិនស្ងៀម បញ្ហាអាកប្បកិរិយា លទ្ធផលនៃការសិក្សាមិនបានល្អ។",
+      "នោមយប់ បាយមិនបាន គេងមិនលក់ រពឹសនៅមិនស្ងៀម បញ្ហាអាកប្បកិរិយា អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 80,
+    "question": "នៅក្នុង Healthy Family តើភាគច្រើនពួកគេដោះស្រាយបញ្ហាដោយរបៀបណា?",
+    "options": [
+      "សមាជិករបស់ពួកគេសម្តែងនូវគំនិតជំទាស់ជាចំហ ហើយតែងទទួលបាននូវដំណោះស្រាយយ៉ាងណាម្យ៉ាង",
+      "សមាជិករបស់ពួកគេមិនហ៊ានបញ្ចេញមតិ ទុកអោយមេគ្រួសារជាអ្នកដោះស្រាយ",
+      "ពួកគេមិនអនុញ្ញាតិអោយសមាជិកបញ្ចេញមតិ",
+      "សមាជិកគ្រួសាររបស់ពួកគេពឹងអ្នកដទៃអោយជួយដំណោះស្រាយ",
+      "ខុសទាំងអស់"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 81,
+    "question": "នៅក្នុង Maladaptive Family តើភាគច្រើនពួកគេដោះស្រាយបញ្ហាដោយរបៀបណា?",
+    "options": [
+      "សមាជិករបស់ពួកគេសម្តែងនូវគំនិតជំទាស់ជាចំហ ហើយតែងទទួលបាននូវដំណោះស្រាយយ៉ាងណាម្យ៉ាង",
+      "សមាជិករបស់ពួកគេមិនហ៊ានបញ្ចេញមតិ ទុកអោយមេគ្រួសារជាអ្នកដោះស្រាយ",
+      "ពួកគេមិនអនុញ្ញាតិអោយសមាជិកបញ្ចេញមតិ",
+      "សមាជិកគ្រួសាររបស់ពួកគេពឹងអ្នកដទៃអោយជួយដំណោះស្រាយ",
+      "ពួកគេតែងតែមិនសូវចេះដោះស្រាយ ហើយទទួលបានលទ្ធផលតិចតួច"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 82,
+    "question": "សំណើរណាមួយមិនមែនជារោគសញ្ញា Clinical Red Flags ចំពោះក្មេង៖",
+    "options": [
+      "នោមយប់ (Enuresis)",
+      "រពឹសនៅមិនស្ងៀម (Hyperactivity)",
+      "ការសិក្សាមិនបានល្អ (Poor school performance)",
+      "បញ្ហាអាកប្បកិរិយា",
+      "អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 83,
+    "question": "Definition of stress:",
+    "options": [
+      "Emotional response to a terrible event or unpleasant experience that causes someone to have mental problem and often involve a threat to life or safety.",
+      "A reaction to a stimulus that disturbs our physical or mental equilibrium.",
+      "An agent or stimulus that causes stress.",
+      "Stress that can be a motivation and provides incentive to get the job done",
+      "All"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 84,
+    "question": "តើ Stress មានប៉ុន្មានប្រភេទ (Type of Stress)?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 85,
+    "question": "តើសំណើរខាងក្រោមមួយណាដែលជា Stressor?",
+    "options": [
+      "ប្រឡងធ្លាក់",
+      "លែងលះគ្រួសារ",
+      "បាត់បង់សមាជិកគ្រួសារ",
+      "ជួបបញ្ហាលុយកាស",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 86,
+    "question": "Cause of stress",
+    "options": [
+      "External cause",
+      "Internal cause",
+      "Manmade cause",
+      "External and Internal cause",
+      "All"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 87,
+    "question": "សំណើរខាងក្រោមនេះ តើមួយណាដែលជា Physical symptoms of stress?",
+    "options": [
+      "Nervous habits (e.g. Nail biting, pacing…etc)",
+      "Eating and sleeping change",
+      "Irritability, agitation, inability to relax",
+      "Inability to concentrate",
+      "Chest pain, rapid heartbeat, diarrhea, or constipation"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 88,
+    "question": "សំណើរខាងក្រោមនេះ តើមួយណាដែលជា Emotional symptoms of stress?",
+    "options": [
+      "Nervous habits (e.g. Nail biting, pacing…etc)",
+      "Eating and sleeping change",
+      "Irritability, agitation, inability to relax",
+      "Inability to concentrate",
+      "Chest pain, rapid heartbeat, diarrhea, or constipation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 89,
+    "question": "តើសំណើរខាងក្រោមមួយណាដែលជា Traumatic events?",
+    "options": [
+      "ជួបប្រទះគ្រោះថ្នាក់ចរាចរណ៍",
+      "ជួបប្រទះគ្រោះធម្មជាតិ",
+      "ជនរងគ្រោះនៃការចាប់រំលោភ",
+      "រងអំពើហិង្សា ក្នុងគ្រួសារ",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 90,
+    "question": "Relaxing technique and stress reduction មានអ្វីខ្លះ?",
+    "options": [
+      "Doing exercise",
+      "Breathe relaxation",
+      "Talking about the problems with people who you get trust",
+      "Counseling with a psychiatrist or psychologist",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 91,
+    "question": "រចនាសម្ព័ន្ធគ្រួសារ (Structural Format) រួមមាន៖",
+    "options": [
+      "ឪពុកម្តាយ កូនៗ",
+      "ជីដូនជីតា",
+      "អ៊ុំប្រុស-ស្រី មា មីង បងប្អូន",
+      "កូនចិញ្ចឹម",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 92,
+    "question": "អ្វីទៅជាតួនាទី (Functional Format) របស់គ្រួសារ?",
+    "options": [
+      "ការរាប់បញ្ចូលសមាជិកដែលជាសាច់ឈាម ឬជាអ្នកត្រូវគេយកមកចិញ្ចឹម",
+      "ការមើលថែសមាជិកនៅក្នុងគ្រួសារ",
+      "មនុស្សដែលមានទំនាក់ទំនងជិតស្និទ្ធ ឬជួយផ្តល់ការគាំទ្រដល់គ្រួសារ",
+      "ការផ្តល់ទំនុកបម្រុងដល់សមាជិកគ្រួសារ",
+      "All"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 93,
+    "question": "មុខងារ (Function) របស់ Healthy family មានអ្វីខ្លះ?",
+    "options": [
+      "ផលិតភាព (Productivity)",
+      "ភាពជាអ្នកដឹកនាំ (Leadership pattern)",
+      "ការដោះស្រាយទំនាស់ (Conflict resolutions)",
+      "ភាពច្បាស់លាស់នៃទំនាក់ទំនង (Clarity of communication)",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 94,
+    "question": "ការឲ្យនិយមន័យរបស់គ្រួសារត្រូវពឹងផ្អែកលើលក្ខណៈជាមូលដ្ឋានអ្វីខ្លះ?",
+    "options": [
+      "ទីកន្លែងរស់នៅរបស់គ្រួសារ",
+      "រចនាសម្ព័ន្ធ និងតួនាទីគ្រួសារ",
+      "ចំនួនសមាជិកគ្រួសារ",
+      "របៀបរស់នៅរបស់គ្រួសារ",
+      "វិន័យគ្រួសារ"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 95,
+    "question": "តើវិបត្តិផ្លូវចិត្តរ៉ាំរ៉ៃដែលបណ្តាលមកពីវិបត្តិនៅក្នុងគ្រួសារមានអ្វីខ្លះ?",
+    "options": [
+      "ញៀនស្រា ឬគ្រឿងញៀន",
+      "ការថប់អារម្មណ៍",
+      "ការធ្លាក់ទឹកចិត្ត",
+      "ការធ្វើអត្តឃាត",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 96,
+    "question": "រោគសញ្ញា Clinical Red Flags ចំពោះក្មេង៖",
+    "options": [
+      "ដេកមិនលក់ អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ",
+      "ឈឺក្បាលមិនធម្មតា និងការឈឺចាប់ដែលមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន ត្អូញត្អែរអំពីវិបត្តិផ្លូវរលាយអាហាររ៉ាំរ៉ៃ និងមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន គេងមិនលក់ រពឹសនៅមិនស្ងៀម បញ្ហាអាកប្បកិរិយា លទ្ធផលនៃការសិក្សាមិនបានល្អ។",
+      "ការសិក្សាមិនបានល្អ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 97,
+    "question": "ក្នុងករណីដែលអ្នកជួប និងស្ត្រីម្នាក់ដែលមានវិបត្តិផ្លូវចិត្តធ្ងន់ធ្ងរដែលបណ្តាលមកពីអំពើហិង្សាក្នុងគ្រួសារ តើអ្នកគិតថាស្ត្រីរូបនោះគួរទៅទីណាដែលល្អបំផុត?",
+    "options": [
+      "ប៉ុស្តិ៍ប៉ូលីស",
+      "ជួបគ្រូពេទ្យឯកទេសវិកលវិទ្យា ឬអ្នកមានវិជ្ជាជីវៈសុខភាពផ្លូវចិត្ត",
+      "ប្តឹងទៅតុលាការ",
+      "ទៅរកគ្រូទាយ",
+      "នៅផ្ទះ ហើយពិចារណាកំហុស"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 98,
+    "question": "បកស្រាយគំនូស Gynogram ខាងក្រោម៖",
+    "image": "https://raw.githubusercontent.com/tantan885-sudo/Y3-Y6_MCQs/refs/heads/main/Year4_s1_pic/Screenshot%202026-12-13%20153552.png",
+    "options": [
+      "អ្នកជម្ងឺស្រីម្នាក់មានប្តីម្នាក់ កូនប្រុស២នាក់ និងកូនស្រីម្នាក់",
+      "អ្នកជម្ងឺប្រុសម្នាក់មានប្រពន្ធម្នាក់ កូនស្រី២នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺស្រីម្នាក់លែងលះជាមួយប្តី ហើយមានពួកគាត់កូនប្រុស២នាក់ និងកូនស្រីម្នាក់",
+      "អ្នកជម្ងឺប្រុសម្នាក់លែងលះជាមួយប្រពន្ធ ហើយមានពួកគាត់កូនប្រុស២នាក់ និងកូនស្រីម្នាក់",
+      "អ្នកជម្ងឺប្រុសម្នាក់លែងលះជាមួយប្រពន្ធ ហើយមានពួកគាត់កូនស្រី២នាក់ និងកូនប្រុសម្នាក់"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 99,
+    "question": "បកស្រាយគំនូស Gynogram ខាងក្រោម៖",
+    "image": "https://raw.githubusercontent.com/tantan885-sudo/Y3-Y6_MCQs/refs/heads/main/Year4_s1_pic/Screenshot%202026-12-13%20153628.png",
+    "options": [
+      "អ្នកជម្ងឺប្រុសម្នាក់មានប្រពន្ធម្នាក់ មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺប្រុសពោះម៉ាយ (ប្រពន្ធស្លាប់) មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់ តែកូនស្រីរបស់គាត់បានស្លាប់",
+      "អ្នកជម្ងឺប្រុសពោះម៉ាយ (ប្រពន្ធស្លាប់) មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺស្រីមេម៉ាយ (ប្តីស្លាប់) មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺប្រុសពោះម៉ាយ (ប្រពន្ធស្លាប់) មានកូនប្រុសម្នាក់ និងកូនស្រីម្នាក់ តែកូនប្រុសរបស់គាត់បានស្លាប់"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 100,
+    "question": "អ្វីទៅជា Psychiatric Interview?",
+    "options": [
+      "ជាការសម្ភាសន៍អ្នកជម្ងឺ",
+      "ជាការសន្ទនាក្នុងរវាងគ្រូពេទ្យ និងអ្នកជម្ងឺរកដំណោះស្រាយ",
+      "ជាការផ្តល់ដំបូន្មានទៅអ្នកជម្ងឺ",
+      "ជាពេលគ្រូពេទ្យមានសិទ្ធិសួរអ្នកជម្ងឺពីបញ្ហាសម្ងាត់របស់អ្នកជម្ងឺ",
+      "ជាមធ្យោបាយមួយរបស់គ្រូពេទ្យព្យាបាលជម្ងឺផ្លូវចិត្ត ប្រើសម្រាប់វាយតម្លៃស្ថានភាពផ្លូវចិត្តរបស់អ្នកជម្ងឺ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 101,
+    "question": "នៅពេលធ្វើសម្ភាសន៍ជាមួយអ្នកជម្ងឺគ្រូពេទ្យគប្បីធ្វើអ្វីខ្លះ?",
+    "options": [
+      "ស្តាប់ដោយយកចិត្តទុកដាក់",
+      "ត្រូវបង្ហាញពីកង្វល់ចំពោះអ្នកជម្ងឺ",
+      "មិនត្រូវធ្វើការវិនិច្ឆ័យជំនួសអ្នកជម្ងឺ",
+      "មានឥរិយាបទសុភាព",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 102,
+    "question": "ការសម្ភាសន៍មានសមាសភាគសំខាន់បី តើមានអ្វីខ្លះ?",
+    "options": [
+      "ការសួរ ការសង្កេត និងការស្តាប់",
+      "ការណែនាំខ្លួន ការផ្តល់ទំនុកចិត្ត និងការដោះស្រាយ",
+      "ការផ្លាស់ប្តូរ ការសម្របសម្រួល និងការសង្ខេបសេចក្តី",
+      "ការចាប់ផ្តើមសម្ភាសន៍ ការធ្វើសម្ភាសន៍ និងការបញ្ចប់សម្ភាសន៍",
+      "ការកំណត់រយៈពេល ទីតាំង និងបញ្ហា"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 103,
+    "question": "ការពិគ្រោះជម្ងឺផ្លូវចិត្តលើកដំបូង គ្រូពេទ្យគួរប្រើប៉ុន្មាននាទី?",
+    "options": [
+      "៥ ទៅ ១០ នាទី",
+      "១០ ទៅ ១៥ នាទី",
+      "១៥ ទៅ ២០ នាទី",
+      "២០ ទៅ ៣០ នាទី",
+      "៣០ ទៅ ៦០ នាទី"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 104,
+    "question": "ការពិគ្រោះជម្ងឺផ្លូវចិត្តលើកទី២ ឬបន្តបន្ទាប់ គ្រូពេទ្យគួរប្រើប៉ុន្មាននាទី?",
+    "options": [
+      "៥ ទៅ ១០ នាទី",
+      "១០ ទៅ ១៥ នាទី",
+      "១៥ ទៅ ២០ នាទី",
+      "២០ ទៅ ៣០ នាទី",
+      "៣០ ទៅ ៦០ នាទី"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 105,
+    "question": "ការធ្វើសម្ភាសន៍គួរធ្វើនៅកន្លែងបែបណា?",
+    "options": [
+      "កន្លែងដែលមានសម្លេងរំខាន",
+      "នៅកន្លែងដែលមានអ្នកដទៃអាចមើលឃើញអ្នកជម្ងឺ",
+      "បន្ទប់ដែលមានតាំងនៅគ្រឿងសង្ហារឹមច្រើន",
+      "កន្លែងដែលអ្នកជម្ងឺគិតថាសុវត្ថិភាព និងគ្មានការរំខាន",
+      "នៅកន្លែងណាក៏បាន"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 106,
+    "question": "ក្នុងការធ្វើសម្ភាសន៍ ដើម្បីទទួលបានព័ត៌មានទូលាយ តើគ្រូពេទ្យគួរប្រើសំណួរបែបណា?",
+    "options": [
+      "សំណួរជីកឬស ជីកគល់",
+      "សំណួរខ្លីៗ",
+      "សំណួរទម្រង់បើក (Open question)",
+      "សំណួរទម្រង់បិទ (Close question)",
+      "All"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 107,
+    "question": "នៅពេលធ្វើសម្ភាសន៍គ្រូពេទ្យបានប្រើវិធីមួយគឺ \"ការបង្ហាញឡើងវិញ\" តើគ្រូពេទ្យប្រើវិធីនេះក្នុងគោលបំណងអ្វី?",
+    "options": [
+      "ដើម្បីបញ្ជាក់ថាគ្រូពេទ្យបានស្តាប់ និងយល់នូវអ្វីដែលអ្នកជម្ងឺបាននិយាយ",
+      "ដើម្បីបញ្ជាក់ថាព័ត៌មានដែលអ្នកជម្ងឺផ្តល់មិនច្រឡំដែល",
+      "ដើម្បីកុំឲ្យអ្នកជម្ងឺផ្តល់ព័ត៌មានចាកប្រធានបទ",
+      "ដើម្បីឲ្យអ្នកជម្ងឺនិយាយចូលប្រធានបទវិញ",
+      "ដើម្បីបញ្ចប់ការសម្ភាសន៍"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 108,
+    "question": "នៅពេលធ្វើសម្ភាសន៍ ជួនកាលគ្រូពេទ្យត្រូវនៅស្ងៀមមួយរយៈខ្លី តើគ្រូពេទ្យធ្វើយ៉ាងនេះក្នុងគោលបំណងអ្វី?",
+    "options": [
+      "ចាំស្តាប់អ្នកជម្ងឺផ្តល់ព័ត៌មាន",
+      "ផ្តល់ឱកាសឲ្យអ្នកជម្ងឺបានពិចារណា ឬយំ",
+      "ទទួលបាននូវព័ត៌មានបន្ថែម",
+      "ដើម្បីឲ្យគ្រូពេទ្យបានសម្រាក",
+      "ដើម្បីត្រៀមសួរសំណួរបន្ត"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 109,
+    "question": "នៅពេលធ្វើសម្ភាសន៍ យូរៗម្តងគ្រូពេទ្យធ្វើការសង្ខេបខ្លីៗនូវអ្វីដែលអ្នកជម្ងឺបាននិយាយ តើគ្រូពេទ្យធ្វើយ៉ាងនេះក្នុងគោលបំណងអ្វី?",
+    "options": [
+      "ទទួលបាននូវព័ត៌មានបន្ថែម",
+      "ដើម្បីបញ្ចប់ការសម្ភាសន៍",
+      "ដើម្បីដឹងថាព័ត៌មានដែលគ្រូពេទ្យទទួលបានគឺជាអ្វីដែលអ្នកជម្ងឺចង់និយាយប្រាប់",
+      "ដើម្បីបញ្ជាក់ថាព័ត៌មានដែលអ្នកជម្ងឺផ្តល់មិនច្រឡំដែល",
+      "ផ្តល់ឱកាសឲ្យអ្នកជម្ងឺបានពិចារណា ឬយំ"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 110,
+    "question": "The WHO estimation of people suffer of mental health problem during their life is:",
+    "options": [
+      "A bout 10% of population",
+      "A bout 25% of population",
+      "A bout 35% of population",
+      "A bout 45% of population"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 111,
+    "question": "The WHO reported that every year the mentally illnesses are diagnosed is:",
+    "options": [
+      "A bout 10% of population",
+      "A bout 25% of population",
+      "A bout 35% of population",
+      "A bout 45% of population"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 112,
+    "question": "The WHO reported that mental illness among total disability is:",
+    "options": [
+      "More than two fifths",
+      "More than one third",
+      "More than one fourth",
+      "More than two third"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 113,
+    "question": "WHO definition of health is the most probably understandable:",
+    "options": [
+      "Absence of disease or infirmity",
+      "Good communication with others",
+      "Psychological and physical well-being",
+      "Social well-being."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 114,
+    "question": "Definition of mental health is the most probably understandable:",
+    "options": [
+      "Adaptation in one part of life",
+      "Ability to enjoy some activities",
+      "Balance life activities",
+      "Cope some stressful lives."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 115,
+    "question": "The feeling bad and worse is:",
+    "options": [
+      "Mental disorders",
+      "Mentally illness",
+      "Mental health problem",
+      "Mental disability"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 116,
+    "question": "The mental health illness can mostly affect person:",
+    "options": [
+      "Feeling, communication and making decision",
+      "Feeling, doing things and communication",
+      "Feeling, communication and sleeping",
+      "Feeling, communication and job"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 117,
+    "question": "The people with mental health problem is",
+    "options": [
+      "A sign of weakness",
+      "Difficulty to recover",
+      "Not a sign of weakness",
+      "Difficulty to rehabilitate"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 118,
+    "question": "To diagnose a mental health disorders, doctors will base on:",
+    "options": [
+      "The main one or two symptoms.",
+      "The groupings of certain symptoms",
+      "The only child mental development",
+      "The only patient communication"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 119,
+    "question": "The insufficient sleep related to mental health problem can be:",
+    "options": [
+      "Poor organizational skills",
+      "An increase motivation",
+      "An increase attention",
+      "Better frustrated"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 120,
+    "question": "The comprehensive symptoms of PTSD is:",
+    "options": [
+      "Worry over many different life events",
+      "Reliving a catastrophic event",
+      "Flight of ideas",
+      "Visual hallucination"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 121,
+    "question": "What is the anxiety symptom which is defined as an “irrational fear”?",
+    "options": [
+      "Panic attack",
+      "Phobia",
+      "Compulsion",
+      "Obsession"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 122,
+    "question": "Person who is always acting such light switches and locks doors at least 3-4 times/ day. What is the suitable symptom for this person:",
+    "options": [
+      "Panic attacks",
+      "Fear of crows’ situation",
+      "Bad dream, night mare",
+      "Obsession/ compulsion"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 123,
+    "question": "What is the anxiety symptom which is defined as a state of extreme fear and can’t control?",
+    "options": [
+      "Panic attacks",
+      "Fear of crow’s place",
+      "Obsession/ compulsion",
+      "Night mare"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 124,
+    "question": "An anxiety disorder is:",
+    "options": [
+      "An emotional state of panic attacks",
+      "An emotional state of excessive checking",
+      "An emotional state of excessive worried",
+      "An emotional state of disordered thinking"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 125,
+    "question": "Specific phobia can be defined as:",
+    "options": [
+      "An abnormal sensitivity to light",
+      "A persistent fear of social situation",
+      "A persistent fear of being alone",
+      "A persistent fear of a specific situation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 126,
+    "question": "Which of the following physical symptom is mostly associated with panic attacks?",
+    "options": [
+      "Sweating",
+      "Cold extremities",
+      "Hyperventilation",
+      "Trembling"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 127,
+    "question": "In Panic disorder anxiety sensitive refer to:",
+    "options": [
+      "Anxiety may lead to depression",
+      "Anxiety symptoms may predict self-harm",
+      "Feeling anxious leads to negative events",
+      "Anxiety may relate to the previous experience"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 128,
+    "question": "Chronic worrying is the main symptoms that may also accompanied by physical symptom:",
+    "options": [
+      "Headache and nausea",
+      "Daze feeling",
+      "Hopelessness",
+      "Fear of being kills"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 129,
+    "question": "The main symptom of the obsessive disorders is:",
+    "options": [
+      "Repeated checking the door before leave home",
+      "Repeated washing hand before having meals",
+      "Being bathing for more than 1 hour",
+      "Being recurrently thinking of doing 1 thing"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 130,
+    "question": "Which is the main symptoms of PTSD should be considered:",
+    "options": [
+      "Startle",
+      "Anxiety",
+      "Depression",
+      "Fearful"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 131,
+    "question": "Which is the main symptoms of agoraphobia should be considered:",
+    "options": [
+      "Startle",
+      "Re-experiencing",
+      "Avoidance",
+      "Fearful"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 132,
+    "question": "Which is the main symptoms of social phobia should be considered:",
+    "options": [
+      "Hyperarousal",
+      "Re-experiencing",
+      "Being talk in grows",
+      "Fearful situation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 133,
+    "question": "One of the anxiety symptom which is related to sleep problem should be considered:",
+    "options": [
+      "Insomnia",
+      "Sleeplessness",
+      "Sleep apnea",
+      "Sleep disturbance"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 134,
+    "question": "One characteristic of sweating in anxiety disorders is:",
+    "options": [
+      "Cold sweats",
+      "Hot sweats",
+      "Workout sweats",
+      "Hard work sweats"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 135,
+    "question": "Panic attack is the psychological symptom which synonym to:",
+    "options": [
+      "Fear attack",
+      "Anxiety attack",
+      "Shock horror",
+      "Shock syndrome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 136,
+    "question": "Catastrophic thinking is common to several anxiety disorders. The term describes:",
+    "options": [
+      "Focus on negative events",
+      "Taking thing very personal",
+      "All experiences as negative",
+      "Worrying that the worst will happen"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 137,
+    "question": "The one symptom of PTSD is the most consideration.",
+    "options": [
+      "Worry over many different life event",
+      "Flight of idea/ talkative",
+      "Hallucination/delusion",
+      "Reviving a catastrophic event"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 138,
+    "question": "The event is may lead the Traumatic Stress Disorders. Answer which is the best.",
+    "options": [
+      "Easy to get startle",
+      "Easy to get angry",
+      "Easy to get fearful",
+      "Easy to cry"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 139,
+    "question": "A 40-year-old woman comes with depression. select the best answer A patient expresses anger about a doctor, which statements ould be the most appropriate response ?",
+    "options": [
+      "Why are you angry at this point.",
+      "Please calm down. I will help you.",
+      "What concerns about your treatment.",
+      "Why you behave like this."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 140,
+    "question": "A 40-year-old woman comes with depression. select the best answer How should doctor respond to patients who chronically miss appointments?",
+    "options": [
+      "Refer the patient to another doctor.",
+      "Why you always missed appointment.",
+      "Speak about the missed appointments.",
+      "Punish the patient by stopping treatment."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 141,
+    "question": "A 40-year-old woman comes with depression. select the best answer When communicating with a patient about suicide, which is the best challenge?",
+    "options": [
+      "Death is no born in next life.",
+      "Death is expected soon.",
+      "Start to think about end of life.",
+      "How someone will die."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 142,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “watching for signs of danger”?",
+    "options": [
+      "Fearful without any reason",
+      "Concerning of daily life",
+      "Worried about bad event happen",
+      "Excessive worry which is unable to cope."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 143,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “Feeling of apprehension or dread”?",
+    "options": [
+      "Fearful without any reason",
+      "Concerning of daily life",
+      "Worried about bad event happen",
+      "Excessive worry which is unable to cope."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 144,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “Feeling tense and Jumpy”?",
+    "options": [
+      "Fearful without any reason",
+      "Increase of startle sensation",
+      "Fear of dying in crows.",
+      "Unable to cope during a queue."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 145,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “shortness of breath”?",
+    "options": [
+      "Breath out difficulty",
+      "Breath in difficulty",
+      "Breath relaxation.",
+      "Breath as dyspnea."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 146,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “tremors and twitches”?",
+    "options": [
+      "Feeling of chill",
+      "Feeling hot in body",
+      "Feeling of lacking energy",
+      "Feeling of uncomforted."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 147,
+    "question": "A 42 years old woman comes with several symptoms of anxiety. Which is the best explains meaning of “choking sensation”?",
+    "options": [
+      "Feeling of chill",
+      "Feeling hot in body",
+      "Feeling of lacking energy",
+      "Feeling trouble breathing."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 148,
+    "question": "Patient with IQ of 60 has -",
+    "options": [
+      "Severe M.R.",
+      "Profound M.R.",
+      "Mild Mental Retardation",
+      "Moderate M.R."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 149,
+    "question": "An 18 year old boy came to the psychiatry OPD with a complaint of feeling changed from inside. He described himself as feeling strange as if he is different from his normal self. He was very tense and anxious yet could not point out the precise change in him. This phenomena is best called as:",
+    "options": [
+      "Depersonalization",
+      "Delusional mood",
+      "Over valued idea",
+      "Autochthonous delusion."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 150,
+    "question": "Hallucinations which occur at the 'start' of sleep is -",
+    "options": [
+      "Jactatio nocturna capaitis",
+      "Non-spcific hallucinations",
+      "Hypnagogic hallucinations",
+      "Hypnopompic hallucinations"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 151,
+    "question": "A male child of 15 years, with a mental age of 9 years has an IQ of:",
+    "options": [
+      "60",
+      "50",
+      "80",
+      "70"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 152,
+    "question": "Knowledge of own disease/illness in Mental status examination",
+    "options": [
+      "Judgement",
+      "Rapport",
+      "Insight",
+      "Orientation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 153,
+    "question": "Loss of insight is seen in -",
+    "options": [
+      "Mania",
+      "Anxiety",
+      "Obsessive neurosis",
+      "Schizophrenia"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 154,
+    "question": "Increased suicidal tendency is associated with -",
+    "options": [
+      "Serotonin",
+      "Noradrenaline",
+      "GABA",
+      "Dopamine"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 155,
+    "question": "A person who laughs one minute and cries the next without any clear stimulus is said to have -",
+    "options": [
+      "Incongruent affect",
+      "Euphoria",
+      "Labile affect",
+      "Sptit personality"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 156,
+    "question": "A pt with pneumonia for 5 days is admitted to the hospital. He suddenly ceases to recognize the doctor and staff, thinks that he is in jail and complains of scorpions attacking him. He is in altered sensorium; this condition is:",
+    "options": [
+      "Acute schizophrenia",
+      "Acute paranoia",
+      "Acute delirium",
+      "Acute dementia"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 157,
+    "question": "Tics, hair pulling, nail biting can be treated by ?",
+    "options": [
+      "Mind fullness",
+      "Social habit training",
+      "Habit and response prevention",
+      "No intervention required"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 158,
+    "question": "Impaired insight is evident in -",
+    "options": [
+      "Post Traumatic Stress Disorder",
+      "Psychosis",
+      "Psychosomatic disorder",
+      "Anxiety neurosis"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 159,
+    "question": "Loosening of association is an example of:",
+    "options": [
+      "Perseveration",
+      "Concrete thinking",
+      "Formal thought disorder",
+      "Schneiderian first rank symptoms"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 160,
+    "question": "Asking a patient to interpret a proverb is used as a way of assessing :",
+    "options": [
+      "Judgment",
+      "Impulse control",
+      "Abstract thinking",
+      "Insight",
+      "Intelligence"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 161,
+    "question": "Acting-out in coping skill means :",
+    "options": [
+      "Direct expression of an unconscious impulse in action",
+      "Repetitive fixed pattern of physical action",
+      "inability to carry out specific tasks.",
+      "Psychomotor agitation"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 162,
+    "question": "Disorientation occurs in -",
+    "options": [
+      "Mania",
+      "Schizophrenia",
+      "Organic Brain syndrome",
+      "Depression"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 163,
+    "question": "Perceptual in psychiatry means:",
+    "options": [
+      "Hallucination",
+      "Hypnagogic",
+      "Sensory awareness of the object",
+      "Depersonalization",
+      "Derealization"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 164,
+    "question": "Physiological disturbance associated with mood include",
+    "options": [
+      "Hyperphagia",
+      "Insomnia",
+      "Hyperactivities",
+      "Talkative",
+      "Poor speech"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 165,
+    "question": "Thought process means :",
+    "options": [
+      "A form of magical thinking",
+      "Similar to that of the preoperational phase in children",
+      "Normally found in dreams",
+      "How People think",
+      "Suicidal behavior"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 166,
+    "question": "Risk factors for the development of delirium include",
+    "options": [
+      "Increased severity of physical illness",
+      "Suicidal behavior",
+      "Hyperphagia",
+      "Addiction with drug",
+      "Anorexia nervosa"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 167,
+    "question": "Risk factors for the development of Alzheimer Dementia include",
+    "options": [
+      "Increased severity of physical illness",
+      "Older age",
+      "The use of anticholinergic drugs",
+      "Preexisting dementia",
+      "Sleeping problem"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 168,
+    "question": "Emotional resulting from doing something perceived as wrong:",
+    "options": [
+      "Poor Judgment",
+      "Grandiose Ideas",
+      "Guilt",
+      "Confabulation",
+      "Distractibility"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 169,
+    "question": "Psychosis មានន័យថា៖",
+    "options": [
+      "ចង់សំលាប់ខ្លួន",
+      "បាត់បង់ចុះខ្សោយការយល់ដឹងភាពពិតទាំងឡាយដែលនៅជុំវិញខ្លួន",
+      "មានអារម្មណ៍សោកស្តាយក្រោយ",
+      "សំដែងអាកប្បកិរិយាដូចកូនក្មេង"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 170,
+    "question": "Neologism មានន័យថា :",
+    "options": [
+      "មានអារម្មណ៍សង្ស័យថាមានគេចង់តាមធ្វើបាបខ្លួន",
+      "អង្គុយសើចម្នាក់ឯងឥតហេតុផល",
+      "ចុះខ្សោយការចងចាំ",
+      "បង្កើតពាក្យថ្មីដាក់ឈ្មោះឱ្យរបស់អ្វីមួយ",
+      "តម្រេកផ្លូវភេទកើនឡើង"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 171,
+    "question": "ការកើតមាននូវសំទុះចិត្តពីផ្ទុយគ្នាកើតឡើងនៅលើមនុស្សតែម្នាក់និងក្នុងពេលតែមួយគឺជា:",
+    "options": [
+      "Anxiety",
+      "Ambivalence",
+      "Guilt",
+      "Abreaction",
+      "Expansive mood"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 172,
+    "question": "តាមកត្តា Biology មូលហេតុដែលបណ្តាលអោយមានជំងឺ Schizophrenia បណ្តាលមកពី",
+    "options": [
+      "ការកើនឡើងនូវសកម្មភាពរបស់ Dopamine នៅក្នុងខ្លួន",
+      "ការថយចុះនូវសកម្មភាពរបស់ Dopamine នៅក្នុងខ្លួន",
+      "ការប្រើប្រាស់ថ្នាំ Antidepressant រយៈពេលយូរ",
+      "ការគ្រោះថ្នាក់ដោយដាច់សរសៃឈាមនៅក្នុងខួរក្បាល",
+      "ការគិតច្រើនពេក"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 173,
+    "question": "A 23 year – old, male living in Pursat, he come to see the Doctor at KSFH on 30.6.16 This patient brought to the hospital by his mother because of strange behavior, poor sleep, talkative, paranoid ideas, wandering and disorganized speech. These problem stated for 1 week after he had conflict with his neighbor. BP : 12/70 , T : 37, Pulse : 60/mn What is the most likely appropriate treatment for this patient ?",
+    "options": [
+      "Conselling",
+      "Antidepressant",
+      "Antipsychotic",
+      "Rehabilitation",
+      "Psychotherapy"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 174,
+    "question": "A 76-year-old man is diagnosed with dementia of the Alzheimer type. Which of the following chemicals has been most commonly associated with this disease?",
+    "options": [
+      "Peptide neurotransmitter",
+      "Epinephrine",
+      "Dopamine",
+      "Acetylcholine",
+      "Serotonin"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 175,
+    "question": "A 22-year-old male is admitted to hospital for a psychotic illness and was commenced on an antipsychotic medication. Few days later, he complains of feeling anxious and restless. He is unable to keep his legs from moving and has been pacing up and down the corridors. He is distressed by his symptoms and has been expressing suicidal thoughts. His urine drug screen was negative. Select the most likely diagnosis from the following answer:",
+    "options": [
+      "Acute stress reaction",
+      "Agoraphobia",
+      "Akathisia",
+      "Anxious personality disorder",
+      "Benzodiazepine withdrawal"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 176,
+    "question": "A 32-year-old patient is being interviewed in his physician’s office. He eventually answers each question, but he gives long answers with a great deal of tedious and unnecessary detail before doing so. Which of the following symptoms best describes this patient’s presentation?",
+    "options": [
+      "Blocking",
+      "Tangentiality",
+      "Circumstantiality",
+      "Looseness of associations",
+      "Flight of ideas"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 177,
+    "question": "អ្នកជំងឺម្នាក់ជឿយ៉ាងមាំ និងអះអាងថា ខួរក្បាលរបស់គាត់បានរលួយអស់ហើយ។ ចូរជ្រើសរើសយកចម្លើយមួយ ដែលត្រឹមត្រូវជាងគេ",
+    "options": [
+      "Panic disorder",
+      "Somatization disorder",
+      "Somatoform disorder",
+      "Delusion",
+      "Hypochondriasis"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 178,
+    "question": "ការស្នើអោយអ្នកជំងឺបកស្រាយអត្ថន័យនៃសុភាសិត រឺអត្ថន័យបង្កប់នៃប្រយោគណាមួយ គឺជាវិធីសាស្ត្រនៃការវាយតម្លៃទៅលើ",
+    "options": [
+      "Judgment",
+      "Impulse control",
+      "Abstract thinking",
+      "Insight",
+      "Intelligence"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 179,
+    "question": "ចម្លើយខាងក្រោមនេះ តើរោគសញ្ញាណាមួយជារោគសញ្ញារបស់ ជំងឺ Schizophrenia :",
+    "options": [
+      "អារម្មណ៍ ប្រែប្រួលទៅតាមសភាពការណ៍ខាងក្រៅ",
+      "មានអាកប្បកិរិយាចូលចិត្តប្រជាំងនឹងមនុស្សចាស់",
+      "ឆាប់ខឹង និង មួរម៉ៅច្រើន",
+      "អស់សង្ឃឹមក្នុងការរស់នៅ",
+      "ការទទួលអារម្មណ៍ខុស"
+    ],
+    "correctAnswerIndex": 4
+  }
+]
