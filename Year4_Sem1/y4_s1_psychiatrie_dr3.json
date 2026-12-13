@@ -1,0 +1,439 @@
+[
+  {
+    "id": 1,
+    "question": "The definition of Eustess:",
+    "options": [
+      "Is an agent or stimulus that cause stress.",
+      "Is the good stress that motivates you to continue working.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium",
+      "Is when the good stress becomes too much to bear or cope with."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "The definition of Stressor:",
+    "options": [
+      "Is an agent or stimulus that cause stress",
+      "Is the good stress that motivates you to continue working.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium.",
+      "Is when the good stress becomes too much to bear or cope with.",
+      "ALL"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "The definition of Distress:",
+    "options": [
+      "Is an agent or stimulus that causes stress.",
+      "Is the good stress that motivates you to continue working.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium.",
+      "Is when the good stress becomes too much to bear or cope with.",
+      "All"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 4,
+    "question": "The definition of Trauma :",
+    "options": [
+      "Is an agent or stimulus that cause stress.",
+      "Is the good stress that motivates you to continue working.",
+      "Is an emotional response to a terrible event or unpleasant experience that causes someone to have mental problem and often involve a threat to life or safety.",
+      "Is simply a reaction to stimulus that disturbs our physical or mental equilibrium",
+      "ALL"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "Common internal cause of stress :",
+    "options": [
+      "Chronic worry, Negative self-talk",
+      "Rigid thinking, lack of flexibility",
+      "Frustration, pressure",
+      "Life event",
+      "All above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 6,
+    "question": "ចូរអោយនិយមន័យនៃគ្រួសារតាម U.S. Census Bureau៖",
+    "options": [
+      "គឺជាខ្នាតសង្គម ដែលក្នុងនោះមានមនុស្សប្រុសស្រី រួមទាំងកូនចៅនៅក្នុងបន្ទុកចិញ្ចឹមរបស់គេ។",
+      "គឺជាក្រុមមនុស្សដែលមានវង្សត្រកូលរួមតំណជាមួយគ្នា។",
+      "គឺជាសមាជិកទាំងអស់ ដែលរស់នៅក្នុងលំនៅដ្ឋានរួមគ្នា។",
+      "គឺជាក្រុមមនុស្សពីរឬច្រើននាក់ ដែលជាសាច់សាលោហិត ឬជាប្តីប្រពន្ធ ឬជាអ្នកត្រូវបានគេយកមកចិញ្ចឹម ហើយដែលរស់នៅក្នុងលំនៅដ្ឋានជាមួយគ្នា។",
+      "មនុស្សដែលមានទំនាក់ទំនងជិតស្និទ្ធ ជួយផ្តល់ការគាំទ្រដល់គ្រួសារ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 7,
+    "question": "រោគសញ្ញា Clinical “Red Flags” ចំពោះក្មេង៖",
+    "options": [
+      "ដេកមិនលក់ អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ",
+      "ឈឺក្បាលមិនធម្មតា និងការឈឺចាប់ដែលមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន ត្អូញត្អែរអំពីវិបត្តិផ្លូវរលាយអាហាររ៉ាំរ៉ៃ និងមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន គេងមិនលក់ រពឹសនៅមិនស្ងៀម បញ្ហាអាកប្បកិរិយា លទ្ធផលនៃការសិក្សាមិនបានល្អ។",
+      "នោមយប់ បាយមិនបាន គេងមិនលក់ រពឹសនៅមិនស្ងៀម បញ្ហាអាកប្បកិរិយា អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "នៅក្នុង Healthy Family តើភាគច្រើនពួកគេដោះស្រាយបញ្ហាដោយរបៀបណា?",
+    "options": [
+      "សមាជិករបស់ពួកគេសម្តែងនូវគំនិតជំទាស់ជាចំហ ហើយតែងទទួលបាននូវដំណោះស្រាយយ៉ាងណាម្យ៉ាង",
+      "សមាជិករបស់ពួកគេមិនហ៊ានបញ្ចេញមតិ ទុកអោយមេគ្រួសារជាអ្នកដោះស្រាយ",
+      "ពួកគេមិនអនុញ្ញាតិអោយសមាជិកបញ្ចេញមតិ",
+      "សមាជិកគ្រួសាររបស់ពួកគេពឹងអ្នកដទៃអោយជួយដំណោះស្រាយ",
+      "ខុសទាំងអស់"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 9,
+    "question": "នៅក្នុង Maladaptive Family តើភាគច្រើនពួកគេដោះស្រាយបញ្ហាដោយរបៀបណា?",
+    "options": [
+      "សមាជិករបស់ពួកគេសម្តែងនូវគំនិតជំទាស់ជាចំហ ហើយតែងទទួលបាននូវដំណោះស្រាយយ៉ាងណាម្យ៉ាង",
+      "សមាជិករបស់ពួកគេមិនហ៊ានបញ្ចេញមតិ ទុកអោយមេគ្រួសារជាអ្នកដោះស្រាយ",
+      "ពួកគេមិនអនុញ្ញាតិអោយសមាជិកបញ្ចេញមតិ",
+      "សមាជិកគ្រួសាររបស់ពួកគេពឹងអ្នកដទៃអោយជួយដំណោះស្រាយ",
+      "ពួកគេតែងតែមិនសូវចេះដោះស្រាយ ហើយទទួលបានលទ្ធផលតិចតួច"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 10,
+    "question": "សំណើរណាមួយមិនមែនជារោគសញ្ញា Clinical Red Flags ចំពោះក្មេង៖",
+    "options": [
+      "នោមយប់ (Enuresis)",
+      "រពឹសនៅមិនស្ងៀម (Hyperactivity)",
+      "ការសិក្សាមិនបានល្អ (Poor school performance)",
+      "បញ្ហាអាកប្បកិរិយា",
+      "អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 11,
+    "question": "Definition of stress:",
+    "options": [
+      "Emotional response to a terrible event or unpleasant experience that causes someone to have mental problem and often involve a threat to life or safety.",
+      "A reaction to a stimulus that disturbs our physical or mental equilibrium.",
+      "An agent or stimulus that causes stress.",
+      "Stress that can be a motivation and provides incentive to get the job done",
+      "All"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "តើ Stress មានប៉ុន្មានប្រភេទ (Type of Stress)?",
+    "options": ["1", "2", "3", "4", "5"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "តើសំណើរខាងក្រោមមួយណាដែលជា Stressor?",
+    "options": [
+      "ប្រឡងធ្លាក់",
+      "លែងលះគ្រួសារ",
+      "បាត់បង់សមាជិកគ្រួសារ",
+      "ជួបបញ្ហាលុយកាស",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 14,
+    "question": "Cause of stress",
+    "options": [
+      "External cause",
+      "Internal cause",
+      "Manmade cause",
+      "External and Internal cause",
+      "All"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 15,
+    "question": "សំណើរខាងក្រោមនេះ តើមួយណាដែលជា Physical symptoms of stress?",
+    "options": [
+      "Nervous habits (e.g. Nail biting, pacing…etc)",
+      "Eating and sleeping change",
+      "Irritability, agitation, inability to relax",
+      "Inability to concentrate",
+      "Chest pain, rapid heartbeat, diarrhea, or constipation"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 16,
+    "question": "សំណើរខាងក្រោមនេះ តើមួយណាដែលជា Emotional symptoms of stress?",
+    "options": [
+      "Nervous habits (e.g. Nail biting, pacing…etc)",
+      "Eating and sleeping change",
+      "Irritability, agitation, inability to relax",
+      "Inability to concentrate",
+      "Chest pain, rapid heartbeat, diarrhea, or constipation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 17,
+    "question": "តើសំណើរខាងក្រោមមួយណាដែលជា Traumatic events?",
+    "options": [
+      "ជួបប្រទះគ្រោះថ្នាក់ចរាចរណ៍",
+      "ជួបប្រទះគ្រោះធម្មជាតិ",
+      "ជនរងគ្រោះនៃការចាប់រំលោភ",
+      "រងអំពើហិង្សា ក្នុងគ្រួសារ",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 18,
+    "question": "Relaxing technique and stress reduction មានអ្វីខ្លះ?",
+    "options": [
+      "Doing exercise",
+      "Breathe relaxation",
+      "Talking about the problems with people who you get trust",
+      "Counseling with a psychiatrist or psychologist",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 19,
+    "question": "រចនាសម្ព័ន្ធគ្រួសារ (Structural Format) រួមមាន៖",
+    "options": [
+      "ឪពុកម្តាយ កូនៗ",
+      "ជីដូនជីតា",
+      "អ៊ុំប្រុស-ស្រី មា មីង បងប្អូន",
+      "កូនចិញ្ចឹម",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 20,
+    "question": "អ្វីទៅជាតួនាទី (Functional Format) របស់គ្រួសារ?",
+    "options": [
+      "ការរាប់បញ្ចូលសមាជិកដែលជាសាច់ឈាម ឬជាអ្នកត្រូវគេយកមកចិញ្ចឹម",
+      "ការមើលថែសមាជិកនៅក្នុងគ្រួសារ",
+      "មនុស្សដែលមានទំនាក់ទំនងជិតស្និទ្ធ ឬជួយផ្តល់ការគាំទ្រដល់គ្រួសារ",
+      "ការផ្តល់ទំនុកបម្រុងដល់សមាជិកគ្រួសារ",
+      "All"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 21,
+    "question": "មុខងារ (Function) របស់ Healthy family មានអ្វីខ្លះ?",
+    "options": [
+      "ផលិតភាព (Productivity)",
+      "ភាពជាអ្នកដឹកនាំ (Leadership pattern)",
+      "ការដោះស្រាយទំនាស់ (Conflict resolutions)",
+      "ភាពច្បាស់លាស់នៃទំនាក់ទំនង (Clarity of communication)",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 22,
+    "question": "ការឲ្យនិយមន័យរបស់គ្រួសារត្រូវពឹងផ្អែកលើលក្ខណៈជាមូលដ្ឋានអ្វីខ្លះ?",
+    "options": [
+      "ទីកន្លែងរស់នៅរបស់គ្រួសារ",
+      "រចនាសម្ព័ន្ធ និងតួនាទីគ្រួសារ",
+      "ចំនួនសមាជិកគ្រួសារ",
+      "របៀបរស់នៅរបស់គ្រួសារ",
+      "វិន័យគ្រួសារ"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "តើវិបត្តិផ្លូវចិត្តរ៉ាំរ៉ៃដែលបណ្តាលមកពីវិបត្តិនៅក្នុងគ្រួសារមានអ្វីខ្លះ?",
+    "options": [
+      "ញៀនស្រា ឬគ្រឿងញៀន",
+      "ការថប់អារម្មណ៍",
+      "ការធ្លាក់ទឹកចិត្ត",
+      "ការធ្វើអត្តឃាត",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 24,
+    "question": "រោគសញ្ញា Clinical Red Flags ចំពោះក្មេង៖",
+    "options": [
+      "ដេកមិនលក់ អស់កម្លាំងរ៉ាំរ៉ៃ ឬ ថប់បារម្ភ",
+      "ឈឺក្បាលមិនធម្មតា និងការឈឺចាប់ដែលមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន ត្អូញត្អែរអំពីវិបត្តិផ្លូវរលាយអាហាររ៉ាំរ៉ៃ និងមិនមានហេតុច្បាស់លាស់",
+      "នោមយប់ បាយមិនបាន គេងមិនលក់ រពឹសនៅមិនស្ងៀម បញ្ហាអាកប្បកិរិយា លទ្ធផលនៃការសិក្សាមិនបានល្អ។",
+      "ការសិក្សាមិនបានល្អ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 25,
+    "question": "ក្នុងករណីដែលអ្នកជួប និងស្ត្រីម្នាក់ដែលមានវិបត្តិផ្លូវចិត្តធ្ងន់ធ្ងរដែលបណ្តាលមកពីអំពើហិង្សាក្នុងគ្រួសារ តើអ្នកគិតថាស្ត្រីរូបនោះគួរទៅទីណាដែលល្អបំផុត?",
+    "options": [
+      "ប៉ុស្តិ៍ប៉ូលីស",
+      "ជួបគ្រូពេទ្យឯកទេសវិកលវិទ្យា ឬអ្នកមានវិជ្ជាជីវៈសុខភាពផ្លូវចិត្ត",
+      "ប្តឹងទៅតុលាការ",
+      "ទៅរកគ្រូទាយ",
+      "នៅផ្ទះ ហើយពិចារណាកំហុស"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 26,
+    "question": "បកស្រាយគំនូស Gynogram ខាងក្រោម៖",
+    "options": [
+      "អ្នកជម្ងឺស្រីម្នាក់មានប្តីម្នាក់ កូនប្រុស២នាក់ និងកូនស្រីម្នាក់",
+      "អ្នកជម្ងឺប្រុសម្នាក់មានប្រពន្ធម្នាក់ កូនស្រី២នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺស្រីម្នាក់លែងលះជាមួយប្តី ហើយមានពួកគាត់កូនប្រុស២នាក់ និងកូនស្រីម្នាក់",
+      "អ្នកជម្ងឺប្រុសម្នាក់លែងលះជាមួយប្រពន្ធ ហើយមានពួកគាត់កូនប្រុស២នាក់ និងកូនស្រីម្នាក់",
+      "អ្នកជម្ងឺប្រុសម្នាក់លែងលះជាមួយប្រពន្ធ ហើយមានពួកគាត់កូនស្រី២នាក់ និងកូនប្រុសម្នាក់"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 27,
+    "question": "បកស្រាយគំនូស Gynogram ខាងក្រោម៖",
+    "options": [
+      "អ្នកជម្ងឺប្រុសម្នាក់មានប្រពន្ធម្នាក់ មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺប្រុសពោះម៉ាយ (ប្រពន្ធស្លាប់) មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់ តែកូនស្រីរបស់គាត់បានស្លាប់",
+      "អ្នកជម្ងឺប្រុសពោះម៉ាយ (ប្រពន្ធស្លាប់) មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺស្រីមេម៉ាយ (ប្តីស្លាប់) មានកូនស្រីម្នាក់ និងកូនប្រុសម្នាក់",
+      "អ្នកជម្ងឺប្រុសពោះម៉ាយ (ប្រពន្ធស្លាប់) មានកូនប្រុសម្នាក់ និងកូនស្រីម្នាក់ តែកូនប្រុសរបស់គាត់បានស្លាប់"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "អ្វីទៅជា Psychiatric Interview?",
+    "options": [
+      "ជាការសម្ភាសន៍អ្នកជម្ងឺ",
+      "ជាការសន្ទនាក្នុងរវាងគ្រូពេទ្យ និងអ្នកជម្ងឺរកដំណោះស្រាយ",
+      "ជាការផ្តល់ដំបូន្មានទៅអ្នកជម្ងឺ",
+      "ជាពេលគ្រូពេទ្យមានសិទ្ធិសួរអ្នកជម្ងឺពីបញ្ហាសម្ងាត់របស់អ្នកជម្ងឺ",
+      "ជាមធ្យោបាយមួយរបស់គ្រូពេទ្យព្យាបាលជម្ងឺផ្លូវចិត្ត ប្រើសម្រាប់វាយតម្លៃស្ថានភាពផ្លូវចិត្តរបស់អ្នកជម្ងឺ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 29,
+    "question": "នៅពេលធ្វើសម្ភាសន៍ជាមួយអ្នកជម្ងឺគ្រូពេទ្យគប្បីធ្វើអ្វីខ្លះ?",
+    "options": [
+      "ស្តាប់ដោយយកចិត្តទុកដាក់",
+      "ត្រូវបង្ហាញពីកង្វល់ចំពោះអ្នកជម្ងឺ",
+      "មិនត្រូវធ្វើការវិនិច្ឆ័យជំនួសអ្នកជម្ងឺ",
+      "មានឥរិយាបទសុភាព",
+      "All"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 30,
+    "question": "ការសម្ភាសន៍មានសមាសភាគសំខាន់បី តើមានអ្វីខ្លះ?",
+    "options": [
+      "ការសួរ ការសង្កេត និងការស្តាប់",
+      "ការណែនាំខ្លួន ការផ្តល់ទំនុកចិត្ត និងការដោះស្រាយ",
+      "ការផ្លាស់ប្តូរ ការសម្របសម្រួល និងការសង្ខេបសេចក្តី",
+      "ការចាប់ផ្តើមសម្ភាសន៍ ការធ្វើសម្ភាសន៍ និងការបញ្ចប់សម្ភាសន៍",
+      "ការកំណត់រយៈពេល ទីតាំង និងបញ្ហា"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 31,
+    "question": "ការពិគ្រោះជម្ងឺផ្លូវចិត្តលើកដំបូង គ្រូពេទ្យគួរប្រើប៉ុន្មាននាទី?",
+    "options": [
+      "៥ ទៅ ១០ នាទី",
+      "១០ ទៅ ១៥ នាទី",
+      "១៥ ទៅ ២០ នាទី",
+      "២០ ទៅ ៣០ នាទី",
+      "៣០ ទៅ ៦០ នាទី"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 32,
+    "question": "ការពិគ្រោះជម្ងឺផ្លូវចិត្តលើកទី២ ឬបន្តបន្ទាប់ គ្រូពេទ្យគួរប្រើប៉ុន្មាននាទី?",
+    "options": [
+      "៥ ទៅ ១០ នាទី",
+      "១០ ទៅ ១៥ នាទី",
+      "១៥ ទៅ ២០ នាទី",
+      "២០ ទៅ ៣០ នាទី",
+      "៣០ ទៅ ៦០ នាទី"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 33,
+    "question": "ការធ្វើសម្ភាសន៍គួរធ្វើនៅកន្លែងបែបណា?",
+    "options": [
+      "កន្លែងដែលមានសម្លេងរំខាន",
+      "នៅកន្លែងដែលមានអ្នកដទៃអាចមើលឃើញអ្នកជម្ងឺ",
+      "បន្ទប់ដែលមានតាំងនៅគ្រឿងសង្ហារឹមច្រើន",
+      "កន្លែងដែលអ្នកជម្ងឺគិតថាសុវត្ថិភាព និងគ្មានការរំខាន",
+      "នៅកន្លែងណាក៏បាន"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 34,
+    "question": "ក្នុងការធ្វើសម្ភាសន៍ ដើម្បីទទួលបានព័ត៌មានទូលាយ តើគ្រូពេទ្យគួរប្រើសំណួរបែបណា?",
+    "options": [
+      "សំណួរជីកឬស ជីកគល់",
+      "សំណួរខ្លីៗ",
+      "សំណួរទម្រង់បើក (Open question)",
+      "សំណួរទម្រង់បិទ (Close question)",
+      "All"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 35,
+    "question": "នៅពេលធ្វើសម្ភាសន៍គ្រូពេទ្យបានប្រើវិធីមួយគឺ \"ការបង្ហាញឡើងវិញ\" តើគ្រូពេទ្យប្រើវិធីនេះក្នុងគោលបំណងអ្វី?",
+    "options": [
+      "ដើម្បីបញ្ជាក់ថាគ្រូពេទ្យបានស្តាប់ និងយល់នូវអ្វីដែលអ្នកជម្ងឺបាននិយាយ",
+      "ដើម្បីបញ្ជាក់ថាព័ត៌មានដែលអ្នកជម្ងឺផ្តល់មិនច្រឡំដែល",
+      "ដើម្បីកុំឲ្យអ្នកជម្ងឺផ្តល់ព័ត៌មានចាកប្រធានបទ",
+      "ដើម្បីឲ្យអ្នកជម្ងឺនិយាយចូលប្រធានបទវិញ",
+      "ដើម្បីបញ្ចប់ការសម្ភាសន៍"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 36,
+    "question": "នៅពេលធ្វើសម្ភាសន៍ ជួនកាលគ្រូពេទ្យត្រូវនៅស្ងៀមមួយរយៈខ្លី តើគ្រូពេទ្យធ្វើយ៉ាងនេះក្នុងគោលបំណងអ្វី?",
+    "options": [
+      "ចាំស្តាប់អ្នកជម្ងឺផ្តល់ព័ត៌មាន",
+      "ផ្តល់ឱកាសឲ្យអ្នកជម្ងឺបានពិចារណា ឬយំ",
+      "ទទួលបាននូវព័ត៌មានបន្ថែម",
+      "ដើម្បីឲ្យគ្រូពេទ្យបានសម្រាក",
+      "ដើម្បីត្រៀមសួរសំណួរបន្ត"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 37,
+    "question": "នៅពេលធ្វើសម្ភាសន៍ យូរៗម្តងគ្រូពេទ្យធ្វើការសង្ខេបខ្លីៗនូវអ្វីដែលអ្នកជម្ងឺបាននិយាយ តើគ្រូពេទ្យធ្វើយ៉ាងនេះក្នុងគោលបំណងអ្វី?",
+    "options": [
+      "ទទួលបាននូវព័ត៌មានបន្ថែម",
+      "ដើម្បីបញ្ចប់ការសម្ភាសន៍",
+      "ដើម្បីដឹងថាព័ត៌មានដែលគ្រូពេទ្យទទួលបានគឺជាអ្វីដែលអ្នកជម្ងឺចង់និយាយប្រាប់",
+      "ដើម្បីបញ្ជាក់ថាព័ត៌មានដែលអ្នកជម្ងឺផ្តល់មិនច្រឡំដែល",
+      "ផ្តល់ឱកាសឲ្យអ្នកជម្ងឺបានពិចារណា ឬយំ"
+    ],
+    "correctAnswerIndex": 2
+  }
+]
