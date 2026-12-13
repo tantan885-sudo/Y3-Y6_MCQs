@@ -1,0 +1,374 @@
+[
+  {
+    "id": 1,
+    "question": "តើសំណើណាមួយខាងក្រោមដែលឆ្លើយតបទៅនិងការចម្លងរបស់វីរុសប្រភេទA ?",
+    "options": ["ពីម្តាយទៅកូន", "តាមរយៈឈាម", "ទឹកមិនស្អាត", "ការរួមភេទ", "ចំណីអាហារមិនស្អាត"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "តើសំណើណាមួយខាងក្រោមដែលឆ្លើយតបទៅនិងការចម្លងរបស់វីរុសប្រភេទB ?",
+    "options": [
+      "ការប៉ះពាល់ផ្ទាល់ជាមួយអ្នកជម្ងឺរោគថ្លើមប្រភេទB",
+      "ឈាមអ្នកដែលមានផ្ទុកជម្ងឺរោគថ្លើមប្រភេទB",
+      "បរិភោគចំណីអាហារមិនស្អាត",
+      "ការរួមរស់នៅជាមួយអ្នកជម្ងឺរោគថ្លើមប្រភេទB",
+      "ការប្រើប្រាស់ប្រភពទឹកមិនស្អាត"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "មនុស្សម្នាក់ទើបតែនិងបានបញ្ចប់ការចាក់ថ្នាំបង្ការគ្រប់ចំនួនដងទៅតាមគោលការណ៍នៃការចាក់ថ្នាំបង្ការវីរុសរោគថ្លើមប្រភេទB។ តើលទ្ធផលណាមួយខាងក្រោមដែលបង្ហាញថាអ្នកជម្ងឺមានភាពស៊ាំ (immunité) ទៅនឹងការចាក់ថ្នាំបង្ការនេះ?",
+    "options": ["AgHBs positif", "Anti-HBe positif", "Anti-HBC positif", "Anti-HBs positif", "AgHBc positif"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 4,
+    "question": "តើរចនាសម្ព័ន្ធរបស់វីរុសណាមួយខាងក្រោមដែលជា virus à ADN?",
+    "options": ["Virus de l’hepatiteA", "Virus de l’hepatiteD", "Virus de l’hepatiteC", "Virus de l’hepatiteE", "Virus de l’hepatiteB"],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "នៅក្នុង infection à virus de l’hépatite B តើវត្តមាន anticorps ណាមួយខាងក្រោមដែលមាន លក្ខណៈជា anticorps protectrice?",
+    "options": ["Anti polymerase", "Anti-HBs", "Anti-HBc", "Anti-HBe", "Anti-genomique"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 6,
+    "question": "នៅក្នុងinfection à virus de l’hépatite តើvirus ណាមួយខាងក្រោមដែលជាទូទៅវិវត្តន៍ទៅជា hépatite chronique ច្រើនជាងគេ?",
+    "options": ["Virus de l’hepatiteA", "Virus de l’hepatiteB", "Virus de l’hepatiteC", "Virus de l’hepatiteE", "Virus de l’hepatiteD"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "នៅក្នុងinfection à virus de l’hépatite , signes et symptomes cliniques ណាមួយដែលច្រើនកើតមានក្នុងដំណាក់កាលដំបូងនៃជម្ងឺ (phase prodromique)?",
+    "options": ["Arthralgie", "Ecchymose", "Ictère", "Prurit", "Encephalopathie"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "មនុស្សប្រុសម្នាក់មកពិគ្រោះជម្ងឺនៅមន្ទីរពេទ្យដោយសារតែគាត់អស់កម្លាំង ហូបបាយមិនបាន ចង្អោរ និងក្អួត។ គាត់មិនគ្រុនទេ និងទឹកនោមឡើងពណ៌ចាស់(urine foncé)។ ការពិនិត្យខារាងកាយឃើញថ្លើមរីកធំបន្តិច។ លទ្ធផលមន្ទីរពិសោធន៍បង្ហាញ HBsAg negative, IgM anti-HAV positive, IgM anti-HBc positive, និង anti-HCV negative. រោគវិនិច្ឆ័យប្រហាក់ប្រហែលរបស់ជម្ងឺនេះគឺ",
+    "options": ["HepatiteA aigue", "HepatitieB aigue", "HépatieC aigue", "HépatiteA etB aigue", "HepatiteA etC aigue"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 9,
+    "question": "មនុស្សប្រុសម្នាក់មកពិគ្រោះជម្ងឺនៅមន្ទីរពេទ្យដោយសារតែគាត់អស់កម្លាំង ហូបបាយមិនបាន ចង្អោរ និងក្អួត។ គាត់មិនគ្រុនទេ និងទឹកនោមឡើងពណ៌ចាស់ (urine foncé)។ ការពិនិត្យខាងក្រៅឃើញថ្លើមរីកធំបន្តិច។ លទ្ធផលមន្ទីរពិសោធន៍បង្ហាញ HBsAg negative, IgM anti-HAV negative, IgM anti-HBc positive, និង anti-HCV negative. រោគវិនិច្ឆ័យប្រហាក់ប្រហែលរបស់ជម្ងឺនេះគឺ",
+    "options": ["HepatiteA aigue", "HepatitieB aigue", "HépatiteA etB aigue", "HépatieC aigue", "HépatieA etC aigue"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "ជាទូទៅ តើការរៀបរាប់ណាមួយខាងក្រោមត្រឹមត្រូវដែល គេច្រើនជួបប្រទះភាគច្រើនក្នុង infection virale ?",
+    "options": [
+      "មានរោគសញ្ញានៃអាការៈក្រិនថ្លើម",
+      "ច្រើនតែមានរោគសញ្ញានៃការហូរឈាម",
+      "មានរោគសញ្ញានៃប្រព័ន្ធរំលាយអាហារ",
+      "ភាគច្រើនវិវត្តន៍ទៅជាមហារីកថ្លើម",
+      "មានរោគសញ្ញាមិនច្បាស់លាស់"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 11,
+    "question": "តើវីរុសណាមួយខាងក្រោមដែល Hapatitis D អាចឆ្លងជាមួយ?",
+    "options": ["Hepatitis.A", "Hepatitis.B", "Hepatitis.C", "Hepatitis.E", "Hepatitis.F"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "តើវីរុសណាមួយខាងក្រោមដែលអត្រានៃការចម្លងមានច្រើនជាងគេក្នុងពិភពលោក?",
+    "options": ["Hepatitis.D", "Hepatitis.E", "Hepatitis.C", "Hepatitis.B", "Hepatitis.A"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 13,
+    "question": "អ្នកជំងឺម្នាក់មានលទ្ធផលនៃការវិភាគឈាម HBsAg negative et anti HBs positive ផ្អែកលើលទ្ធផលនេះតើគេសន្និដ្ឋានដូចម្តេចពីស្ថានភាពនៃ hepatitis B infection?",
+    "options": ["Recovery", "Chronic carrier", "Early acute", "Chronic hepatitis", "Late acute"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "ស្ត្រីម្នាក់អាយុ២៥ឆ្នាំម្នាក់មានរោគសញ្ញាដូចជា ឡើងទម្ងន់យ៉ាងខ្លាំងជាបន្តបន្ទាប់ បាត់រដូវ សម្ពាធឈាមឡើងនិងមានសង្វា (vergeture) នូវពោះ។ មេធ្យោបាយដើម្បីធ្វើរោគវិនិច្ឆ័យសមស្របជាងគេគឺ៖",
+    "options": [
+      "រកមើលអត្រា Prolactin ក្នុងឈាម",
+      "រកមើលអត្រា T4 et TSH libre ក្នុងឈាម",
+      "Teste de suppression du dexamethasone",
+      "រកមើលអត្រា ACTH ក្នុងឈាម (peripheral)",
+      "រកមើលអត្រា ACTH ក្នុងឈាម (central)"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "បុរសម្នាក់អាយុ៦៥ឆ្នាំម្នាក់មានដុំមួយនៅសួត ហើយមាន hyperpigmentation នៅស្បែក សាច់ដុំគាត់ខ្សោយនិងស្វិត។ អត្រា cortisol libre ក្នុងទឹកនោមរបស់គាត់កើនឡើងយ៉ាងខ្លាំង និងមិនថយចុះនូវពេលដែលគេធ្វើ teste de suppression ។ តើមធ្យោបាយណាមួយខាងក្រោមដែលសមស្របសម្រាប់ធ្វើរោគវិនិច្ឆ័យ?",
+    "options": ["Teste de stimulation par ACTH", "RI de l’ hypophyse", "Radiographie de l’abdomen", "Dosage de l’ACTH plasmatique", "Insulin tolerance test"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 16,
+    "question": "ស្ត្រីម្នាក់មានអាយុ៤៦ឆ្នាំ មានរោគសញ្ញា hirsutisme, hyperglycemie, obesité, បាត់បង់ម៉ាស់សាច់ដុំ (muscle wasting), និងមានការកើនឡើងនូវអត្រា ACTH ក្នុងឈាម។ រោគវិនិច្ឆ័យប្រហាក់ប្រហែលរបស់ជម្ងឺនេះគឺ",
+    "options": [
+      "Insuffisance corticosurrénale primaire",
+      "Pheochromocytome",
+      "Maladie de Cushing",
+      "Tretement par glucocorticoide exogene",
+      "Hyperaldosteronisme primaire"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 17,
+    "question": "នៅក្នុង syndrome de Cushing មូលហេតុបង្កដែលគេជួបប្រទះច្រើនគឺ",
+    "options": [
+      "Carcinome du glande surrénale (adrenocortical carcinoma)",
+      "Adenome du hypophyse (ACTH producing pituitary adenoma)",
+      "Adenome du glande surrénale (adrenocortical carcinoma)",
+      "Source ectopique du production de l’ACTH (Ectopic ACTH secretion)",
+      "Hyperplasie diffuse de l’hypophyse"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 18,
+    "question": "បុរសម្នាក់មានអាយុ៤៥ឆ្នាំមានលក្ខណៈដូចអ្នកជម្ងឺ syndrome de cushing (aspect cushingnoide) ។ គាត់មាន អត្រា cortisol plasmatique et urinaire កើនឡើង និងអត្រា ACTH plasmatique មានកម្រិតទាប។ គាត់មិនដែលបានទទួលនូវការព្យាបាលជម្ងឺផ្សេងៗក្នុងរយៈកន្លងមកទេ។ រោគវិនិច្ឆ័យរបស់អ្នកជម្ងឺនេះប្រហែលជា syndrome de Cushing ដែលមូលហេតុបង្កមកពី",
+    "options": [
+      "Carcinome du glande surrénale",
+      "Source ectopique de production de l’ACTH",
+      "Adenome du glande surrénale",
+      "Adenome du hypophyse",
+      "Apport exogene de glucocorticoide"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 19,
+    "question": "តើសំណើរណាមួយខាងក្រោមដែលមិនទាក់ទងទៅ នឹង syndrome de Cushing",
+    "options": ["Alkalosis", "Hyperkalemia", "Muscle cramps", "Normal serum sodium", "Severe systemic hypertension"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 20,
+    "question": "តើសំណើណាមួយខាងក្រោមដែលជួបច្រើនជាងគេនៅក្នុង syndrome de cushing",
+    "options": ["Hypertension", "Virilization", "Thinning of bone", "Easy bruising", "Delayed healing"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 21,
+    "question": "នៅក្នុង benign prostatic hyperplasia តើ តើការពន្យល់ណាមួយខាងក្រោមណាដែលទាក់ទងទៅនឹង 5 alpha reductase inhibiteur",
+    "options": [
+      "បន្ថយនូវការសំយោគ protesterone",
+      "បង្កើនសកម្មភាព testosterone",
+      "បង្កើនសកម្មភាព oestrogene",
+      "បន្ថយសកម្មភាព dihydrotestosterone",
+      "បង្កើនសកម្មភាព dihydrotestosterone"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 22,
+    "question": "នៅក្នុង benign prostatic hyperplasia តើការពន្យល់ណាមួយខាងក្រោមដែលឆ្លើយតបទៅនឹងមុខងាររបស់ récepteur adrenergique ?",
+    "options": [
+      "បង្កើននូវ resistance នៅក្នុង prostate",
+      "បន្ថយនូវ resistance នៅក្នុង glande de prostate",
+      "បង្កើននូវ resistance នៅក្នុង vessie",
+      "បង្កើននូវ resistance នៅក្នុង uretre",
+      "បន្ថយនូវ resistance នៅក្នុង uretre"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 23,
+    "question": "តើការរៀបរាប់ណាមួយខាងក្រោមដែលជា complication de l’hyperplasie bénigne de la prostate?",
+    "options": [
+      "Infection urinaire",
+      "Insuffisnce hépatique",
+      "Thrombose veineuse profonde",
+      "Trouble de coagulation sanguine",
+      "Lithiase urinaire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 24,
+    "question": "តើការរៀបរាប់ណាមួយខាងក្រោមដែលជា irritative symptom of benign prostatic hyperplasia",
+    "options": [
+      "Difficulty in initiating urination",
+      "B-Decreased force of urinary stream",
+      "Incomplete emptying",
+      "Urgency",
+      "Intermittency"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 25,
+    "question": "នៅក្នុង Hyperplasie bénigne de la prostate, oestrogene ចូលរួមក្នុងការធ្វើឲ្យ prostate រីកធំ។ តើការរៀបរាប់ណាមួយខាងក្រោមត្រឹមត្រូវទាក់ទងទៅនឹង oestrogene ក្នុង hyperplasie bénigne de la prostate?",
+    "options": [
+      "បង្កើននូវការសំយោគ androgene",
+      "បង្កើននូវ metabolisme de l’androgene",
+      "បន្ថយសកម្មភាពពួក l’androgene",
+      "បង្កើននូវសកម្មភាព androgene",
+      "បន្ថយនូវ demi-vie ពួក l’androgene"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 26,
+    "question": "នៅក្នុង Benign prostatic hyperplasia តើរោគសញ្ញាណាមួយខាងក្រោមទាក់ទងទៅនឹងការឆ្លើយតបរបស់ប្លោកនោមនៅក្នុងដំណាក់កាល instability នៃប្លោកនោម?",
+    "options": [
+      "Hesitancy",
+      "Intermittency",
+      "Increased residual urine",
+      "Decreased force of urinary stream",
+      "Frequency and urgency"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 27,
+    "question": "តើឃ្លាណាមួយខាងក្រោមដែលមិនឆ្លើយតបទៅនឹងលក្ខណៈរបស់ Hyperaldosteronisme",
+    "options": [
+      "Hypernatremie",
+      "Hypokaliemie",
+      "Hypertension",
+      "Acidose métabolique",
+      "Augmentation de rénine"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 28,
+    "question": "មនុស្សម្នាក់មានរោគសញ្ញា hypertension, hypokaliemie et ផលជៀបរវាង adosterone plasmatique et activité renine plasmatique (AP:PRA) គឺ10 ។ រោគវិនិច្ឆ័យរបស់អ្នកជម្ងឺនេះគឺ",
+    "options": [
+      "Hyperaldosteronisme primaire",
+      "Hypoaldosteronisme",
+      "Hyperaldosteronisme secondaire",
+      "Hyperplasie congenitale de surrénale",
+      "Syndrome de Cushing"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 29,
+    "question": "នៅក្នុង hyperaldosteronisme មុខងារតម្រងនោមមានការប៉ះពាល់ដោយសារមានការប្រែប្រួលនូវអត្រានៃពពួកអេឡិចត្រូលីត្រមួយចំនួន។ តើអេឡិចត្រូលីត្រណាមួយខាងក្រោមដែលបង្កឲ្យមានការប៉ះពាល់ដល់មុខងារតម្រងនោម",
+    "options": ["Hyperkaliémie", "Hypocalcemie", "Hypokaliémie", "Hypernatremie", "Hyponatremie"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 30,
+    "question": "នៅក្នុង hyperaldosteronisme វិបត្តិអេឡិចត្រូលីតនាំឲ្យមានវិបត្តិ acide base ។ តើការពន្យល់ណាមួយខាងក្រោមត្រឹមត្រូវទាក់ទងទៅនឹងវិបត្តិ acide base នេះ?",
+    "options": [
+      "កើនឡើងនូវការបញ្ចេញពួក K+ និងថយចុះការបញ្ចេញ H+ តាមតម្រងនោម",
+      "ថយចុះនូវការបញ្ចេញពួក K+ និងកើនឡើងការបញ្ចេញ H+ តាមតម្រងនោម",
+      "ថយចុះនូវ Na+ et H+ ចូលក្នុងកោសិកានិងថយចុះការបញ្ចេញ H+ តាមតម្រងនោម",
+      "កើនឡើងនូវ Na+ et H+ ចូលក្នុងកោសិកានិងថយចុះការបញ្ចេញ H+ តាមតម្រងនោម",
+      "កើនឡើងនូវ Na+ et H+ ចូលក្នុងកោសិកានិងកើនឡើងការបញ្ចេញ H+ តាមតម្រងនោម"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 31,
+    "question": "ក្មេងស្រីម្នាក់អាយុ១៨ឆ្នាំត្រូវបានគេវាយតម្លៃអំពីសុខភាពដោយគ្រូពេទ្យ។ គាត់មានសុខភាពល្អ។ ចំណែកឪពុកនិងម្តាយមីងគាត់មាន MEN1 syndrome។ តើសំណើណាមួយខាងក្រោមដែលច្រើនតែកើតមានចំពោះបុគ្គលដែល mutation genetique នេះ?",
+    "options": ["Peptic ulcer disease", "Hypertension", "Hypoglycemia", "Amenorrhea", "Hypercalcemia"],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 32,
+    "question": "បុរសម្នាក់មានអាយុ៦០ឆ្នាំមានជម្ងឺ Pheochromocytome ដែលបញ្ចេញ epinephrine បន្ទាប់ពីត្រូវបានគេធ្វើតេស្តជាច្រើនដើម្បីបញ្ជាក់។ តើរោគសញ្ញាខ្លះដែលអ្នកជម្ងឺនេះមាន",
+    "options": [
+      "ស្បែកស៊ើមនិងត្រជាក់",
+      "B-សម្ពាធឈាមថយចុះ",
+      "ចង្វាក់បេះដូងថយចុះ",
+      "ធន់នឹងកំដៅ",
+      "ភាគ"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 33,
+    "question": "នៅក្នុង Pheochromocytoma តើ signs and symptoms ខាងក្រោមណាមួយដែលគេជួបប្រទះញឹកញាប់ជាងគេ?",
+    "options": [
+      "Pressure, headache, perspiration",
+      "Headache, perspiration, palpitation",
+      "Perspiration, palpitation, pallor",
+      "Palpitation, pressure, headache",
+      "Perspiration, headache, pallor"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 34,
+    "question": "តើសំណើណាមួយខាងក្រោមណាមួយដែលជា symptom របស់ Pheochromocytoma",
+    "options": ["Hypertension", "Tarchycardia", "Orthostatic hypotension", "Fever", "Palpitation"],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 35,
+    "question": "តើសំណើរណាមួយខាងក្រោមដែលគេជួបប្រទះដូចគ្នាក្នុង cause primaire et secondaire de l’insuffisance corticosurrénale",
+    "options": [
+      "Hyperpigmentation",
+      "secretion normale de l’aldosterone",
+      "Réponse normale au stimulation par l’ACTH",
+      "Etat de faiblesse",
+      "E-Hypernatremie"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 36,
+    "question": "ក្នុងជម្ងឺ adrenocortical insufficiency ដែលមូលហេតុបង្កដោយសារ autoimmune polyendocrine syndrome type 2 ច្រើនតែកើតឡើងជាមួយនឹងជម្ងឺ៖",
+    "options": [
+      "Hypoparathyroidism",
+      "Mucocutaneous candidiasis",
+      "Hashimoto’s thyroiditis",
+      "Islet cell adenoma of the pancreas",
+      "Medullary carcinoma of the thyroid"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 37,
+    "question": "មនុស្សប្រុសអាយុ៣២ឆ្នាំម្នាក់ ត្រូវបានគេសង្ស័យមាន insuffisance corticosurrénale ហើយកំពុងព្យាបាលដោយប្រើថ្នាំ cortisol synthetique។ ការប្រើថ្នាំនេះក្នុងកម្រិតខ្ពស់រោគសញ្ញារបស់ជម្ងឺបានធូរស្បើយ។ ប្រសិនបើការព្យាបាលនូវតែបន្តរយៈពេលយូរ តើអ្វីទៅដែលជាផលវិបាកដែលបណ្តាលមកពីការព្យាបាលនេះ?",
+    "options": [
+      "Faiblesse musculaire",
+      "Formation du fibre collagene",
+      "Augmentation de la virilisation",
+      "Desensibilisation du recepteur β adrenergique",
+      "Hpertrophy du glande surrénale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 38,
+    "question": "អ្នកជម្ងឺម្នាក់មានរោគសញ្ញា tiredness, weakness, anorexia, apathy, abdominal pain, hyperpigmentation and postural hypotension ។ ពេលមាន infection គាត់ងាយនិងវិវត្តទៅជា shock និងមាឌឈាមគាត់ថយចុះ។ លទ្ធផលនៃមន្ទីរពិសោធន៍បង្ហាញថាអត្រាសូដ្យូមថយចុះចំណែកអត្រាប៉ូតាស្យូមកើនឡើង។ តើប៉ារ៉ាម៉ែតណាមួយខាងក្រោមដែលអាចកើនឡើង?",
+    "options": ["TSH", "T4", "adrenal hormone", "ACTH", "ADH"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 39,
+    "question": "នៅក្នុង insuffisance corticosurrénale មានវិបត្តិពពួកអេឡិចត្រូលីតដោយសារតែអត្រាអរម៉ូនថយចុះ។ តើសំណើរណាមួយខាងក្រោមដែលវិបត្តិអេឡិចត្រូលីតនេះគេសង្កេតឃើញតែក្នុង cause primaire de l’insuffisance corticosurrénale ?",
+    "options": [
+      "Hyponatremie",
+      "Hyperkaliemie",
+      "Hypoglycemie",
+      "Hypotension orthostatique",
+      "nausé et vomissement"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 40,
+    "question": "នៅក្នុង autoimmune adrenocortical insufficiency ការលេចចេញនូវរោគសញ្ញា មានទំនាក់ទំនងទៅនឹងទំហំនៃការបំពេញពេញដោយ auto antibody។ តើសំណើណាមួយត្រឹមត្រូវទាក់ទងទៅនឹងវត្តមាននៃ auto antibody ចំពោះអ្នកជម្ងឺនេះ?",
+    "options": [
+      "សម្រាប់ធ្វើរោគវិនិច្ឆ័យ",
+      "សម្រាប់វាយតម្លៃអំពីការវិវត្តន៍នៃជម្ងឺ",
+      "សម្រាប់វាយតម្លៃអំពីស្ថានភាពជម្ងឺ",
+      "មានទំនាក់ទំនងជាមួយរោគសញ្ញាជម្ងឺ",
+      "អត្រាកើនឡើងទៅតាមវ័យ"
+    ],
+    "correctAnswerIndex": 1
+  }
+]
