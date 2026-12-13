@@ -1,0 +1,319 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following psychologists developed a theory of psychosocial development that comprise in eight stages from infancy to adulthood?",
+    "options": ["Jean Piaget", "Erik Erikson", "Sigmund Freud", "Lawrence Kohlberg", "Carol Gilligan"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "What is the correct order of cognitive development in Jean Piaget theory?",
+    "options": [
+      "Sensorimotor, Concrete Operations, Pre-Operations, Formal Operations",
+      "Concrete Operations, Formal Operations, Sensorimotor, Pre-Operations",
+      "Sensorimotor, Pre-Operations, Concrete Operations, Formal Operations",
+      "Pre-Operations, Sensorimotor, Concrete Operations, Formal Operations",
+      "Sensorimotor, Pre-Operations, Operation, Concrete Operations, Formal Operations"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "According to Piaget, children in the preoperational stage have difficulty taking the perspective of another person. This is known as:",
+    "options": ["Conservation", "Egocentrism", "Assimilation", "Accommodation", "Reversibility"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "The stage of Piaget's Cognitive Development theory characterized by the development of logical operations and conservation, where thinking is tied to real events and object.",
+    "options": ["Sensorimotor", "Operational", "Pre-operations", "Formal Operations", "Concrete Operations"],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "The stage of Piaget's Cognitive Development theory characterized by abstract systems of thought that allows learners to use logic, scientific reasoning and proportional reasoning.",
+    "options": ["Formal Operations", "Concrete Operations", "Operational", "Sensorimotor", "Pre-operations"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Sensorimotor stage of Cognitive development start at the ages:",
+    "options": ["2 – 7 years", "Birth – 2 years", "7 – 11 years", "18 - Adult", "11 - 18"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "For Cognitive development theory, the ability to search for a hidden object in diverse situations in sensorimotor stage, refer to:",
+    "options": ["The object permanent", "Egocentrism", "Conservation", "Seriation", "Classification"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "For Cognitive development theory, the language and pretend to play start to develop in:",
+    "options": ["Sensory motor stage", "Pre operational stage", "Concrete operational stage", "Formal operational stage"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Characteristic of Preoperational stage of Cognitive development:",
+    "options": [
+      "Symbolic representation for events, places and people",
+      "Understand and organize the world through sensory information",
+      "Ability to search for a hidden object in diverse situations",
+      "Identify the further general knowledge"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "In concrete operational stage of Jean Piaget, the ability to group object into hierarchies of classes and subclasses refer to:",
+    "options": ["Decentration", "Reversibility", "Classification", "Seriation", "Assimilation"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "In Cognitive developmental theory, the ability to focus on several aspect of a problem at once and its related, refer to:",
+    "options": ["Assimilation", "Reversibility", "Decentration", "Seriation", "Classification"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "Dany's mother has two crackers, both of equal size. She breaks one of the crackers up into four pieces. Dany says she wants the one with the most and immediately chooses the four pieces, even though the two amounts are equal. Dany's choice illustrates Piaget's concept of:",
+    "options": ["Accomodation", "Conservation", "False believe", "Egocentrism", "Assimilation"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "The ability to think abstractly and systematically solve problems emerges during the:",
+    "options": ["Concrete operation stage", "Sensorimotor stage", "Formal operational stage", "Preoperational stage", "Operational"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 14,
+    "question": "Which of the following best describes the concrete operational period?",
+    "options": [
+      "Abstract thinking develops",
+      "There is no \"thinking\" in the abstract sense",
+      "Ability to solve logical problem",
+      "Imagination of self",
+      "Superego develops"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "Eric Erickson characterizes development as a series of what?",
+    "options": ["Psychosexual stages", "Psychosocial stages", "Socio-phallic stages", "Psycho-moral stages", "Ethical stages"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 16,
+    "question": "What psychosocial crisis results in either a feeling of self-will or giving-up?",
+    "options": ["Trust Vs. Mistrust", "Autonomy Vs. Shame and doubt", "Intimacy Vs. Isolation", "Generality Vs. Stagnation", "Industry Vs. Inferiority"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "The psychosocial crisis of early childhood is:",
+    "options": ["Trust Vs. Mistrust", "Intimacy Vs. Isolation", "Industry Vs. Inferiority", "Compromise vs. Cooperation", "Secure Vs. Unsecure"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 18,
+    "question": "In Erickson theory, the psychological crisis related to the purpose of life develop in:",
+    "options": ["Intimacy Vs. Isolation", "Industry Vs. Inferiority", "Compromise vs. Cooperation", "Initiative Vs. Guilt", "Autonomy Vs. Shame and doubt"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "In the stage \"Industry Vs. Inferiority\", of psychosocial development, the individual start to develop:",
+    "options": ["Attachment", "Autonomy", "Self-image", "Self-esteem", "Self-efficacy"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 20,
+    "question": "Sambath spends most of his time in his retirement home and likes to visit his doctor once a month. She never wants to go out and get involved.",
+    "options": ["Integrity Vs. Despair", "Compromise vs. Cooperation", "Generality Vs. Stagnation", "Identity Vs. Role Confusion", "Intimacy Vs. Isolation"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 21,
+    "question": "Bora and Bopha just got married and moved out of their houses with their parents and started living together.",
+    "options": ["Generality Vs. Stagnation", "Identity Vs. Role Confusion", "Intimacy Vs. Isolation", "Integrity Vs. Despair", "Secure Vs. Unsecure"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 22,
+    "question": "Bony tried to feed himself while hanging out with his parent even he cannot hold the spoon correctly and the food is out of his mouth.",
+    "options": ["Trust Vs. Mistrust", "Identity Vs. Role Confusion", "Compromise vs. Cooperation", "Generality Vs. Stagnation", "Autonomy Vs. Shame and doubt"],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 23,
+    "question": "Robert wants to graduate from high school but has no plans for post secondary. He spends all his time playing video games instead of contacting with his family and friends.",
+    "options": ["Identity Vs. Role Confusion", "Intimacy Vs. Isolation", "Compromise vs. Cooperation", "Generality Vs. Stagnation", "Integrity Vs. Despair"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 24,
+    "question": "The term \"Attachment\" consider to develop in the stage:",
+    "options": ["Identity Vs. Role Confusion", "Trust Vs. Mistrust", "Integrity Vs. Despair", "Generality Vs. Stagnation", "Autonomy Vs. Shame and doubt"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 25,
+    "question": "In stage \"Identity vs. Role confusion\" of Psychosocial development, the individual possibly develop:",
+    "options": ["Hope", "Will", "Purpose", "Fidelity", "Love"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 26,
+    "question": "\"Identity Vs. Role Confusion\" stage of Psychosocial development, the ages possibly start from:",
+    "options": ["3 - 6 years", "6 - 12 years", "12 - 18 years", "18 - 25", "Late adulthood"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 27,
+    "question": "In stage \"Autonomy Vs. Shame & doubt\", of Psychosocial development, the individual possibly develop:",
+    "options": ["Will", "Purpose", "Self-esteem", "Trust", "Care"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 28,
+    "question": "In Piaget theory, the hypothetical-deductive reasoning is logical thinking of individual in:",
+    "options": ["Operational stage", "Concrete operational stage", "Formal operational stage", "Conservative stage", "Super-ego form"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 29,
+    "question": "In Cognitive developmental theory, the ability to order items along a quantitative dimension, such as length or weight, refer to:",
+    "options": ["Reversibility", "Assimilation", "Decentration", "Seriation", "Classification"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "In Cognitive developmental theory, the ability to mentally go through a series of steps in a problem and then reverse the direction, returning to the starting point; refer to:",
+    "options": ["Reversibility", "Classification", "Assimilation", "Decentration", "Seriation"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 31,
+    "question": "He said that the individual is driven by the \"pleasure principle\".",
+    "options": ["Sigmund Freud", "Eric Erickson", "Jean Piaget", "Skinner", "Lawrence Kohlberg"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 32,
+    "question": "According to Freud, the unconscious love and sexual desire of male children for their mother is called:",
+    "options": ["Psychosexual theory", "Electra complex", "Oedipus complex", "Pleasure principle", "Psychological conflict"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 33,
+    "question": "If a child sucks his thumb which of Freud's psychosexual stages is he stuck in?",
+    "options": ["Anal stage", "Latency stage", "Phallic stage", "Oral Stage", "Genital stage"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 34,
+    "question": "This stage of development usually occurs at the age of 1-3, the Ego starts to develop and the ID is somewhat controlled",
+    "options": ["Oral", "Phallic", "Latency", "Anal", "Genital"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 35,
+    "question": "Which of the Freud's three main structures of personality is described to be \"unconscious\" and \"pleasure seeking\"?",
+    "options": ["Superego", "Id", "Projection", "Ego", "Subliminal perception"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 36,
+    "question": "What is not a Freudian stage of development?",
+    "options": ["Latency", "Oral", "Repression", "Genital", "Phallic"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 37,
+    "question": "According to Freud, which stage of development related to the fact that potty-training is important getting the pleasure?",
+    "options": ["Anal", "Oral", "Latency", "Phallic", "Genital"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 38,
+    "question": "Describes as the final stage of human psychosexual development. According to Freud's theory, this stage begins at puberty and constitutes mature adult sexuality.",
+    "options": ["Anal stage", "Latency stage", "Genital stage", "Phallic stage", "Puberty stage"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 39,
+    "question": "Psychosexual development that occurs between the ages of 3 and 6. The source of pleasure at this stage is the genitals.",
+    "options": ["Phallic stage", "Genital period", "Puberty period", "Latency period", "Anal stage"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 40,
+    "question": "By the division stage of Freud, the age's group of Anal stage start from:",
+    "options": ["Birth to 2.5 years", "1 Year to 2.5 years", "Birth to 1 year", "2 years to 4 years", "6 years to 12 years"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 41,
+    "question": "__________________ refers to global evaluations of the self.",
+    "options": ["Self-esteem", "Self-perception", "Self-concept", "Self-efficacy", "Super-Ego"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "Children in the middle and late childhood period of development are also in which Erickson's psychosocial stages?",
+    "options": ["Trust Vs. Mistrust", "Autonomy Vs. Shame and doubt", "Initiative Vs Guilt", "Industry Vs. Inferiority", "Intimacy Vs. Isolation"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 43,
+    "question": "Carol Gilligan (1996) has found that as girls reach adolescence they:",
+    "options": [
+      "Become increasingly moral",
+      "Adopt a justice perspective of morality",
+      "Increasingly silence their \"distinctive voice\"",
+      "Become more outspoken about their inner feeling",
+      "Understanding more about their self"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 44,
+    "question": "A child in the formal operational thought stage of cognitive development is MOST likely to engage in which of the following activities?",
+    "options": [
+      "Using building block to determine how houses are constructed",
+      "Writing a story about a clown who wants to leave the circus",
+      "Drawing pictures of a family using stick figures",
+      "Writing an essay about patriotism",
+      "Writing a novel related to the dream"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 45,
+    "question": "Which statement best reflects Erik Erickson's belief about the relation between culture and identity development?",
+    "options": [
+      "Culture plays a critical role in identity development",
+      "In some individuals, culture factors may a role in identity development",
+      "For all individuals, culture factors play a minor role in identity development",
+      "Cultural factor have no influence on identity development",
+      "There have no association between the culture and identity development"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 46,
+    "question": "The empty nest syndrome predicts that parents experience decreased marital satisfaction when the children leave home. Research has found that:",
+    "options": [
+      "Marital satisfaction does, in fact, decrease.",
+      "Marital satisfaction actually increase",
+      "Conflict between parent and their children decrease.",
+      "Conflict between parents and their children increases",
+      "There has no association between marital satisfaction and conflict."
+    ],
+    "correctAnswerIndex": 1
+  }
+]
