@@ -1,0 +1,925 @@
+[
+  {
+    "id": 1,
+    "question": "អំពី lésions anatomiques នៃ IRA fonctionnelle តើ proposition ណាមួយដែលត្រឹមត្រូវ ?",
+    "options": [
+      "មាន lésions interstitielles",
+      "គ្មាន lésions anatomiques ទេ",
+      "មាន lésions des tubules",
+      "មាន lésions des vaisseaux",
+      "មាន blockage des voies excrétrices"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "IRA post rénale កើតឡើងដោយសារ៖",
+    "options": [
+      "មាន hypovolémie",
+      "មាន obstructions des voies excrétrices",
+      "មានការថយថយ flux sanguin rénal",
+      "មាន lésions de l’interstitium",
+      "មាន lésions des tubules et glomérules"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "គេធ្វើ Test de perfusion rapide កាលណា៖",
+    "options": [
+      "មាន lésions de l’interstitium",
+      "មាន IRA fonctionnelle",
+      "មាន nécrose tubulaire",
+      "មាន nécrose corticale",
+      "មាន IRA organique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Cellules sympathiques ស្ថិតនៅលើ៖",
+    "options": [
+      "bulbe",
+      "protubérance និង cervelet",
+      "moelle sacrée",
+      "moelle thoracique និង moelle lombaire",
+      "moelle cervicale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 5,
+    "question": "Les neurones commandant la respiration sont situées :",
+    "options": [
+      "dans le cortex et la substance blanche",
+      "dans la substance blanche",
+      "dans la moelle dorso-lombaire",
+      "dans le bulbe et la protubérance",
+      "dans l’hypophyse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 6,
+    "question": "Les neurones commandant la fréquence cardiaque et la tension artérielle sont situées dans :",
+    "options": [
+      "le cervelet",
+      "le cortex cérébral",
+      "le bulbe",
+      "la substance blanche",
+      "le renflement de la moelle épinière"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "មាន valeur មួយត្រឹមត្រូវបញ្ជាក់អំពី débit sanguin cérébral នុងចំណោម valeurs ទាំងប្រាំខាងក្រោម៖",
+    "options": [
+      "20ml/100g de cerveau/mn",
+      "30ml/100g de cerveau/mn",
+      "10ml/100g de cerveau/mn",
+      "55ml/100g de cerveau/mn"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "Cervelet មានមុខងារ៖",
+    "options": [
+      "គ្រប់គ្រង respiration",
+      "contrôle de la pression artérielle",
+      "équilibrateur",
+      "vie végétative",
+      "គ្រប់គ្រង circulation sanguine"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "នៅក្នុងជម្រៅនៃ cerveau intermédiaire មាន noyaux gris centraux ពីរគឺ៖",
+    "options": [
+      "cortex cérébral et mésencéphale",
+      "bulbe et protubérance",
+      "thalamus et cortex cérébral",
+      "corps striés et thalamus",
+      "pédoncule cérébral et bulbe"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 10,
+    "question": "Constituants នៃ cerveau មាន៖",
+    "options": [
+      "diencéphale et protubérance",
+      "thalamus et noyau caudé",
+      "les 2 hémisphères cérébraux et diencéphale",
+      "le bulbe et cortex cérébral",
+      "la moelle épinière et tronc cérébral"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "ក្នុងចំណោម structures ទាំងប្រាំនេះ ណាមួយដែលជា constituants នៃ système nerveux périphérique ?",
+    "options": [
+      "nerfs crâniens et rachidiens",
+      "encéphale et nerfs moteurs",
+      "nerfs rachidiens et substance blanche",
+      "moelle épinière et écorce cérébrale",
+      "diencéphale et mésencéphale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 12,
+    "question": "Constituants នៃ encéphale មាន ៖",
+    "options": [
+      "cervelet, cerveau et tronc cérébral",
+      "mésencéphale et cervelet",
+      "cervelet, hémisphères cérébraux et diencéphale",
+      "mésencéphale et diencéphale",
+      "thalamus et moelle épinière"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Noyaux sympathiques មាន localisation នៅលើ៖",
+    "options": [
+      "moelle cervicale",
+      "moelle sacrée",
+      "moelle dorso-lombaire",
+      "moelle lombaire haute",
+      "moelle cervico-dorsale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 14,
+    "question": "Noyaux gris centraux ស្ថិតនៅក្នុង ៖",
+    "options": [
+      "tronc cérébral",
+      "cervelet",
+      "hémisphère cérébrale droite",
+      "hémisphère cérébrale gauche",
+      "diencépale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "Substance grise ជា៖",
+    "options": [
+      "centre nerveux",
+      "voies d’association ពី centre មួយទៅ centre មួយទៀត",
+      "centre nerveux ផង ជា voies d’association ផង",
+      "système nerveux autonome",
+      "système nerveux périphérique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "ក្នុង cerveau intermédiaire មាន៖",
+    "options": [
+      "bulbe និង protubérance",
+      "nerfs périphériques + nerfs crâniens",
+      "protubérance និង cervelet",
+      "cervelet និង nerfs rachidiens",
+      "thalamus និង corps striés"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 17,
+    "question": "Noyaux parasympathiques មាន localisation នៅលើ៖",
+    "options": [
+      "moelle dorsale",
+      "moelle dorso-lombaire",
+      "moelle cervicale",
+      "tronc cérébral និង moelle sacrée",
+      "moelle lombaire haute និង moelle dorsale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 18,
+    "question": "Constituants du tronc cérébral គឺ៖",
+    "options": [
+      "diencéphale និង substances grises centraux",
+      "mésencéphale, cervelet និង bulbe",
+      "protubérance និង hémisphères cérébraux",
+      "mésencéphale, protubérance និង bulbe",
+      "thalamus និង cortex"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "គេអាចហៅ cerveau intermédiaire បានម្យ៉ាងទៀតថា៖",
+    "options": [
+      "mésencéphale",
+      "diencéphale",
+      "hémisphères cérébraux",
+      "substance grise",
+      "écorce cérébrale"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 20,
+    "question": "ក្នុងចំណោម structures ទាំងនេះ structures ណាដែលត្រូវចាត់ទុកថាជា nerfs périphériques ?",
+    "options": [
+      "nerfs crâniens និង nerfs rachidiens",
+      "thalamus និង noyau caudé",
+      "substance blanche",
+      "écorce cérébrale et diencéphale",
+      "mésencéphale et cerveau intermédiaire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 21,
+    "question": "ក្នុងចំណោម pathologies ទាំងណាមួយត្រូវចាត់ទុកថានាំបណ្តាលឲ្យកើត coma métabolique :",
+    "options": [
+      "cancer du cerveau",
+      "abcès du cerveau",
+      "hémorragies méningées",
+      "hypoglycémie",
+      "hémorragie cérébrale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 22,
+    "question": "គេចាត់ទុកថាអាចបណ្តាលឲ្យមាន coma par lésions directes sur la structure de la vigilence ដោយ៖",
+    "options": [
+      "tumeur cérébrale",
+      "hypoglycémie",
+      "acido – cétose diabétique",
+      "intoxicatoin aux barbutyriques",
+      "état de choc"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 23,
+    "question": "អាចកើតមាន troubles de conscience កាលណាមាន៖",
+    "options": [
+      "ការខូច nerfs périphériques",
+      "ការខូច SNA",
+      "ការខូច centres du système nerveux cérébro-spinal",
+      "ការខូច racines sensitives",
+      "ការខូច nerfs moteurs"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 24,
+    "question": "ក្នុងចំណោម structure ទាំងនេះ ណាមួយដែលជារបស់ tronc cérébral ?",
+    "options": [
+      "thalamus",
+      "corps strié",
+      "mésencéphale",
+      "cervelet",
+      "diencéphale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 25,
+    "question": "តើ protubérance annulaire ជាផ្នែកណាមួយនៃ système nerveux ?",
+    "options": [
+      "hemisphere cérébrale droite",
+      "tronc cérébral",
+      "diencéphale",
+      "hémisphères cérébraux",
+      "cortex cérébral"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 26,
+    "question": "Tronc cérébral កើតឡើងដោយសារការផ្គុំគ្នានៃ៖",
+    "options": [
+      "hémisphères cérébraux និង diencephale",
+      "protubérance, méssencéphale និង bulbe",
+      "cervelet, bulbe និង diencéphale",
+      "thalamus និង corps strié",
+      "pédoncules cérébraux និង cervelet"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "ត្រូវបានចាត់ទុកក្នុង coma toxique ៖",
+    "options": [
+      "intoxication au dépresseur du système nerveux central",
+      "acido-cétose diabétique",
+      "collapsus circulatoire",
+      "hyperthermie > 41oC",
+      "hypoglycémie"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 28,
+    "question": "គេធ្វើ test au mannitol កាលណា៖",
+    "options": [
+      "មាន insuffisance rénale organique",
+      "មាន obstruction urétérale bilatérale",
+      "មាន insuffisance rénale fonctionnelle",
+      "មាន lésions des tubules et glomérulaires",
+      "មាន glomérulonéphrite chronique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 29,
+    "question": "គេធ្វើ test au furosémide កាលណា៖",
+    "options": [
+      "មាន nécrose corticale",
+      "មាន insuffisance rénale fonctionnelle",
+      "មាន lésions tubulaires et glomérulaires",
+      "មាន obstructions des voies excrétrices",
+      "មាន lésions interstitielles et vasculaires"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 30,
+    "question": "Aldostérone ជា hormone របស់៖",
+    "options": [
+      "cortex surrénale",
+      "médullo - surrénale",
+      "post hypophyse",
+      "hypothalamus",
+      "rein"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 31,
+    "question": "Aldostérone គ្រប់គ្រង métabolisme ៖",
+    "options": [
+      "du glucose",
+      "du calcium et de l’eau",
+      "du sodium et potassium",
+      "de l’eau",
+      "des triglycérides et cholesterol"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 32,
+    "question": "ADH គ្រប់គ្រង métabolisme ៖",
+    "options": [
+      "du calcium",
+      "du chlore et hydrogène",
+      "de l’eau",
+      "du potassium",
+      "du magnesium"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 33,
+    "question": "Dans l’IRA, parmi les cinq signes biologiques, un est vrai :",
+    "options": [
+      "urémie",
+      "calcémie",
+      "natrémie",
+      "kaliémie",
+      "créatininémie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 34,
+    "question": "Complication de l’IRC :",
+    "options": [
+      "polyglobulie",
+      "alcalose métabolique",
+      "oedème aigu du poumon",
+      "hypercalcémie",
+      "hypokaliémie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 35,
+    "question": "IRA pré-rénale អាចកើតមានក្នុងករណី៖",
+    "options": [
+      "hypertrophie de la prostate",
+      "obstruction urétérale bilatérale",
+      "glomérulonéphrite aigue",
+      "choc cardiogénique",
+      "calcul rénal"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 36,
+    "question": "ក្នុងចំណោម pathologies ទាំងនេះ ណាមួយអាចបណ្តាលឲ្យមាន IRA post-rénale ?",
+    "options": [
+      "sténose aortique",
+      "péricardite constrictive",
+      "hémorragies",
+      "adénome prostatique",
+      "diarrhées aigues"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 37,
+    "question": "IRA fonctionnelle ខុសពី IRA organique ដោយសារ៖",
+    "options": [
+      "មាន lésions នៅលើ glomérules",
+      "មាន lésions នៅលើ tubes proximal et distal",
+      "មាន lésions interstitielles",
+      "គ្មាន lésions នៅលើ néphrons",
+      "ខូច branche ascendante"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 38,
+    "question": "Créatinine ជា produit de dégradation :",
+    "options": [
+      "du triglycéride",
+      "de la créatine",
+      "du cholestérol",
+      "de l’urée",
+      "de l’albumine"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 39,
+    "question": "Urée sanguine normale :",
+    "options": [
+      "1g/l",
+      "2g/l",
+      "0.3g/l",
+      "3g/l",
+      "5g/l"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 40,
+    "question": "Pathologies ដែលបណ្តាលឲ្យមាន insuffisance rénale ញឹកញាប់ជាងគេ៖",
+    "options": [
+      "pneumonies et broncho-pneumonies",
+      "tuberculose et bronchite aigue",
+      "syndrome méningé et encéphalite",
+      "hypertension artérielle et diabète sucré",
+      "gastrite et hypocalcémie"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 41,
+    "question": "Erythropoiétine ជា substance ដែលត្រូវបញ្ចេញដោយសារ៖",
+    "options": [
+      "glande surrénale",
+      "glande thyroïde",
+      "pancréas endocrine",
+      "hypophyse",
+      "rein"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 42,
+    "question": "Anurie est définie par la diurèse :",
+    "options": [
+      "< 500ml/24h",
+      "entre 800 et 600ml/24h",
+      "<1000ml/24h",
+      "entre 200ml et 300ml/24h",
+      "<100ml/24h"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 43,
+    "question": "Erythropoiétine មានមុខងារ៖",
+    "options": [
+      "ជំរុញការបង្កើត globules blancs",
+      "បង្កើន plaquettes",
+      "ជំរុញការផលិត globules rouges",
+      "immunité",
+      "phagocytose"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 44,
+    "question": "Rénine ជា substance បញ្ចេញដោយសារ៖",
+    "options": [
+      "glomérules",
+      "anse de Henlé",
+      "appareil juxtglomérulaire",
+      "surrénale",
+      "artérioles afférentes"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 45,
+    "question": "H2O ត្រូវបាន réabsorbée",
+    "options": [
+      "85% នៅ tube proximal និង 14% នៅ tube distal",
+      "80% នៅ tube distal",
+      "14% នៅ tube proximal",
+      "50% នៅ anse de Henlé",
+      "100% នៅ tube distal"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 46,
+    "question": "Système nerveux végétatif ៖",
+    "options": [
+      "ទំនាក់ទំនងគ្នារវាងបុគ្គលម្នាក់ទៅម្នាក់ទៀត",
+      "ការគិតពិចារណា",
+      "ការមើលឃើញ",
+      "ការសម្រេចចិត្ត",
+      "ការទ្រទ្រង់ជីវិតរស់នៅ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 47,
+    "question": "Système nerveux cérébro-spinal គឺជា៖",
+    "options": [
+      "système de la vie de relation",
+      "système nerveux autonome",
+      "système orthosympatique",
+      "système parasympatique",
+      "système nerveux involontaire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 48,
+    "question": "Système nerveux cérébro spinal មានមុខងារ៖",
+    "options": [
+      "គ្រប់គ្រងដំណើរការនៃ milieu interieur",
+      "គ្រប់គ្រងដំណើរការនៃ glandes endocrines",
+      "រៀបចំដំណើរការនៃ viscères",
+      "ទំនាក់ទំនង និងបែបវិភាគខ្លួន ការគិតដឹងឬឃើញ",
+      "គ្រប់គ្រង metabolisme cellulaire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 49,
+    "question": "RAA ស្ថិតនៅក្នុង៖",
+    "options": [
+      "cortex cérébral",
+      "hémisphere cérébrale droite",
+      "substance réticulaire",
+      "hémisphère cérébrale gauche",
+      "moelle cervicale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 50,
+    "question": "Cortex cérébral គឺជា៖",
+    "options": [
+      "centre nerveux",
+      "voies d’association",
+      "neurones moteurs",
+      "neurones sensitifs",
+      "neurones périphériques"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 51,
+    "question": "Rénine ជា Hormone ផលិតដោយសារ៖",
+    "options": [
+      "glomérules",
+      "anse de Henlé",
+      "appareil juxtglomérulaire",
+      "surrénale",
+      "artérioles afférentes"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 52,
+    "question": "FNA ជា Hormone របស់ ៖",
+    "options": [
+      "cortex surrénal",
+      "reins",
+      "hypothalamus",
+      "oreillettes",
+      "ventricules"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 53,
+    "question": "FNA មានតួនាទី៖",
+    "options": [
+      "ជំរុញ synthèse de la rénine",
+      "បង្កើន syntthèse de l’aldostérone",
+      "បង្កើន réabsorption de sodium",
+      "បន្ថយ pression artérielle",
+      "បង្កើន synthèse de l’ADH"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 54,
+    "question": "Engyme de conversion មាន action នៅកន្លែង",
+    "options": [
+      "ថ្លើម",
+      "ក្រពះ",
+      "intestins",
+      "circulation pulmonaire",
+      "coeur"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 55,
+    "question": "ក្នុងករណីធម្មតា pression oncotique ៖",
+    "options": [
+      "capillaires artériolaires",
+      "artérioles",
+      "capillaires glomérulaires",
+      "niveau vaisseaux sanguine",
+      "artères"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 56,
+    "question": "ADH ជាhormone របស់៖",
+    "options": [
+      "médullo-surrénale",
+      "post hypophyse",
+      "hypothalamus",
+      "cortex surrénal",
+      "rein"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 57,
+    "question": "Centres régulateurs du parasympathique sont situés៖",
+    "options": [
+      "dans le cortex et la zone sous-corticale",
+      "dans la moelle dorsale",
+      "dans la moelle dorso-lombaire",
+      "dans le tronc cérébral et la moelle sacrée",
+      "dans l’hypophyse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 58,
+    "question": "Cervelet ស្ថិតនៅ៖",
+    "options": [
+      "hemispheres cérébraux",
+      "tronc cérébral",
+      "mésencéphale",
+      "protuberance annulaire",
+      "tronc cérébral"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 59,
+    "question": "SRAA មានតួនាទីគ្រប់គ្រង៖",
+    "options": [
+      "fonction de la vigilance",
+      "fréquence cardiaque",
+      "respiration",
+      "motricité des viscères",
+      "vasomotricité"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 60,
+    "question": "Substance blanche ជា",
+    "options": [
+      "centre nerveux",
+      "voies d’association centre centre",
+      "système nerveux périphérique",
+      "système nerveux autonome",
+      "centre nerveux voies d’association"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 61,
+    "question": "Diencéphale ស្ថិតនៅ៖",
+    "options": [
+      "ក្រោយ cervelet",
+      "លើ tronc cérébral",
+      "ក្នុង cortex",
+      "ក្នុង bulbe",
+      "ចន្លោះ hémisphères cérébraux"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 62,
+    "question": "IRA post-rénale អាចកើតឡើងក្នុងករណី៖",
+    "options": [
+      "choc cardiogénique",
+      "obstruction urétérale bilatérale",
+      "péricardite constrictive",
+      "hémorragies",
+      "diarrhées et déshydratation aigues"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 63,
+    "question": "Sodium ត្រូវបាន réabsorbé",
+    "options": [
+      "80% anse de Henlé",
+      "14% tube proximal",
+      "85% tube distal",
+      "85% tube proximal និង 14% tube distal",
+      "100% tube proximal"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 64,
+    "question": "ក្នុង insuffisance rénale severe៖",
+    "options": [
+      "créatininémie = 90 µmol/l",
+      "cleairance de la créatinine = 100ml/mn",
+      "créatininémie > 300 µmol/l",
+      "clairance de la créatinine = 80ml/mn",
+      "clairance de la créatinine > 70ml/mn"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 65,
+    "question": "Angiotensine I ត្រូវប្រែក្លាយទៅជា angiotensine II ដោយសារ៖",
+    "options": [
+      "rénine",
+      "aldostérone",
+      "angiotensinogène",
+      "enzyme de conversion",
+      "hormone ADH"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 66,
+    "question": "Système sympathique មាន noyau nerveux នៅលើ៖",
+    "options": [
+      "moelle dorso-lombaire",
+      "diencéphale",
+      "bulbe",
+      "hémisphères cérébraux",
+      "protuberance"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 67,
+    "question": "Thalamus ស្ថិតនៅក្នុង៖",
+    "options": [
+      "bulbe",
+      "protubérance annulaire",
+      "moelle dorso-lombaire",
+      "hemispheres cérébraux",
+      "diencéphale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 68,
+    "question": "គេអាចហៅ diencéphale មានម្យ៉ាងទៀតថា៖",
+    "options": [
+      "hémisphere cérébrale droite",
+      "tronc cérébral",
+      "cerveau intermédiaire",
+      "écorce cérébrale",
+      "cortex"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 69,
+    "question": "ក្នុង régulation de la tension artérielle មាន chémo-récepteurs ដែលស្ថិតនៅ",
+    "options": [
+      "sinus carotidien et crosse aortique",
+      "oreillette droite",
+      "nerfs crâniens",
+      "artérioles afférentes",
+      "tronc cérébral"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 70,
+    "question": "Erythropoiétine ជា hormone បញ្ចេញដោយ៖",
+    "options": [
+      "rein",
+      "rate",
+      "pancréas endocrine",
+      "surrénale",
+      "thyroïde"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 71,
+    "question": "Hormone ដែលគ្រប់គ្រង métabolisme របស់ potassium គឺ៖",
+    "options": [
+      "ADH",
+      "aldostérone",
+      "cortisone",
+      "rénine",
+      "nor-adrénaline"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 72,
+    "question": "ក្នុងចំណោម organes ទាំងនេះ ណាមួយដែលមានតួនាទី équilibrateur?",
+    "options": [
+      "protubérance",
+      "pédoncule cérébral",
+      "bulbe",
+      "cervelet",
+      "tronc cérébral"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 73,
+    "question": "ក្នុង Insuffisance rénale fonctionnelle គេត្រូវធ្វើ៖",
+    "options": [
+      "dialyse péritonéale",
+      "transplantation rénale",
+      "test au furosémide ou au mannitol",
+      "hémodialyse",
+      "épuration extrrénale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 74,
+    "question": "អំពី état de coma តើ pathologies ណាមួយដែលអាចបណ្តាលឲ្យមាន engagement cérébral?",
+    "options": [
+      "hypoglycémie",
+      "déshydratation",
+      "intoxication aux insecticides",
+      "hyperglycémie",
+      "hémorragies cérébrales"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 75,
+    "question": "ក្នុង état de coma ក្នុងចំណោម pathologies ទាំងប្រាំនេះ ណាមួយដែលត្រូវចាត់ទុកថាជា cause métabolique",
+    "options": [
+      "traumatisme crânien",
+      "abcès du cerveau",
+      "cancer du cerveau",
+      "hémorragie cérébrale",
+      "diabètes sucré"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 76,
+    "question": "ក្នុង état de coma, pathologie ណាមួយដែលត្រូវចាត់ទុកក្នុងប្រភេទ cause lésionnelle?",
+    "options": [
+      "hyperglycémie",
+      "hypoglycémie",
+      "trauma crânien",
+      "acido-cétose",
+      "déshydratation aigue"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 77,
+    "question": "ក្នុង hormone ណាមួយដែលគ្រប់គ្រង métabolisme de sodium និង potassium?",
+    "options": [
+      "ADH",
+      "ocytocine",
+      "FNA",
+      "aldostérone",
+      "rénine"
+    ],
+    "correctAnswerIndex": 3
+  }
+]
