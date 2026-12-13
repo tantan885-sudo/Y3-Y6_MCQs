@@ -1,0 +1,371 @@
+[
+  {
+    "id": 1,
+    "question": "Patient with IQ of 60 has -",
+    "options": [
+      "Severe M.R.",
+      "Profound M.R.",
+      "Mild Mental Retardation",
+      "Moderate M.R."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "An 18 year old boy came to the psychiatry OPD with a complaint of feeling changed from inside. He described himself as feeling strange as if he is different from his normal self. He was very tense and anxious yet could not point out the precise change in him. This phenomena is best called as:",
+    "options": [
+      "Depersonalization",
+      "Delusional mood",
+      "Over valued idea",
+      "Autochthonous delusion."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Hallucinations which occur at the 'start' of sleep is -",
+    "options": [
+      "Jactatio nocturna capaitis",
+      "Non-spcific hallucinations",
+      "Hypnagogic hallucinations",
+      "Hypnopompic hallucinations"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 4,
+    "question": "A male child of 15 years, with a mental age of 9 years has an IQ of:",
+    "options": [
+      "60",
+      "50",
+      "80",
+      "70"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Knowledge of own disease/illness in Mental status examination",
+    "options": [
+      "Judgement",
+      "Rapport",
+      "Insight",
+      "Orientation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Loss of insight is seen in -",
+    "options": [
+      "Mania",
+      "Anxiety",
+      "Obsessive neurosis",
+      "Schizophrenia"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "Increased suicidal tendency is associated with -",
+    "options": [
+      "Serotonin",
+      "Noradrenaline",
+      "GABA",
+      "Dopamine"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "A person who laughs one minute and cries the next without any clear stimulus is said to have -",
+    "options": [
+      "Incongruent affect",
+      "Euphoria",
+      "Labile affect",
+      "Sptit personality"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "A pt with pneumonia for 5 days is admitted to the hospital. He suddenly ceases to recognize the doctor and staff, thinks that he is in jail and complains of scorpions attacking him. He is in altered sensorium; this condition is:",
+    "options": [
+      "Acute schizophrenia",
+      "Acute paranoia",
+      "Acute delirium",
+      "Acute dementia"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "Tics, hair pulling, nail biting can be treated by ?",
+    "options": [
+      "Mind fullness",
+      "Social habit training",
+      "Habit and response prevention",
+      "No intervention required"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 11,
+    "question": "Impaired insight is evident in -",
+    "options": [
+      "Post Traumatic Stress Disorder",
+      "Psychosis",
+      "Psychosomatic disorder",
+      "Anxiety neurosis"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "Loosening of association is an example of:",
+    "options": [
+      "Perseveration",
+      "Concrete thinking",
+      "Formal thought disorder",
+      "Schneiderian first rank symptoms"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 13,
+    "question": "Asking a patient to interpret a proverb is used as a way of assessing :",
+    "options": [
+      "Judgment",
+      "Impulse control",
+      "Abstract thinking",
+      "Insight",
+      "Intelligence"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 14,
+    "question": "Acting-out in coping skill means :",
+    "options": [
+      "Direct expression of an unconscious impulse in action",
+      "Repetitive fixed pattern of physical action",
+      "inability to carry out specific tasks.",
+      "Psychomotor agitation"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 15,
+    "question": "Disorientation occurs in -",
+    "options": [
+      "Mania",
+      "Schizophrenia",
+      "Organic Brain syndrome",
+      "Depression"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 16,
+    "question": "Perceptual in psychiatry means:",
+    "options": [
+      "Hallucination",
+      "Hypnagogic",
+      "Sensory awareness of the object",
+      "Depersonalization",
+      "Derealization"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 17,
+    "question": "Physiological disturbance associated with mood include",
+    "options": [
+      "Hyperphagia",
+      "Insomnia",
+      "Hyperactivities",
+      "Talkative",
+      "Poor speech"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 18,
+    "question": "Thought process means :",
+    "options": [
+      "A form of magical thinking",
+      "Similar to that of the preoperational phase in children",
+      "Normally found in dreams",
+      "How People think",
+      "Suicidal behavior"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Risk factors for the development of delirium include",
+    "options": [
+      "Increased severity of physical illness",
+      "Suicidal behavior",
+      "Hyperphagia",
+      "Addiction with drug",
+      "Anorexia nervosa"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "Risk factors for the development of Alzheimer Dementia include",
+    "options": [
+      "Increased severity of physical illness",
+      "Older age",
+      "The use of anticholinergic drugs",
+      "Preexisting dementia",
+      "Sleeping problem"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 21,
+    "question": "Emotional resulting from doing something perceived as wrong:",
+    "options": [
+      "Poor Judgment",
+      "Grandiose Ideas",
+      "Guilt",
+      "Confabulation",
+      "Distractibility"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 22,
+    "question": "Psychosis មានន័យថា៖",
+    "options": [
+      "ចង់សំលាប់ខ្លួន",
+      "បាត់បង់ចុះខ្សោយការយល់ដឹងភាពពិតទាំងឡាយដែលនៅជុំវិញខ្លួន",
+      "មានអារម្មណ៍សោកស្តាយក្រោយ",
+      "សំដែងអាកប្បកិរិយាដូចកូនក្មេង"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "Neologism មានន័យថា :",
+    "options": [
+      "មានអារម្មណ៍សង្ស័យថាមានគេចង់តាមធ្វើបាបខ្លួន",
+      "អង្គុយសើចម្នាក់ឯងឥតហេតុផល",
+      "ចុះខ្សោយការចងចាំ",
+      "បង្កើតពាក្យថ្មីដាក់ឈ្មោះឱ្យរបស់អ្វីមួយ",
+      "តម្រេកផ្លូវភេទកើនឡើង"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 24,
+    "question": "ការកើតមាននូវសំទុះចិត្តពីផ្ទុយគ្នាកើតឡើងនៅលើមនុស្សតែម្នាក់និងក្នុងពេលតែមួយគឺជា:",
+    "options": [
+      "Anxiety",
+      "Ambivalence",
+      "Guilt",
+      "Abreaction",
+      "Expansive mood"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 25,
+    "question": "តាមកត្តា Biology មូលហេតុដែលបណ្តាលអោយមានជំងឺ Schizophrenia បណ្តាលមកពី",
+    "options": [
+      "ការកើនឡើងនូវសកម្មភាពរបស់ Dopamine នៅក្នុងខ្លួន",
+      "ការថយចុះនូវសកម្មភាពរបស់ Dopamine នៅក្នុងខ្លួន",
+      "ការប្រើប្រាស់ថ្នាំ Antidepressant រយៈពេលយូរ",
+      "ការគ្រោះថ្នាក់ដោយដាច់សរសៃឈាមនៅក្នុងខួរក្បាល",
+      "ការគិតច្រើនពេក"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 26,
+    "question": "A 23 year – old, male living in Pursat, he come to see the Doctor at KSFH on 30.6.16 This patient brought to the hospital by his mother because of strange behavior, poor sleep, talkative, paranoid ideas, wandering and disorganized speech. These problem stated for 1 week after he had conflict with his neighbor. BP : 12/70 , T : 37, Pulse : 60/mn What is the most likely appropriate treatment for this patient ?",
+    "options": [
+      "Conselling",
+      "Antidepressant",
+      "Antipsychotic",
+      "Rehabilitation",
+      "Psychotherapy"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 27,
+    "question": "A 76-year-old man is diagnosed with dementia of the Alzheimer type. Which of the following chemicals has been most commonly associated with this disease?",
+    "options": [
+      "Peptide neurotransmitter",
+      "Epinephrine",
+      "Dopamine",
+      "Acetylcholine",
+      "Serotonin"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 28,
+    "question": "A 22-year-old male is admitted to hospital for a psychotic illness and was commenced on an antipsychotic medication. Few days later, he complains of feeling anxious and restless. He is unable to keep his legs from moving and has been pacing up and down the corridors. He is distressed by his symptoms and has been expressing suicidal thoughts. His urine drug screen was negative. Select the most likely diagnosis from the following answer:",
+    "options": [
+      "Acute stress reaction",
+      "Agoraphobia",
+      "Akathisia",
+      "Anxious personality disorder",
+      "Benzodiazepine withdrawal"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 29,
+    "question": "A 32-year-old patient is being interviewed in his physician’s office. He eventually answers each question, but he gives long answers with a great deal of tedious and unnecessary detail before doing so. Which of the following symptoms best describes this patient’s presentation?",
+    "options": [
+      "Blocking",
+      "Tangentiality",
+      "Circumstantiality",
+      "Looseness of associations",
+      "Flight of ideas"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 30,
+    "question": "អ្នកជំងឺម្នាក់ជឿយ៉ាងមាំ និងអះអាងថា ខួរក្បាលរបស់គាត់បានរលួយអស់ហើយ។ ចូរជ្រើសរើសយកចម្លើយមួយ ដែលត្រឹមត្រូវជាងគេ",
+    "options": [
+      "Panic disorder",
+      "Somatization disorder",
+      "Somatoform disorder",
+      "Delusion",
+      "Hypochondriasis"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 31,
+    "question": "ការស្នើអោយអ្នកជំងឺបកស្រាយអត្ថន័យនៃសុភាសិត រឺអត្ថន័យបង្កប់នៃប្រយោគណាមួយ គឺជាវិធីសាស្ត្រនៃការវាយតម្លៃទៅលើ",
+    "options": [
+      "Judgment",
+      "Impulse control",
+      "Abstract thinking",
+      "Insight",
+      "Intelligence"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 32,
+    "question": "ចម្លើយខាងក្រោមនេះ តើរោគសញ្ញាណាមួយជារោគសញ្ញារបស់ ជំងឺ Schizophrenia :",
+    "options": [
+      "អារម្មណ៍ ប្រែប្រួលទៅតាមសភាពការណ៍ខាងក្រៅ",
+      "មានអាកប្បកិរិយាចូលចិត្តប្រជាំងនឹងមនុស្សចាស់",
+      "ឆាប់ខឹង និង មួរម៉ៅច្រើន",
+      "អស់សង្ឃឹមក្នុងការរស់នៅ",
+      "ការទទួលអារម្មណ៍ខុស"
+    ],
+    "correctAnswerIndex": 4
+  }
+]
