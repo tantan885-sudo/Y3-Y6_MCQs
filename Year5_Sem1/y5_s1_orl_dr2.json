@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "question": "Larynx est divisé en:",
+    "options": [
+      "2 parties",
+      "3 parties",
+      "4 parties",
+      "5 parties",
+      "6 parties"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Cartilage cricoïde situe:",
+    "options": [
+      "La partie inférieur du larynx",
+      "La partie supérieur du larynx",
+      "La partie moyenne du larynx",
+      "Entre cartilage corniculé et cartilage aryténoïde",
+      "Entre cartilage thyroïd et cartilage épiglottique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "La cartilage cricoïde:",
+    "options": [
+      "1 surface articulaire",
+      "2 surfaces articulaires",
+      "3 surfaces articulaires",
+      "4 surfaces articulaires",
+      "5 surfaces articulaires"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Hautes de la cartilage aryténoïde:",
+    "options": [
+      "10 mm",
+      "15 mm",
+      "20 mm",
+      "25 mm",
+      "30 mm"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "Seul muscle impair de la musculature intrinsèque du larynx:",
+    "options": [
+      "Muscle inter- arytenoïdien",
+      "Muscle thyro-arytenoïdien interne",
+      "Muscle thyro-arytenoïdien externe",
+      "Muscle crico-arytenoïdien latéral",
+      "Muscle thyro-arytenoïdien supérieur"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Muscle dilatateur de la glotte:",
+    "options": [
+      "Muscle crico-aryténoïdien postérieur",
+      "Muscle inter-aryténoïdien",
+      "Muscle thyro-aryténoïdien externe",
+      "Muscle sterno-thyroïdien",
+      "Muscle thyro- hyoïdien"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "Innervation du larynx:",
+    "options": [
+      "Deux branches du X",
+      "Une branche du XI",
+      "Deux branches du IX",
+      "Deux branches du XII",
+      "Une branche du VII"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Commotion laryngée:",
+    "options": [
+      "Pas de lésion macroscopique endolaryngée importante",
+      "Ruptures ligamentaires",
+      "Désinsertions au ni veau de la commissure antérieur",
+      "Désinsertions au ni veau de la commissure postérieur",
+      "Pas de type de laryngospasme"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 9,
+    "question": "Contusions laryngés",
+    "options": [
+      "Lésions musculaires entre le muscle vocale et le périchondre interne",
+      "Fracture des cartilages du larynx",
+      "Pas de ruptures ligamentaires",
+      "Pas de lésions muqueuse endolaryngée",
+      "Luxation des cartilages du larynx"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Fracture cartilage du larynx plus souvent atteint:",
+    "options": [
+      "Cartilage cricoïde",
+      "Cartilage aryténoïde",
+      "Cartilage épiglottique",
+      "Cartilage thyroïde",
+      "Cartilage Santorini"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 11,
+    "question": "Fracture cartilage du larynx plus rare mais plus grave:",
+    "options": [
+      "Cartilage cricoïde",
+      "Cartilage aryténoïde",
+      "Cartilage épiglottique",
+      "Cartilage thyroïde",
+      "Cartilage Santorini"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 12,
+    "question": "Classification lésionnelle de fracture du larynx:",
+    "options": [
+      "1 groupe",
+      "2 groupes",
+      "3 groupes",
+      "4 groupes",
+      "5 groupes"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 13,
+    "question": "Seul signe pathognomonique de traumatisme laryngo-trachéale:",
+    "options": [
+      "La dysphonie",
+      "La dysphagie",
+      "La dyspnée",
+      "Plaie soufflante du cou",
+      "Encombrement pulmonaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "Traumatisme du larynx il faut faire extrême d’urgence:",
+    "options": [
+      "La dyspnée",
+      "La dysphagie",
+      "La dysphonie",
+      "Douleur à la déglutition",
+      "Aphonie avec dyspnée"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "Indication relative dans le traitement chirurgical en cas traumatisme du larynx:",
+    "options": [
+      "Réduction contention d’une fracture légèrement angule, peu déplacée du cartilage thyroï",
+      "Immobilité d’une pli vocal",
+      "Des cartilages aryténoïdes dénudés",
+      "Des larges plaies muqueuses",
+      "Des plaies muqueuses atteignant bord libre du pli vocal"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "Tirage laryngée inspiratoire (les signes habituels de traumatise laryngée):",
+    "options": [
+      "Obstacle glottique",
+      "Obstacle supra glottique",
+      "Obstacle sous glottique",
+      "Obstacle trachéale",
+      "Obstacle glottique et trachéale"
+    ],
+    "correctAnswerIndex": 1
+  }
+]
