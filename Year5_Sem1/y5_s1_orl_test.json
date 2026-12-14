@@ -1,0 +1,841 @@
+[
+  {
+    "id": 1,
+    "question": "Le pharynx ចែកចេញជា:",
+    "options": [
+      "Nasopharynx et oropharynx.",
+      "Nasopharynx et hypopharynx.",
+      "Nasopharynx, oropharynx et hypopharynx.",
+      "Oropharynx et hypopharynx.",
+      "Nasopharynx, oropharynx , laryngo-pharynx et hypopharynx."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "Trompe d’Eutache ស្ថិតនៅក្នុង :",
+    "options": [
+      "Nasopharynx.",
+      "Oropharynx.",
+      "Hypopharynx.",
+      "Nasopharynx et Oropharynx.",
+      "Nasopharynx, Oropharynx et Hypopharynx"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Les amygdale palatine ស្ថិតនៅក្នុង :",
+    "options": [
+      "Nasopharynx.",
+      "Oropharynx.",
+      "Hypopharynx.",
+      "Cavité buccal",
+      "Larynx"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Waldeyer’s Ring មាននៅក្នុង:",
+    "options": [
+      "Nasopharynx et oropharynx.",
+      "Nasopharynx, oropharynx et hypopharynx.",
+      "Nasopharynx et hypopharynx.",
+      "Hypopharynx et naso pharynx",
+      "Hypopharynx et oropharynx."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Amygdalite aigue គឺជា infection:",
+    "options": [
+      "Sur la surface de l’amygdale",
+      "នៅលើតែ pilier de l’amygdale",
+      "នៅលើតែ crypte",
+      "នៅលើតែ substanc",
+      "នៅលើទាំង crypte និង sunstanc"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 6,
+    "question": "Etiologie d’amygdalite aigue គឺ :",
+    "options": [
+      "Bactérie et virus",
+      "Bactérie",
+      "Virus",
+      "Allergie",
+      "Fungique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 7,
+    "question": "Le traitement de l’amygdalite aigue bactérienne ត្រូវព្យាបាល:",
+    "options": [
+      "នៅមជ្ឈមណ្ឌលព្យាបាលជំងឺឯកទេស ORL",
+      "សំរាកនៅផ្ទះដោយខ្ពុលមាត់ជាមួយទឹកអំបិល",
+      "គ្រាន់តែផឹកទឹកអោយច្រើន",
+      "គ្រាន់តែប្រឹងធ្វើការអោយច្រើន",
+      "ត្រូវផឹកទឹកនិងធ្វើការអោយច្រើន"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Complications générale របស់ amygdalite aigue គឺ:",
+    "options": [
+      "RAA, GNA",
+      "Abcès péri amygdalienne",
+      "OMA",
+      "Rhinosinusite aigue",
+      "Laryngite aigue"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 9,
+    "question": "មួយណាដែលមិនមែនជា complication របស់ amygdalite aigue?",
+    "options": [
+      "RAA",
+      "Abcès péri amygdalienne",
+      "OMA",
+      "Rhinosinusite aigue",
+      "Hépatite aigue"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 10,
+    "question": "ជាទូទៅ Abcès pèri-amygdalienne :",
+    "options": [
+      "ប៉ះពាល់តែ amygdale unilatérale និងលើបុរសពេញវ័យជាញឹកញាប់",
+      "ប៉ះពាល់តែ amygdale Bilatérale និងលើបុរសពេញវ័យជាញឹកញាប់",
+      "ភាគច្រើនប៉ះពាល់លើក្មេងៗ",
+      "ច្រើនកើតនៅរដូវក្តៅ",
+      "ច្រើនកើតនៅរដូវត្រជាក់"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Larynx est divisé en:",
+    "options": [
+      "2 parties",
+      "3 parties",
+      "4 parties",
+      "5 parties",
+      "6 parties"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 12,
+    "question": "Cartilage cricoïde situe:",
+    "options": [
+      "La partie inférieur du larynx",
+      "La partie supérieur du larynx",
+      "La partie moyenne du larynx",
+      "Entre cartilage corniculé et cartilage aryténoïde",
+      "Entre cartilage thyroïd et cartilage épiglottique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "La cartilage cricoïde:",
+    "options": [
+      "1 surface articulaire",
+      "2 surfaces articulaires",
+      "3 surfaces articulaires",
+      "4 surfaces articulaires",
+      "5 surfaces articulaires"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "Hautes de la cartilage aryténoïde:",
+    "options": [
+      "10 mm",
+      "15 mm",
+      "20 mm",
+      "25 mm",
+      "30 mm"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 15,
+    "question": "Seul muscle impair de la musculature intrinsèque du larynx:",
+    "options": [
+      "Muscle inter- arytenoïdien",
+      "Muscle thyro-arytenoïdien interne",
+      "Muscle thyro-arytenoïdien externe",
+      "Muscle crico-arytenoïdien latéral",
+      "Muscle thyro-arytenoïdien supérieur"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "Muscle dilatateur de la glotte:",
+    "options": [
+      "Muscle crico-aryténoïdien postérieur",
+      "Muscle inter-aryténoïdien",
+      "Muscle thyro-aryténoïdien externe",
+      "Muscle sterno-thyroïdien",
+      "Muscle thyro- hyoïdien"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 17,
+    "question": "Innervation du larynx:",
+    "options": [
+      "Deux branches du X",
+      "Une branche du XI",
+      "Deux branches du IX",
+      "Deux branches du XII",
+      "Une branche du VII"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 18,
+    "question": "Commotion laryngée:",
+    "options": [
+      "Pas de lésion macroscopique endolaryngée importante",
+      "Ruptures ligamentaires",
+      "Désinsertions au ni veau de la commissure antérieur",
+      "Désinsertions au ni veau de la commissure postérieur",
+      "Pas de type de laryngospasme"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 19,
+    "question": "Contusions laryngés",
+    "options": [
+      "Lésions musculaires entre le muscle vocale et le périchondre interne",
+      "Fracture des cartilages du larynx",
+      "Pas de ruptures ligamentaires",
+      "Pas de lésions muqueuse endolaryngée",
+      "Luxation des cartilages du larynx"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "Fracture cartilage du larynx plus souvent atteint:",
+    "options": [
+      "Cartilage cricoïde",
+      "Cartilage aryténoïde",
+      "Cartilage épiglottique",
+      "Cartilage thyroïde",
+      "Cartilage Santorini"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 21,
+    "question": "Fracture cartilage du larynx plus rare mais plus grave:",
+    "options": [
+      "Cartilage cricoïde",
+      "Cartilage aryténoïde",
+      "Cartilage épiglottique",
+      "Cartilage thyroïde",
+      "Cartilage Santorini"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 22,
+    "question": "Classification lésionnelle de fracture du larynx:",
+    "options": [
+      "1 groupe",
+      "2 groupes",
+      "3 groupes",
+      "4 groupes",
+      "5 groupes"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 23,
+    "question": "Seul signe pathognomonique de traumatisme laryngo-trachéale:",
+    "options": [
+      "La dysphonie",
+      "La dysphagie",
+      "La dyspnée",
+      "Plaie soufflante du cou",
+      "Encombrement pulmonaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 24,
+    "question": "Traumatisme du larynx il faut faire extrême d’urgence:",
+    "options": [
+      "La dyspnée",
+      "La dysphagie",
+      "La dysphonie",
+      "Douleur à la déglutition",
+      "Aphonie avec dyspnée"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 25,
+    "question": "Indication relative dans le traitement chirurgical en cas traumatisme du larynx:",
+    "options": [
+      "Réduction contention d’une fracture légèrement angule, peu déplacée du cartilage thyroï",
+      "Immobilité d’une pli vocal",
+      "Des cartilages aryténoïdes dénudés",
+      "Des larges plaies muqueuses",
+      "Des plaies muqueuses atteignant bord libre du pli vocal"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 26,
+    "question": "Tirage laryngée inspiratoire (les signes habituels de traumatise laryngée):",
+    "options": [
+      "Obstacle glottique",
+      "Obstacle supra glottique",
+      "Obstacle sous glottique",
+      "Obstacle trachéale",
+      "Obstacle glottique et trachéale"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "Le terme \"glotte\" correspond à :",
+    "options": [
+      "La totalité du larynx",
+      "L'ouverture supérieure du larynx",
+      "Le bord libre de l'épiglotte",
+      "Le plan entre les bords libres des cordes vocales",
+      "L’unité fonctionnelle comprenant la bande ventriculaire, la corde vocale et le ventricule"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 28,
+    "question": "Le larynx se divise en 3 étages et correspond à",
+    "options": [
+      "La base de la langue, l'épiglotte et l'étage sous-glottique",
+      "L'épiglotte, le vestibule laryngé et l'espace glottique",
+      "Le vestibule laryngé, le ventricule de Morgani et l'espace sous-glottique",
+      "L'espace sus-glottique, l'espace sous-glottique et l'étage glottique",
+      "Les cordes vocales, l'épiglotte, et le ventricule de Morgani."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "Laquelle des formes suivantes de dyspnée correspond à la dyspnée laryngée?",
+    "options": [
+      "La sibilance expiratoire",
+      "La dyspnée à la fois inspiratoire et expiratoire",
+      "La dyspnée nasale",
+      "La dyspnée pharyngée",
+      "La bradyspnée inspiratoire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 30,
+    "question": "Laquelle des maladies suivantes causant la dyspnée laryngée est la plus fréquente chez le nouveau-né?",
+    "options": [
+      "L'épiglottite",
+      "L'angiome sous-glottique",
+      "La laryngite striduleuse",
+      "Le traumatisme obstétrical",
+      "La laryngomalacie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 31,
+    "question": "Devant un malade ayant une voix rauque et toux persistante depuis des mois avec souvent douleur à la déglutition irridiant dans l'oreille, à quelle maladie faut-il faire l'attention avant tout?",
+    "options": [
+      "Amygdalite aigüe",
+      "Sinusite aigüe",
+      "Laryngite aigüe",
+      "Tuberculose laryngée",
+      "Cancer du larynx"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 32,
+    "question": "L’œdème de Reinke se développe :",
+    "options": [
+      "Sur l’épiglotte",
+      "Sur la luette",
+      "Dans le sinus piriforme",
+      "Dans la vallécule",
+      "Sur la corde vocale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 33,
+    "question": "Lequel des signes suivants n’est pas un signe de laryngite aiguë :",
+    "options": [
+      "Hémoptysie",
+      "Enrouement",
+      "Douleur cervicale",
+      "Rougeur des deux cordes vocales.",
+      "Crises de toux"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 34,
+    "question": "Un barman de 60 ans, gros fumeur, est enroué depuis 4 semaines, se racle la gorge continuellement, a une sensation de corps étranger intralaryngé. Quelle est l’affection la plus probable ?",
+    "options": [
+      "Diverticule de l’hypopharynx",
+      "Paralysie récurrentielle",
+      "Carcinome du larynx",
+      "Goître",
+      "Laryngite"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 35,
+    "question": "La tumeur la plus fréquente du larynx est un",
+    "options": [
+      "Adénocarcinome",
+      "Carcinome lympho-épithélial",
+      "Chondrosarcome",
+      "Carcinome spinocellulaire",
+      "Carcinome adénoïde cystique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 36,
+    "question": "Un enfant présentant un stridor respiratoire aigu qui s’aggrave vous est amené en urgenc Vous diagnostiquez un pseudo-croup. Votre premier traitement est",
+    "options": [
+      "Une laryngotomie",
+      "Une intubation",
+      "Une trachéotomie en urgence",
+      "Une injection de morphine",
+      "Des corticoïdes intraveineux à hautes doses"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 37,
+    "question": "Un stridor inspiratoire passager, sans toux et sans fièvre peut être dû, chez un nourrisson, à une",
+    "options": [
+      "Fistule trachéo-bronchique",
+      "Laryngomalacie",
+      "Asthme",
+      "Trachéo-malacie",
+      "Trachéobronchite"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 38,
+    "question": "Le stridor inspiratoire est typique de :",
+    "options": [
+      "Asthme bronchique",
+      "Insuffisance respiratoire obstructive",
+      "Insuffisance cardiaque",
+      "Insuffisance respiratoire extra-thoracique",
+      "insuffisance respiratoire psychique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 39,
+    "question": "Un jeune garçon de 6 an, sans antécédents pathologiques, est amené par ses parents pour une dysphonie datant de quelques semaines et qui s’est nettement aggravée après la rentrée scolair Il n’y a pas de dyspnée et l’examen fait par le médecin généraliste est normal. Parmi les cinq prépositions suivantes, quel est celle que vous retenez en premier ?",
+    "options": [
+      "Epiglotite chronique",
+      "Dysphonie fonctionnelle",
+      "Papillomatose laryngée",
+      "Paralysie récurrentielle",
+      "Angiome sous-glottique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 40,
+    "question": "Parmi les signes suivants, quel est le premier à survenir dans l’évolution d’un cancer de la corde vocale chez un homme adulte ?",
+    "options": [
+      "Dyspnée",
+      "Dysphonie",
+      "Dysphagie",
+      "Douleur",
+      "Cornage"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 41,
+    "question": "Une dyspnée laryngée fébrile avec dysphagie fait évoquer avant tout",
+    "options": [
+      "Une laryngite sous-glottique",
+      "Un corps étranger bronchique",
+      "Une épiglottite",
+      "Une laryngite striduleuse",
+      "Un stridor laryngé"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 42,
+    "question": "Un enfant de 2 ans présente une dyspnée inspiratoire avec tirage et température à 40°C, abondante salivation. Toute tentative pour l’allonger aggrave sa dyspné Quel diagnostic évoquez-vous ?",
+    "options": [
+      "Angine",
+      "Laryngite sous-glottique",
+      "Pneumopathie",
+      "Epiglottite",
+      "Asthme à commande infectieuse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 43,
+    "question": "Un enfant de 4 ans est hospitalisé en raison d’un état asphyxique par dyspnée laryngé Vous êtes frappé par le refus de l’enfant de se mettre en décubitus dorsal. Quel en est, probablement, la cause ?",
+    "options": [
+      "Laryngite striduleuse",
+      "Laryngite sous-glottite",
+      "Epiglottite aiguë",
+      "Corps étranger laryngé",
+      "Aucune de ces prépositions"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 44,
+    "question": "Parmi les caractères suivants, lequel s’applique à la dyspnée d’origine laryngée ?",
+    "options": [
+      "Bradypnée inspiratoire",
+      "Dyspnée aux deux temps respiratoires",
+      "Bradypnée expiratoire",
+      "Polypnée avec battement des ailes du nez",
+      "Wheezing"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 45,
+    "question": "Quel est le type histologique le plus fréquent des cancers du larynx ?",
+    "options": [
+      "Adénocarcinome",
+      "Sarcome",
+      "Hémato-sarcome",
+      "Carcinome épidermoïde",
+      "Cylindrome"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 46,
+    "question": "Quel est le premier diagnostic à évoquer en présence d’une bradypnée inspiratoire avec tirage et cornage sans dysphagie, d’installation rapide et nocturne chez un enfant fébrile ?",
+    "options": [
+      "Asthme",
+      "Laryngite aiguë",
+      "Corps étranger des voies respiratoires",
+      "Malformation laryngé",
+      "Epiglottite"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 47,
+    "question": "Woodruff’s plexus ស្ថិតនៅក្នុង:",
+    "options": [
+      "Partie antéro-inférieur du cornet supérieur",
+      "Partie supérieur du cornet moyen",
+      "Partie postérieur du cornet inferieur",
+      "Partie antério – inférieur du cornet inférieur",
+      "Partie postérieur du cornet moyen"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 48,
+    "question": "Tâche vasculaire de Kisselbach ស្ថិតនៅក្នុងកន្លែងណានៃ cloison nasal :",
+    "options": [
+      "Antéro- inférieur",
+      "Antéro- supérieur",
+      "Postéro- inférieur",
+      "Postéro- supérieur",
+      "Tous les parties de la cloison nasale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 49,
+    "question": "Sinus maxillaire achieves volume maximum នៅពេល :",
+    "options": [
+      "ពេលកើត",
+      "Au première dentition",
+      "Au deuxiième dentition",
+      "Au scolaire",
+      "Au puberté"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 50,
+    "question": "ក្នុងចំណោម sinus de la face ខាងក្រោមនេះតើមួយណាទាក់ទងនិង ជំងឺSinusite លើក្មេងតូចៗ :",
+    "options": [
+      "Sinus sphénoïdal",
+      "Sinus frontal",
+      "Sinus éthmoïdal",
+      "Sinus maxillaire",
+      "Canal lacrymo-nasal"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 51,
+    "question": "រោគសញ្ញាសំខាន់ៗដែលឃើញនៅលើអ្នកជំងឺមាន Polypose naso sinusienne គឺ:",
+    "options": [
+      "Obstruction nasale; vertige et hypoacousie",
+      "Céphalée ; obstruction nasal et hyposmie",
+      "Vertige ; douleur de la gore et hyposmie",
+      "Douleur de la gorge ; hyposmie et obstruction nasal",
+      "Hyposomie ; hypoacousie et vertige"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 52,
+    "question": "Quel est le point départ le plus habituel du processus polypoide?",
+    "options": [
+      "Sinus sphénoidal",
+      "Sinus éthmoidal antérieur",
+      "Méat inférieur",
+      "Canal naso-frontal",
+      "Sinus maxillaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 53,
+    "question": "Caractère របស់ Polype nasal គឺ:",
+    "options": [
+      "Bilatérale ; translucide; gélactineuse",
+      "Unilatérale; translucide; gélactineuse",
+      "Masse; rouge unilatérale dans le FN",
+      "Masse ulcérante; saignant au contact",
+      "Masse ulcéreuse"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 54,
+    "question": "គេធ្វើ Classification du PNS ជាប៉ុន្មាន Stade:",
+    "options": [
+      "1 Stade",
+      "2 Stade",
+      "3 Stade",
+      "4 Stade",
+      "5 Stade"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 55,
+    "question": "ការធ្វើ Diagnostic របស់ Polypose naso sinusienne ពឹងផ្អែកលើអ្វីខ្លះ?",
+    "options": [
+      "Histoire de la maladie, examen physique et TDM du massif facial",
+      "Examen physique (rhinoscopie antérieur ; endoscopie)et TDM du massif facial",
+      "TDM du massif facial et histoire de la maladie",
+      "Audiogramme, TDM du massif facial et examen du sang",
+      "Examen pan-endoscopie គ្រប់ករណីទាំងអស់"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 56,
+    "question": "Objective សំខាន់ៗក្នុង management de Polypose naso-sinusienne មាន:",
+    "options": [
+      "Elimination des symptômes rhinologiques",
+      "ទប់ស្កាត់កុំអោយទៅជា cancer",
+      "Rétablissement de respiration nasale et olfaction",
+      "Prévention de récidive de Polypose naso-sinusienn",
+      "Elimination des symptômes rhinologiques, Rétablissement de respiration nasale, olfaction et Prévention de récidive de Polypose naso-sinusienne"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 57,
+    "question": "តើការព្យាបាលសំខាន់ៗលើ Polypose naso sinusienne មានអ្វីខ្លះ?",
+    "options": [
+      "Saline irrigation",
+      "Cortico-steroide (oral ou local)",
+      "Anti histaminique, anti leucotriennes",
+      "Décongestant",
+      "Anti-biotique, saline irrigation, cortico-steroide(oral ou local), anti histaminique, anti-leucotriennes et décongestant"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 58,
+    "question": "PNS ត្រូវតែ:",
+    "options": [
+      "វះកាត់ភ្លាមដោយមិនបាច់ traitements médicales",
+      "ត្រូវ traitements médicales នូវពពួក Corticothérapie ជាមុនសិន",
+      "ករណី traitement médicales មិនធូរស្រាលទើបធ្វើការវះកាត់ជាក្រោយ",
+      "បន្ទាប់ពី traitement Corticothérapie local មិនធូរស្រាលត្រូវ traitement chirurgical ហើយបន្តដោយ Corticothérapie local បន្តទៀត.",
+      "ត្រូវ traitement médicales នូវពពួកCorticothérapie ជាមុនសិន, ករណី traitement médicales មិនធូរស្រាលទើបធ្វើរការវះកាត់ជាក្រោយ និង បន្ទាប់ពី traitement Corticothérapie local មិនធូរស្រាលត្រូវ traitement chirurgical ហើយបន្តដោយ Corticothérapie local បន្តទៀត."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 59,
+    "question": "Classification traditionnelle de rhinites allergique :",
+    "options": [
+      "Rhinites allergique saisonnaire et perannuelle",
+      "Rhinitie allergique légère et sévère",
+      "Rhinite allergique aigue et chronique",
+      "Rhinite allergique minime et modérée",
+      "Rhinite allergique intermittent et permanant"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 60,
+    "question": "ចំណាត់ថ្នាក់ថ្មីនៃ Rhinite allergique ( ARIA) គឺ :",
+    "options": [
+      "Rhinite allergique saisonnaire et persistante",
+      "Rhinite allergique légère et sévères",
+      "Rhinite allergique aigue et chronique",
+      "Rhinite allergique légère et modérée",
+      "Rhinite allergique intermittent et permanant"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 61,
+    "question": "La principale complication de rhinite allergique :",
+    "options": [
+      "Niveaux de vie",
+      "Perte d’argent",
+      "Complications vital",
+      "អាចឆ្លងទៅអ្នកជុំវិញខ្លួន",
+      "impact sur la qualité de la vie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 62,
+    "question": "Le co-morbilitié de rhinite allergique are :",
+    "options": [
+      "Rhinosinusite, polypose naso-sinusienne et asthme",
+      "Tumeur nasal maligne",
+      "Epistaxis",
+      "Pneumonie",
+      "Otitie moyen chronique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 63,
+    "question": "រោគសញ្ញារបស់ Rhinite allergique គឺ:",
+    "options": [
+      "Congestion nasale ou obstruction nasale bilatérales",
+      "Rhinorrhée claire et céphalée",
+      "Eternuement en salve et douleur de la gorge",
+      "Prurit nasal et obstruction nasale",
+      "Congestion nasale ou obstruction nasale bilatérales, rhinorrhée claire, eternuement en salve, prurit nasale et ជួនកាលមាន anosmie រួមផ្សំ។"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 64,
+    "question": "រោគសញ្ញាខាងក្រោមនេះគឺជារោគសញ្ញារបស់ Rhinite allergique លើកលែងតែមួយដែលមិនមែនគឺ:",
+    "options": [
+      "Congestion nasal",
+      "Rhinorrhéa claire",
+      "Surdité",
+      "Eternuement et salve",
+      "Prurit nasale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 65,
+    "question": "Diagnostic របស់ Rhinite allergique ផ្អែកទៅលើ:",
+    "options": [
+      "Histoire, examen physique, រក Ig E ក្នុងឈាម et Imagerie (TDM ,IRM )",
+      "Examen physique និងរក Ig E ក្នុងឈាម",
+      "Skin prick test ; nasal smear អាចធ្វើបានគ្រប់គ្រាន់",
+      "រក Ig E ក្នុងឈាម អាចធ្វើរោគវិនិច្ឆ័យបាន",
+      "Imagerie (TDM ,IRM )ជាដំណោះស្រាយចុងក្រោយដើម្បីរករោគវិនិច្ឆ័យ"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 66,
+    "question": "ថ្នាំសំខាន់ៗដែលគេចូលចិត្តប្រើក្នុង RA គឺ:",
+    "options": [
+      "Antihistaminique et décongestants",
+      "Décongestants et anti leucotrienne",
+      "Corticothérapie local, Antihistaminique, Décongestants, Anti leucotrienne et Chromolyn sodium",
+      "Anti leucotrienne et Antihistaminique",
+      "Chromolyn sodium et Décongestants"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 67,
+    "question": "Principe de traitement ក្នុង Rhinite allergique គឺ:",
+    "options": [
+      "Prévention de l’environnement",
+      "Traitement médical",
+      "Immunothérapie",
+      "Chirurgie",
+      "Prévention de l’environnement, traitement médical et immunothérapie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 68,
+    "question": "Allergène សំខាន់ៗបង្ករអោយ Rhinite allergique គឺ:",
+    "options": [
+      "Pollène",
+      "Virus",
+      "Champignon",
+      "Animaux domestique (Chien,Cheuval)",
+      "Pollène, virus, champignon et animaux domestique"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 69,
+    "question": "Syndrôme grippal គឺបណ្តាលមកពី infection ពីពពួក:",
+    "options": [
+      "Virus",
+      "Bactérie",
+      "Fongique",
+      "Allergie"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 70,
+    "question": "Dans le rhinite allergique, Aspect de muqueuse des fosses nasales:",
+    "options": [
+      "Pâle et oedèmatié",
+      "ផ្កាឈូក et oedème",
+      "Atrophie et pâle",
+      "Bleu et atrophie",
+      "Rouge vif et oedèmatié"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
