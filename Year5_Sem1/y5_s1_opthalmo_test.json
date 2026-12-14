@@ -1,0 +1,1608 @@
+[
+  {
+    "id": 1,
+    "question": "The inner layer of the eye is:",
+    "options": [
+      "Cornea",
+      "Sclera",
+      "Uvea",
+      "Retina",
+      "Pupil"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 2,
+    "question": "Medium transparent of the eye is:",
+    "options": [
+      "Iris",
+      "Pupil",
+      "Cornea",
+      "Cataract",
+      "Optic nerve"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Which type of conjunctiva attach to eyelid?",
+    "options": [
+      "Conjunctiva palpebral",
+      "Conjunctiva bulbar",
+      "Conjunctiva fornix",
+      "Conjunctiva scaring"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Oily layer is produced by:",
+    "options": [
+      "Goblet cell",
+      "Gland of Krause and wolfring",
+      "Meibomian glands",
+      "Lacrimal gland"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "What is the inner layer of tear film?",
+    "options": [
+      "Lid layer",
+      "Aqueous layer",
+      "Mucin layer",
+      "Nerve fiber layer",
+      "Ganglion cell layer"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Most inner layer of the cornea is:",
+    "options": [
+      "Endothelium",
+      "Epithelium",
+      "Stroma",
+      "Descemet membrane",
+      "Bowman membrane"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "The thickness of cornea is:",
+    "options": [
+      "440 microns",
+      "500 microns",
+      "540 microns",
+      "600 microns",
+      "640 microns"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Normal intraocular pressure in adult is:",
+    "options": [
+      "5 mm Hg - 10 mm Hg",
+      "10 mm Hg - 20 mm Hg",
+      "20 mm Hg - 25 mm Hg",
+      "20 mm Hg - 30 mm Hg",
+      "10 mm Hg - 30 mm Hg"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Most common composition of vitreous is:",
+    "options": [
+      "Water",
+      "Collagen Fibre",
+      "Hyaluronic acid",
+      "Electrolyte",
+      "Vitamin(C)"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Volume of vitreous is:",
+    "options": [
+      "2 cc",
+      "3 cc",
+      "4 cc",
+      "5 cc",
+      "6 cc"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "The strongest attachment of vitreous locate in:",
+    "options": [
+      "lens capsule",
+      "retinal vessels",
+      "optic nerve",
+      "macula",
+      "Vitreous base"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 12,
+    "question": "Which cell of retina connect between ganglion cell with photoreceptor cell?",
+    "options": [
+      "Amacrine cell",
+      "Horizontal cell",
+      "Muller cell",
+      "Endothelial cell",
+      "Bipolar cell"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 13,
+    "question": "The outer most layer of the retina is:",
+    "options": [
+      "External limiting membrane",
+      "Retinal pigmented epithelium",
+      "Bruch membrane",
+      "Choroid",
+      "Outer segment of photoreceptor cell layer"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "Optic nerve has:",
+    "options": [
+      "2 parts",
+      "3 parts",
+      "4 parts",
+      "5 parts",
+      "6 parts"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "Which extraocular muscle attach near the limbus?",
+    "options": [
+      "Medial rectus",
+      "Lateral rectus",
+      "Superior rectus",
+      "Inferior rectus",
+      "Superior oblique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "How many millimeters from limbus to the insertion of lateral rectus?",
+    "options": [
+      "5.5 mm",
+      "6.9 mm",
+      "6.5 mm",
+      "7.7 mm",
+      "5.9 mm"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "Volume of orbit:",
+    "options": [
+      "20 cm3",
+      "30 cm3",
+      "40 cm3",
+      "50 cm3",
+      "10 cm3"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 18,
+    "question": "The strongest bone of the orbit is:",
+    "options": [
+      "Palatine bone",
+      "Sphenoid bone",
+      "Ethmoid bone",
+      "Zygomatic bone",
+      "Lacrimal bone"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Lateral wall of orbit is:",
+    "options": [
+      "Greater wing of sphenoid bone",
+      "Lesser wing of sphenoid bone",
+      "Palatine bone",
+      "Frontal bone",
+      "Maxillary bone"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "Floor of orbit is:",
+    "options": [
+      "lacrimal bone",
+      "ethmoid bone",
+      "lesser wing of sphenoid bone",
+      "Palatine bone",
+      "frontal bone"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 21,
+    "question": "Longer of nasolacrimal duct is:",
+    "options": [
+      "2 mm",
+      "4 mm",
+      "8 mm",
+      "10 mm",
+      "12 mm"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 22,
+    "question": "Which germ that is responsible for trachoma ?",
+    "options": [
+      "Adenovirus",
+      "Chlamydia",
+      "Coxaki virus",
+      "Staphylococus",
+      "Streptococus"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "Side effect of topical steroid to eye ?",
+    "options": [
+      "Conjunctivitis",
+      "Decrease intraocular pressure",
+      "Increase intraocular inflammation",
+      "Decrease risk of cornea ulcer",
+      "Increase intraocular and cataract"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 24,
+    "question": "The young lady had chemical injury with acid on both eyes about 3 months ago then she develop severe dry eye. What is the common cause of severe dry eye for this patient?",
+    "options": [
+      "Lacrimal gland injury",
+      "Corneal scarring",
+      "Allergy with substance injury",
+      "Conjunctiva scarring and fibrosis",
+      "Pterygium"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 25,
+    "question": "A 25-year-old man had many episodes of bacterial conjunctivitis on the right eye about 2 months ago. He is on treatment topical antibiotic and a lubricant eye drop. What is the common cause of recurrent bacterial conjunctivitis for this patient?",
+    "options": [
+      "Nasolacrimal duct obstruction",
+      "Inflammation of lacrimal sac",
+      "Pumtum stenosis",
+      "Canaliculus obstruction",
+      "Obstruction of valve of Hasner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 26,
+    "question": "A 7 months baby boy comes to ophthalmology departement because his mother concern about the pressure inside the eyes. The doctor said the pressure inside the eye was normal. What is the possible intraocular pressure of the baby?",
+    "options": [
+      "4 mm Hg",
+      "10 mm Hg",
+      "15 mm Hg",
+      "17 mm Hg",
+      "22mm Hg"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "A 75-year-old man has acute dacryocystitis. Appropriate management consists of which of the following procedures?",
+    "options": [
+      "Irrigation of the lacrimal sac",
+      "Oral antibiotics",
+      "Canalicular probing to relieve infection pressure",
+      "Oral steroids",
+      "Observation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "What is the optimal procedure for analysis of the bony orbit?",
+    "options": [
+      "Magnetic resonance imaging",
+      "Contrast enhanced plain X-ray films",
+      "Ultrasound",
+      "Computerized tomography"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "Infection with Chlamydia trachomatis serotypes A-C results in which one of the following?",
+    "options": [
+      "Lymphogranuloma venereum",
+      "Adult inclusion conjunctivitis",
+      "Neonatal inclusion conjunctivitis",
+      "Trachoma"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "Failure to treat gonococcal conjunctivitis may lead to which of the following conditions?",
+    "options": [
+      "Necrotizing scleritis",
+      "Orbital cellulitis",
+      "Corneal ulceration and perforation",
+      "Chancre formation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 31,
+    "question": "Which layer of the cornea is most susceptible to damage from ultraviolet radiation?",
+    "options": [
+      "Bowman membrane",
+      "Endothelial cells",
+      "Epithelial cells",
+      "Stroma",
+      "Descemet membrane"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 32,
+    "question": "What chemical damage is characterized by saponification of fatty acids in cell membranes, tissue pH elevation, and intense intraocular inflammation from penetration of the anterior chamber?",
+    "options": [
+      "Organic solvent",
+      "Weak acid",
+      "Strong acid",
+      "Strong alkali"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 33,
+    "question": "What is the most common pathogen(s) responsible for corneal ulcer in contact lens wearers?",
+    "options": [
+      "Streptococcal species",
+      "Staphylococcal species",
+      "Pseudomonas aeruginosa",
+      "Fungi"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 34,
+    "question": "Which of the following statements does not accurately describe chlamydial conjunctivitis of the newborn?",
+    "options": [
+      "Silver nitrate 1% solution provides prophylaxis.",
+      "Oral erythromycin should be prescribed.",
+      "It is commonly associated with pneumonitis.",
+      "It is the most common infectious cause of neonatal conjunctivitis"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 35,
+    "question": "A 10-month old, full-term gestation, and previously healthy child, presents for further evaluation of leukocoria (white pupil) in his left eye, which was first noted by the child's parents in a recent photograph. A CT scan shows evidence of a mass with localized calcification in the left eye. Which of the following is the most likely cause of the patient's condition?",
+    "options": [
+      "Organized vitreous hemorrhage",
+      "Retinopathy of prematurity",
+      "Coats disease",
+      "Retinoblastoma",
+      "Congenital cataract"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 36,
+    "question": "A 3-month-old infant presents with a history of constant epiphora since birth. On examination the patient appears relatively comfortable and is found to have epiphora with mucopurulent discharge from both eyes. Fluorescein solution is placed into the tear film of each eye, and the patient is noted to have significant retention of the fluorescein dye with failure of the dye to appear in the nose after 15 minutes. The remainder of the exam is normal. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Bilateral conjunctivitis",
+      "Congenital nasolacrimal duct obstruction",
+      "Congenital glaucoma",
+      "Bilateral punctual or canalicular atresia"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 37,
+    "question": "An infant boy presents with hyperacute purulent conjunctivitis. A diagnosis of Neisseria gonorrhoeae conjunctivitis is suspected. Which of the following is the most appropriate next step in the diagnosis?",
+    "options": [
+      "Examine for preauricular adenopathy.",
+      "Corneal culture",
+      "Prompt conjunctival biopsy.",
+      "Gram stain and culture"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 38,
+    "question": "Treatment of pterygium:",
+    "options": [
+      "Oral Medication",
+      "Topical medication",
+      "Wear sunglasses",
+      "Surgery",
+      "Observation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 39,
+    "question": "Cause of follicular conjunctivitis:",
+    "options": [
+      "Bacteria",
+      "Allergy",
+      "Virus",
+      "Fungus",
+      "Conjunctiva foreign body"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 40,
+    "question": "WHO grading of trachoma, Surgical intervention in:",
+    "options": [
+      "TF",
+      "TT",
+      "TS",
+      "CO",
+      "TI"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 41,
+    "question": "Which one is gram negative bacterial infection of the cornea?",
+    "options": [
+      "Staphylococci",
+      "Nocardia",
+      "Pseudomanas",
+      "Enterococci",
+      "Listeria"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 42,
+    "question": "Which germ can penetration to cornea through a healthy cornea epithelium?",
+    "options": [
+      "Neisseria gonorrhoeae",
+      "Staphylococci",
+      "Streptococci",
+      "Nocardia",
+      "Enterococci"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 43,
+    "question": "What is this type of medium for culture in bacterial corneal ulcer?",
+    "image": "https://raw.githubusercontent.com/tantan885-sudo/Y3-Y6_MCQs/refs/heads/main/Year4_s1_pic/Screenshot%202026-12-14%20132402.png",
+    "options": [
+      "Chocolate agar",
+      "Blood agar",
+      "MacConkey",
+      "Lowenstein Jensen medium",
+      "Saboraude dextrose agar"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 44,
+    "question": "Lowenstein Jensen medium use for:",
+    "options": [
+      "Neisseria",
+      "Moraxaella",
+      "Nocardia",
+      "Fungi",
+      "Acanthamoeba"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 45,
+    "question": "Which statement is true about Myopia?",
+    "options": [
+      "Correct with Convex lens",
+      "Correct with Concave lens",
+      "Correct with Cylinder lens",
+      "Cannot correct with laser vision correction",
+      "Advice not to wear glasses"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 46,
+    "question": "Which concentration of atropine (eye drop) use for decrease myopia progression in children?",
+    "options": [
+      "0.1%",
+      "0.01%",
+      "1%",
+      "0.001%",
+      "2%"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 47,
+    "question": "Corneal glue is indicated in case of corneal perforation:",
+    "options": [
+      "Smaller then 2 mm",
+      "Smaller then 3 mm",
+      "Smaller then 4 mm",
+      "Smaller then 5 mm",
+      "Smaller then 6 mm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 48,
+    "question": "Corneal scraping is not indicated in corneal ulcer:",
+    "options": [
+      "Large ulcer",
+      "central ulcer",
+      "not responding to current treatment",
+      "atypical infected organism is suspected",
+      "Small infiltrate and Peripherally located ulcer"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 49,
+    "question": "A 28-year-old woman consult with Cornea and Refractive specialist for myopia correction on both eyes for 10 years ago. She had a stable myopia around 5 years ago with -2.50 D on right eye and -3.00 D on left eye. Investigations show the normal of Corneal topography, intraocular pressure, retinal status and optic nerve. The cornea thickness is 550 micron. Which layer of cornea that is suitable place for laser vision correction ?",
+    "options": [
+      "Endothelim",
+      "Epithelium",
+      "Descemet membrane",
+      "Bowman membrane",
+      "Stroma"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 50,
+    "question": "A 3-year-old boy with recurrent follicular conjunctivitis with linear conjunctiva scarring (Arlt line). What is the best option of treatment for this patient?",
+    "options": [
+      "Lubricant eye drop",
+      "Eye drop antiviral",
+      "Oral Doxycycline",
+      "Oral erythromycine",
+      "Surgical correction"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 51,
+    "question": "តើកោសិកាប្រសាទណាដែលមិនមាននៅក្នុងរ៉េទីន?",
+    "options": [
+      "Müllers",
+      "Bipolar",
+      "Horizontal",
+      "Ganglion",
+      "Photoreceptors"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 52,
+    "question": "Photoreceptors៖ ជ្រើសរើសចម្លើយខាងក្រោមដែលមិនត្រឹមត្រូវ៖",
+    "options": [
+      "Rods responsible for night vision",
+      "Cones responsible for color vision",
+      "Cones are concentrated in fovea",
+      "Cones and got the same quantity as Rods",
+      "Rods are more concentrated all part of retina"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 53,
+    "question": "ជ្រើសរើសចម្លើយត្រឹមត្រូវ អំពី Macula:",
+    "options": [
+      "Responsible for Central and distance vision",
+      "Disease of macula with cause night blindness",
+      "Responsible for blind spot in visual field",
+      "Rod has got the highest concentration",
+      "All of above"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 54,
+    "question": "ជ្រើសរើសចម្លើយត្រឹមត្រូវ ចំពោះ \"សរសៃប្រសាទ Optic បង្កើតឡើងដោយ\"៖",
+    "options": [
+      "Axon of Bipolar Cells",
+      "Axon of Horizontal cells",
+      "Axon of Ganglion Cells",
+      "Axon of Photoreceptor Cells",
+      "All of above"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 55,
+    "question": "តើកោសិកាណាដែលមានចំនួនច្រើនជាងគេនៅក្នុងរ៉េទីន?",
+    "options": [
+      "Cone",
+      "Rod",
+      "Bipolar",
+      "Horizontal",
+      "Ganglion"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 56,
+    "question": "Photo receptors: ជ្រើសរើសចម្លើយដែលមិនត្រឹមត្រូវ",
+    "options": [
+      "Can capture image and convert to electric impulse",
+      "Cone responsible for color and daytime vision",
+      "Rod responsible for night and black and white vision",
+      "Rod had got more number than cone",
+      "Photoreceptor seat on internal limiting membrane"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 57,
+    "question": "ចូរជ្រើសរើសចម្លើយដែលមិនមាននៅក្នុងប្រព័ន្ធ the Visual Sensory system",
+    "options": [
+      "Optic Nerve",
+      "Optic Chiasm",
+      "Optic Tracts",
+      "Mid Brain stem",
+      "Occipital Cortex"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 58,
+    "question": "ឧបករណ៍ទាំងអស់ត្រូវបានប្រើប្រាស់ដើម្បីពិនិត្យរ៉េទីណា លើកលែងតែ៖",
+    "options": [
+      "Slit Lamp with Bi-spheric Lens ( + 78D, +90D )",
+      "Direct Ophthalmoscope",
+      "Indirect Ophthalmoscope",
+      "Retinoscope",
+      "Fundus Camera"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 59,
+    "question": "ជម្ងឺងងឹតពណ៌ (Color Blind/ Deficiency) ភាគច្រើនកើតនៅលើ",
+    "options": [
+      "Men",
+      "Women",
+      "Diabetic patient",
+      "Obese person",
+      "Pregnant lady"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 60,
+    "question": "តើកោសិកាមួយណាដែលមានតួនាទីសម្រាប់មើលឆ្ងាយ",
+    "options": [
+      "Cone",
+      "Rod",
+      "Bipolar cell",
+      "Horizontal cell",
+      "Ganglion cell"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 61,
+    "question": "លក្ខណៈខាងក្រោមជា Risk factor នៃជម្ងឺ Diabetic Retinopathy លើកលែងតែ៖",
+    "options": [
+      "Hyperglycemia",
+      "Duration of diabetes",
+      "Close relation with System Lupus Erythematous",
+      "Blood pressure",
+      "Pregnancy"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 62,
+    "question": "ស្ត្រីមានអាយុ ៥០ឆ្នាំ មានជម្ងឺទឹកនោមផ្អែម ១០ឆ្នាំមកហើយ។ តើអ្នកជម្ងឺនេះមាន Diabetic Retinopathy ប៉ុន្មានភាគរយ?",
+    "options": [
+      "15-30%",
+      "35-50%",
+      "55-65%",
+      "65-85%",
+      "75-90%"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 63,
+    "question": "រោគសញ្ញាខាងក្រោមនេះ មាននៅក្នុង Non Proliferative Diabetic Retinopathy (NPDR), លើកលែងតែ៖",
+    "options": [
+      "Hard exudates",
+      "New vessels at the optic disc",
+      "Intraretinal hemorrhages",
+      "Microaneurysm (MA)",
+      "Dot and blot hemorrhages"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 64,
+    "question": "ជ្រើសរើសចម្លើយដែលត្រឹមត្រូវចំពោះគោលការណ៍សំខាន់នៃការព្យាបាល Diabetic Retinopathy\":",
+    "options": [
+      "Tight control of blood glucose",
+      "Laser photocoagulation",
+      "Intra Vitreal Injection of Anti-VGF, Steroid",
+      "Surgery for Vitreous Hemorrhage",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 65,
+    "question": "ជម្ងឺភ្នែកផ្សេងៗបណ្តាលមកពីជម្ងឺទឹកនោមផ្អែមគឺ (Ocular Manifestation in patient with Diabetic is/ are) :",
+    "options": [
+      "Retinopathy",
+      "Cataract",
+      "Vitreous Hemorrhage",
+      "Glaucoma",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 66,
+    "question": "ជ្រើសរើសចម្លើយត្រឹមត្រូវអំពីភាពពិការភ្នែក របស់អង្គការសុខភាពពិភពលោក គឺគំហើញល្អបំផុតរបស់ភ្នែក៖ (Select the most right answer for Blindness of WHO : Best Corrected Visual Acuity ) :",
+    "options": [
+      "< 3/60",
+      "< 4/60",
+      "< 1/60",
+      "< 6/60",
+      "< 2/60"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 67,
+    "question": "Diabetic Retinopathy pathogenesis:",
+    "options": [
+      "Reduce number of endothel and pericytes",
+      "Loss of vessel wall integrity",
+      "Distension of capillary wall and Causes Microaneurysms",
+      "Breakdown of blood retinal barrier causes leakage of plasma constituents",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 68,
+    "question": "ចំពោះ Microvascular Occlusion in Diabetic Retinopathy: ជ្រើសរើសប្រយោគដែលមិនត្រឹមត្រូវ:",
+    "options": [
+      "Capillary changes",
+      "Deformation of Red blood Cells",
+      "High Blood sugar",
+      "Changes in platelets",
+      "Retinal capillary non-perfusion & hypoxia"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 69,
+    "question": "រោគសញ្ញានៃ Non Prolipherative Diabetic Retinopathy (NPDR) មានដូចខាងក្រោម លើកលែងតែ៖",
+    "options": [
+      "Hard exudates",
+      "Intraretinal hemorrhages",
+      "Macula dystrophy",
+      "Microaneurysm (MA)",
+      "Dot and blot hemorrhages"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 70,
+    "question": "តើរោគសញ្ញាណាមួយដែលមិនត្រឹមត្រូវក្នុង Prolipherative Diabetic Retinopathy (PDR):",
+    "options": [
+      "Neovascularization of the disc (NVD)",
+      "Neovascularization elsewhere in the retina (NVE)",
+      "Pre retinal or vitreous hemorrhages",
+      "Tractional retinal detachment",
+      "Optic Disc edema"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 71,
+    "question": "ឃ្លាខាងក្រោមត្រឹមត្រូវ លើកលែងតែ (All statement below are correct except) :",
+    "options": [
+      "The cornea helps the lens to focus light on the retina",
+      "When looking into the distance the lens is pulled into a 'thin' shape",
+      "The retina reflects most of the light",
+      "The fovea is at the center of the macula region",
+      "The normal ratio of diameters of veins to arteries is 3 : 2"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 72,
+    "question": "ជ្រើសរើសចម្លើយដែលខុសអំពីសរសៃឈាមដុះថ្មី (Select the wrong answer about the News Vessels in retina):",
+    "options": [
+      "Grow in response to failure of the microcirculation in the retina",
+      "Arise from the retina, not the optic disc",
+      "Are fragile and may rupture to release blood",
+      "May be present without obvious background change",
+      "Cause pre-retinal hemorrhage if they rupture"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 73,
+    "question": "ជ្រើសរើសចម្លើយដែលមិនមែនជាផលវិបាកនៃជម្ងឺទឹកនោមផ្អែមទៅលើភ្នែក៖",
+    "options": [
+      "Cataract",
+      "Glaucoma",
+      "Vitreou Hemorrhage",
+      "Neovasculaization on iris",
+      "Posterior Vitreous Detachment"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 74,
+    "question": "ការព្យាបាលនៃ Diabetic Retinopathy/ Maculopathy ដែលល្អជាងគេ :",
+    "options": [
+      "Control of Blood sugar",
+      "Control of Blood pressure",
+      "Laser photocoagulation",
+      "Injection of Anti VGF medication ( eg: Avastin)",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 75,
+    "question": "ថ្នាំប្រឆាំងសរសៃឈាមដុះថ្មីត្រូវបានប្រើប្រាស់សម្រាប់ព្យាបាលជម្ងឺរ៉េទីនខាងក្រោម លើកលែងតែ ( Anti-Vascular Growing Factor ( Anti-VGF) medication):",
+    "options": [
+      "Prolipherative Diabetic Retinopathy (PDR)",
+      "Non Prolipherative Diabetic Retinopathy (NPDR)",
+      "Diabetic Macula edema",
+      "Macular Edema from Branch Retinal Vein Occlusion",
+      "Central Retina Arterial Occlusion"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 76,
+    "question": "ការប្រើ Laser Photocoagulation: ចម្លើយខាងក្រោមត្រឹមត្រូវលើកលែងតែ:",
+    "options": [
+      "Will reduce the risk of Neovascularization of retina",
+      "Will destroy retina tissues",
+      "Can use for both NPDR and PDR",
+      "Will be mostly used for treatment of long standing Vitreous Hemorrhage",
+      "It is safe for eyes with Macula edema"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 77,
+    "question": "អ្នកជម្ងឺទឹកនោមផ្អែមម្នាក់មានគំហើញថយចុះភ្លាមៗ។ ការពិនិត្យខាងក្រោមត្រូវបានធ្វើឡើងបន្តបន្ទាប់លើកលែងតែ",
+    "options": [
+      "Retinoscopy",
+      "Direct ophthalmoscopy",
+      "Indirect ophthalmoscopy",
+      "Slit lamp examination",
+      "Examination with triple mirror"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 78,
+    "question": "នៅក្នុង Diabetic Retinopathy សរសៃឈាមថ្មី (new vessel) កើតឡើងបណ្តាលមកពី",
+    "options": [
+      "Retinal hemorrhage",
+      "Vitreous hemorrhage",
+      "Retinal oedema",
+      "Retinal ischemia",
+      "Retinal breaks"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 79,
+    "question": "ការបាត់បង់គំហើញភ្លាមៗ ហើយមានលក្ខណៈធ្ងន់ធ្ងរបំផុតបណ្តាលមកពី",
+    "options": [
+      "Vitreous hemorrhage",
+      "Optic neuritis",
+      "Central retinal venous occlusion",
+      "Central retina artery occlusion",
+      "Retinal detachment"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 80,
+    "question": "រោគសញ្ញាខាងក្រោមនេះធ្វើឲ្យគំហើញថយចុះក្នុង Diabetic Retinopathy លើកលែងតែ:",
+    "options": [
+      "Maculopathy",
+      "Vitreous haemorrhage",
+      "Cotton-wool spots",
+      "Tractional Retinal Detachement",
+      "Dot haemorrhages"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 81,
+    "question": "មូលហេតុនៃ Rhegmatogenous Retinal Detachment គឺបណ្តាលមកពី",
+    "options": [
+      "Sub Retinal mass",
+      "Retinal Fibrosis",
+      "Retinal Tumor",
+      "Retinal Hole/ Tear",
+      "None of above"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 82,
+    "question": "មូលហេតុនៃ Tractional Retinal Detachment គឺបណ្តាលមកពី",
+    "options": [
+      "Sub Retinal mass",
+      "Retinal Fibrosis",
+      "Retinal Tumor",
+      "Retinal Hole/ Tear",
+      "None of above"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 83,
+    "question": "មូលហេតុនៃ Exudative Retinal Detachment គឺបណ្តាលមកពី",
+    "options": [
+      "Sub Retinal mass",
+      "Retinal Fibrosis",
+      "Diabetic Retinopathy",
+      "Retinal Hole/ Tear",
+      "None of above"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 84,
+    "question": "ហានិភ័យ (Risk Factor) នៃ Rhegmatogenous Retinal Detachment គឺបណ្តាលមកពី៖",
+    "options": [
+      "Vitreous detachment (vitreous traction)",
+      "Lattice degeneration of Peripheral Retina",
+      "High myopia",
+      "Cataract surgery complicated by vitreous loss",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 85,
+    "question": "តើ Symptom ណាមួយដែលមិនមាននៅក្នុង Rhegmatogenous Retinal Detachment?",
+    "options": [
+      "Flashes of light,",
+      "Floaters,",
+      "Transient visual loss ( Amaurosis fugax)",
+      "Curtain or shadow moving over the field of vision,",
+      "Peripheral or central visual loss or both."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 86,
+    "question": "នៅក្នុង Rhegmatogenous Retinal Detachment ការរហែកស្រទាប់រ៉េទីន (retinal tear) ច្រើនប្រទះនៅផ្នែក៖",
+    "options": [
+      "Superior Temporal",
+      "Inferior Temporal",
+      "Superior Nasal",
+      "Inferior Nasal",
+      "Macula area"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 87,
+    "question": "ការព្យាបាល ការរហែកស្រទាប់ (Retina Tear) គឺ",
+    "options": [
+      "Scleral Buckle (ដាក់ក្រវ៉ាត់ក្រាប់ភ្នែក)",
+      "Injection of C3F8 ophthalmic gas",
+      "Vitrectomy and Endo-Laser",
+      "Injection of Silicon oil",
+      "Laser Photocoagulation"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 88,
+    "question": "ការព្យាបាល Retinal Detachment គឺ",
+    "options": [
+      "Scleral Buckle",
+      "Injection of C3F8 ophthalmic gas",
+      "Vitrectomy and Endo-laser",
+      "Injection of Silicon oil",
+      "May Combine all of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 89,
+    "question": "ករណីមាន Peripheral Retinal Degeneration អាចបណ្តាលឲ្យ",
+    "options": [
+      "Branch Retinal Vein Occlusion",
+      "Branch Retinal Arteria Occlusion",
+      "Macula Edema",
+      "Retinal Detachment",
+      "All of above"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 90,
+    "question": "ករណីបាត់បង់គំហើញភ្លាមៗ ហើយពុំមានការឈឺចាប់ភាគច្រើនបណ្តាលមកពីជម្ងឺ៖",
+    "options": [
+      "Central Retinal Thrombosis",
+      "Acute anterior uveitis",
+      "Herpes simplex keratitis (dendritic ulcer)",
+      "Primary open angle glaucoma",
+      "Giant cell arteritis"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 91,
+    "question": "មូលហេតុជួបប្រទះញឹកញាប់ជាងគេនៃ Branch Retinal Vein Occlusion គឺបណ្តាលមកពី",
+    "options": [
+      "Hypertension",
+      "Sub Retinal Mass",
+      "Diabetic Macula Edema",
+      "Neovascular Glaucoma",
+      "Hypermature Cataract"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 92,
+    "question": "នៅក្នុង Branch Retinal Vein Occlusion, កន្លែងដែលបង្កឲ្យស្ទះសរសៃឈាមភាគច្រើនស្ថិតនៅកន្លែង៖",
+    "options": [
+      "Aterio-Veinus Crossing",
+      "At Lamina Cribrosia of optic nerve",
+      "At Pars Plana",
+      "At superior temporal part",
+      "At optic disc"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 93,
+    "question": "ផលវិបាកនៃ Branch Retinal Vein Occlusion មាន៖",
+    "options": [
+      "Sudden decrease vision",
+      "Macula edema",
+      "Vitreous Hemorrhage",
+      "Glaucoma",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 94,
+    "question": "នៅក្នុង Central Retinal Vein Occlusion, កន្លែងដែលបង្កឲ្យស្ទះសរសៃឈាមភាគច្រើនស្ថិតនៅកន្លែង៖",
+    "options": [
+      "Aterio-Veinus Crossing",
+      "At Lamina Cribrosia of optic nerve",
+      "At Pars Plana",
+      "At superior temporal part",
+      "At Ora Serrata"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 95,
+    "question": "មូលហេតុ (Etiology) នៃ Central Retinal Vein Occlusion",
+    "options": [
+      "Atherosclerosis of the adjacent central retinal artery",
+      "Hypertension.",
+      "Optic disc edema.",
+      "Drugs: e.g., oral contraceptives, diuretics.",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 96,
+    "question": "តើផលវិបាកណាមួយមិនមាននៅក្នុង Central Retinal Vein Occlusion",
+    "options": [
+      "Sudden painless decrease vision",
+      "Diffuse retinal hemorrhages in all four quadrants of the retina",
+      "Vitreous Hemorrhage",
+      "Optic disc edema",
+      "All of above"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 97,
+    "question": "មូលហេតុ (Etiology) នៃ Branch Retinal Artery Occlusion, មានដូចខាងក្រោម លើកលែងតែ៖",
+    "options": [
+      "Embolus",
+      "Thrombosis",
+      "Giant cell arteritis",
+      "Systemic lupus erythematosus",
+      "Diabetic Retinopathy"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 98,
+    "question": "ការព្យាបាលនៃ Branch Retinal Artery Occlusion គឺ៖",
+    "options": [
+      "Laser Photocoagulation",
+      "Avastin injection",
+      "C3F8 ophthalmic Gas injection",
+      "Treatment is mostly effective",
+      "Treat any underlying medical problem"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 99,
+    "question": "មូលហេតុ (Etiology) នៃ Central Retinal Artery Occlusion គឺ៖",
+    "options": [
+      "Embolus",
+      "Thrombosis",
+      "Giant cell arteritis",
+      "Systemic Lupus Erythematous",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 100,
+    "question": "តើរោគសញ្ញាណាមួយដែលមិនមាននៅក្នុង Central Retinal Artery Occlusion",
+    "options": [
+      "Whitening of the retina in the posterior pole",
+      "A cherry-red spot in the center of the macula",
+      "Narrowed retinal arterioles",
+      "Intra Retina Hemorrhage",
+      "May have a history of transient visual loss (Amaurosis Fugax)"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 101,
+    "question": "Layers of the cornea:",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 102,
+    "question": "Myopia:",
+    "options": [
+      "Axial length is longer than normal",
+      "Distant object is clear",
+      "Near object is blur",
+      "Both distant and near objects are blurred"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 103,
+    "question": "Hypermetropia or Hyperopia:",
+    "options": [
+      "Axial length is longer than normal",
+      "Distant object is clearer than near",
+      "Minus lenses correct hyperopia",
+      "Cornea is steeper than normal"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 104,
+    "question": "Presbyopia caused by:",
+    "options": [
+      "Ageing change",
+      "Eye trauma",
+      "Chemical burn",
+      "Infection"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 105,
+    "question": "What is the major cause of Cataract:",
+    "options": [
+      "Ageing change",
+      "Eye trauma",
+      "Congenital",
+      "Infection"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 106,
+    "question": "Glaucoma is:",
+    "options": [
+      "Retinopathy",
+      "Optic neuropathy",
+      "Choroid disease",
+      "Low Intraocular pressure"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 107,
+    "question": "Strabismus:",
+    "options": [
+      "Vertical deviation more than Horizontal deviation",
+      "Esotropia is eye turn outward",
+      "Can be treated by surgery or glasses",
+      "Cannot cause amblyopia"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 108,
+    "question": "Cataract:",
+    "options": [
+      "Can be treated by medication",
+      "Phacoemulsification is surgical technique by using ultrasound machine",
+      "Diabetes are not risk of early cataract development",
+      "If untreated cannot cause blind."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 109,
+    "question": "Refractive errors",
+    "options": [
+      "Corrected by contact lenses",
+      "Myopia corrected by plus lens",
+      "Hyperopia corrected by cylindrical lenses",
+      "Astigmatism corrected by minus lenses."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 110,
+    "question": "lipide layer បញ្ចេញមកពី",
+    "options": [
+      "Lacrimal gland",
+      "Meiboman gland",
+      "Conjuntiva goblet cell",
+      "Epithelium of the cornea"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 111,
+    "question": "Mucin layer បញ្ចេញមកពី",
+    "options": [
+      "Lacrimal gland",
+      "Meiboman gland",
+      "Conjuntiva goblet cell",
+      "Epithelium of the cornea"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 112,
+    "question": "កម្រាស់របស់ Lipid layer",
+    "options": [
+      "0.2μm",
+      "0.7μm",
+      "1μm",
+      "0.1μm"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 113,
+    "question": "ស្រទាប់នៅខាងក្រៅនៃកម្រាស់ទឹកភ្នែក:",
+    "options": [
+      "Lipid layer",
+      "Mucin layer",
+      "Aqueuos layer"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 114,
+    "question": "ស្រទាប់ក្រៅបង្អស់នៃ cornea គឺ:",
+    "options": [
+      "Epiderm",
+      "Epithelium",
+      "Bowman layer",
+      "Endothelium",
+      "Stroma"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 115,
+    "question": "មួយណាដែលមិនមែនជាមូលហេតុបណ្តាលអោយភ្នែកស្រលៀង:",
+    "options": [
+      "Congenital",
+      "Trauma",
+      "Chronic progressive external ophthalmoplegia (CPEO)",
+      "Myasthenia gravis",
+      "Medication"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 116,
+    "question": "Sign and Symptom in acute angle closure glaucoma: EXCEPT",
+    "options": [
+      "Blurred vision",
+      "Red eye",
+      "Painful and blurred vision",
+      "Lose for visual field"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 117,
+    "question": "The best choice of treatment in acute angle closure glaucoma is:",
+    "options": [
+      "Anti glaucoma",
+      "Trabeculectomy",
+      "Anti glaucoma follow by peripheral iridectomy (PI)",
+      "Anti glaucoma follow by Trabeculectomy"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 118,
+    "question": "In open angle glaucoma, The patient come to see Doctor in case of:",
+    "options": [
+      "Eye painful",
+      "Lose of Visual field",
+      "Red eye",
+      "Eye irritation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 119,
+    "question": "តើភ្នែកដុះកន្ទុយថ្លែនបណ្តាលមកពីមូលហេតុអ្វីខ្លះ លើកលែងតែ?",
+    "options": [
+      "ការប៉ះទង្គិចលើភ្នាសភ្នែក",
+      "រលាកដោយជាតិគីមី",
+      "ប៉ះកាំរស្មី UV",
+      "ប៉ះកម្តៅ, ខ្យល់",
+      "ប្រើថ្នាំ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 120,
+    "question": "មូលហេតុអ្វីខ្លះដែលបណ្តាលអោយដំបៅកញ្ចក់ភ្នែក លើកលែងតែ?",
+    "options": [
+      "មេរោគទុំលើកញ្ចក់ភ្នែក",
+      "ពាក់ contact lens មិនស្អាត",
+      "ការប៉ះទង្គិចលើកញ្ចក់ភ្នែក",
+      "ការប្រើថ្នាំអង់ទីប៊ីយ៉ូទិច (anti-biotique)"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 121,
+    "question": "ទឹកដក់ក្នុងភ្នែកចែកចេញជាប៉ុន្មានប្រភេទ?",
+    "options": [
+      "មួយប្រភេទ",
+      "ពីរប្រភេទ",
+      "បីប្រភេទ",
+      "បួនប្រភេទ"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 122,
+    "question": "ការព្យាបាលទឹកដក់ក្នុងភ្នែក លើកលែងតែ",
+    "options": [
+      "បន្តក់ថ្នាំភ្នែកបន្ថយសម្ពាធទឹក",
+      "បន្តក់ថ្នាំភ្នែកអង់ទីប៊ីយ៉ូទិច",
+      "ព្យាបាលដោយឡាស៊ែរ",
+      "វះកាត់ធ្វើផ្លូវទឹក"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 123,
+    "question": "រោគសញ្ញាទឹកដក់ក្នុងភ្នែក លើកលែងតែ",
+    "options": [
+      "ភ្នែកក្រហម",
+      "ភ្នែកឈឺចាប់, ចុកគ្រាប់ភ្នែក",
+      "ភ្នែកស្រវាំង",
+      "បាត់ទំហំ",
+      "គ្រាប់ភ្នែកស មិនមានការឈឺចាប់"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 124,
+    "question": "មូលហេតុអ្វីខ្លះដែលបណ្តាលអោយភ្នែកឡើងបាយ លើកលែងតែ?",
+    "options": [
+      "ការប៉ះទង្គិចលើកែវភ្នែក",
+      "ការប្រើថ្នាំជាតិស្តេរ៉ូយ (streoide) យូរពេក",
+      "ជម្ងឺស៊ីស្តេមិច (systemic disease)",
+      "ពីកំណើតតំណរពូជ",
+      "កង្វះវីតាមីន អា"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 125,
+    "question": "អ្វីទៅហៅថាភ្នែកមីញ៉ូប (myopia) លើកលែងតែ?",
+    "options": [
+      "ទំហំគ្រាប់ភ្នែកធំខុសពីធម្មតា",
+      "មើលឃើញជិត",
+      "រូបភាពនៅពីមុខសរសៃបាតភ្នែក",
+      "មើលឃើញឆ្ងាយ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 126,
+    "question": "រោគសញ្ញាភ្នែកមីញ៉ូប (myopia) លើកលែងតែ",
+    "options": [
+      "អានអក្សរកៀកៗភ្នែក",
+      "សម្លឹងមើលអក្សរធ្វើភ្នែកព្រឹមៗ",
+      "មើលឆ្ងាយមិនច្បាស់ មើលជិតច្បាស់",
+      "ភ្នែកក្រហម"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 127,
+    "question": "អ្វីទៅហៅថាភ្នែកអ៊ីពែម៉េត្រូប (Hypermetropice) លើកលែងតែ?",
+    "options": [
+      "ភ្នែកខ្លីខុសពីធម្មតា",
+      "មើលជិតមិនច្បាស់",
+      "រូបភាពនៅពីក្រោយសរសៃបាតភ្នែក",
+      "ទំហំគ្រាប់ភ្នែកធំខុសធម្មតា"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 128,
+    "question": "អ្វីទៅហៅថាភ្នែកប្រេសបាយអូបពា (prebyopia) លើកលែងតែ?",
+    "options": [
+      "កើតឡើងចាប់ពីអាយុ 40 ឆ្នាំឡើងទៅ",
+      "អាកុម៉ូដេហ្សិន (Accommodation) ថយចុះ",
+      "មើលជិតមិនច្បាស់",
+      "មើលឆ្ងាយមិនច្បាស់"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 129,
+    "question": "ការព្យាបាលភ្នែកកំហុសកំណុំរូបភាពមានអ្វីខ្លះលើកលែងតែ?",
+    "options": [
+      "ពាក់វ៉ែនតា",
+      "ពាក់កុងតាក់លែន",
+      "បាញ់កាំរស្មីឡាស៊ែរ",
+      "ព្យាបាលដោយថ្នាំបន្តក់ភ្នែក"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 130,
+    "question": "តើមួយណាដែលមិនមែនជាកម្រាស់ស្រទាប់ទឹកភ្នែក?",
+    "options": [
+      "ស្រទាប់ Oily Layer",
+      "ស្រទាប់ Water Layer",
+      "ស្រទាប់ Mucin layer",
+      "ស្រទាប់ Epithelium"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 131,
+    "question": "ក្មេងកើតមកមាន Dacryostenosis តើមួយណាជាចម្លើយខុស?",
+    "options": [
+      "ត្រូវធ្វើ DCR តែម្តងជាការស្រេច",
+      "ធ្វើ Massage of Lacrymal Sac មុនគេ",
+      "រយៈពេល 6 ខែចាប់ផ្តើមធ្វើ Probing",
+      "រយៈពេល 5 ឆ្នាំឡើងទៅអាចធ្វើ DCR បាន"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 132,
+    "question": "តើចម្លើយមួយណាដែលខុស Management នៃ Strabismus?",
+    "options": [
+      "Correct any refractive Component",
+      "In children, Patching or Occlusion therapy for amblyopia",
+      "Consider muscle Surgery",
+      "Medication treatment"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 133,
+    "question": "ប្រភេទផ្សេងៗនៃកំហុសកំណុំរូបភាពចំពោះកុមារ លើកលែងតែ ៖",
+    "options": [
+      "អាស្ទីកម៉ាត (astigmatism)",
+      "អ៊ីពែម៉េត្រូប (hypermetropia)",
+      "សំលាកកញ្ចក់ភ្នែក",
+      "ភ្នែកមីញ៉ូប (myopia)"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 134,
+    "question": "មូលហេតុនៃភ្នែកមីញ៉ូបកុមារ ៖",
+    "options": [
+      "តំណរពូជ",
+      "ការអានសៀវភៅ ឬ ធ្វើកិច្ចការជិតភ្នែកច្រើន",
+      "ការលេងហ្គេម ក្នុងកុំព្យូទ័រច្រើនម៉ោង",
+      "ញ៉ាំអាហារដែលមានសារជាតិ Carbohydrate ច្រើន",
+      "ទាំងអស់ខាងលើ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 135,
+    "question": "ផលវិបាកធ្ងន់ធ្ងរដែលបណ្តាលមកពីភ្នែកស្រលៀង ៖",
+    "options": [
+      "ជម្ងឺភ្នែកឡើងបាយ",
+      "ជម្ងឺទឹកដក់ក្នុងភ្នែក",
+      "ជម្ងឺភ្នែកខ្ជិល",
+      "ជម្ងឺភ្នែកក្រហម",
+      "ភ្នែកអាស្ទីកម៉ាត"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 136,
+    "question": "ជម្ងឺភ្នែកឡើងបាយទារកបណ្តាលមកពី",
+    "options": [
+      "ការប៉ះទង្គិច",
+      "ត្រូវរបួសចំគ្រាប់ភ្នែក",
+      "ម្តាយមានជម្ងឺស្អួចនៅពេលមានផ្ទៃពោះ",
+      "ជម្ងឺទឹកនោមផ្អែម",
+      "ទាំងអស់ខាងលើ"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 137,
+    "question": "មូលហេតុដែលជាឧបសគ្គជួបញឹកញាប់ជាងគេរបស់ Dacryocystitis?",
+    "options": [
+      "Nasolacrimal duct obstruction",
+      "Diverticula of the lacrimal sac",
+      "Dacryoliths",
+      "Trauma",
+      "Lacrimal sac tumor"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
