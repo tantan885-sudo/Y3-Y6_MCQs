@@ -1,0 +1,417 @@
+[
+  {
+    "id": 1,
+    "question": "Layers of the cornea:",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "Myopia:",
+    "options": [
+      "Axial length is longer than normal",
+      "Distant object is clear",
+      "Near object is blur",
+      "Both distant and near objects are blurred"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Hypermetropia or Hyperopia:",
+    "options": [
+      "Axial length is longer than normal",
+      "Distant object is clearer than near",
+      "Minus lenses correct hyperopia",
+      "Cornea is steeper than normal"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Presbyopia caused by:",
+    "options": [
+      "Ageing change",
+      "Eye trauma",
+      "Chemical burn",
+      "Infection"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "What is the major cause of Cataract:",
+    "options": [
+      "Ageing change",
+      "Eye trauma",
+      "Congenital",
+      "Infection"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Glaucoma is:",
+    "options": [
+      "Retinopathy",
+      "Optic neuropathy",
+      "Choroid disease",
+      "Low Intraocular pressure"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Strabismus:",
+    "options": [
+      "Vertical deviation more than Horizontal deviation",
+      "Esotropia is eye turn outward",
+      "Can be treated by surgery or glasses",
+      "Cannot cause amblyopia"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Cataract:",
+    "options": [
+      "Can be treated by medication",
+      "Phacoemulsification is surgical technique by using ultrasound machine",
+      "Diabetes are not risk of early cataract development",
+      "If untreated cannot cause blind."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Refractive errors",
+    "options": [
+      "Corrected by contact lenses",
+      "Myopia corrected by plus lens",
+      "Hyperopia corrected by cylindrical lenses",
+      "Astigmatism corrected by minus lenses."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "lipide layer បញ្ចេញមកពី",
+    "options": [
+      "Lacrimal gland",
+      "Meiboman gland",
+      "Conjuntiva goblet cell",
+      "Epithelium of the cornea"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 11,
+    "question": "Mucin layer បញ្ចេញមកពី",
+    "options": [
+      "Lacrimal gland",
+      "Meiboman gland",
+      "Conjuntiva goblet cell",
+      "Epithelium of the cornea"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "កម្រាស់របស់ Lipid layer",
+    "options": [
+      "0.2μm",
+      "0.7μm",
+      "1μm",
+      "0.1μm"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 13,
+    "question": "ស្រទាប់នៅខាងក្រៅនៃកម្រាស់ទឹកភ្នែក:",
+    "options": [
+      "Lipid layer",
+      "Mucin layer",
+      "Aqueuos layer"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "ស្រទាប់ក្រៅបង្អស់នៃ cornea គឺ:",
+    "options": [
+      "Epiderm",
+      "Epithelium",
+      "Bowman layer",
+      "Endothelium",
+      "Stroma"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 15,
+    "question": "មួយណាដែលមិនមែនជាមូលហេតុបណ្តាលអោយភ្នែកស្រលៀង:",
+    "options": [
+      "Congenital",
+      "Trauma",
+      "Chronic progressive external ophthalmoplegia (CPEO)",
+      "Myasthenia gravis",
+      "Medication"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 16,
+    "question": "Sign and Symptom in acute angle closure glaucoma: EXCEPT",
+    "options": [
+      "Blurred vision",
+      "Red eye",
+      "Painful and blurred vision",
+      "Lose for visual field"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 17,
+    "question": "The best choice of treatment in acute angle closure glaucoma is:",
+    "options": [
+      "Anti glaucoma",
+      "Trabeculectomy",
+      "Anti glaucoma follow by peripheral iridectomy (PI)",
+      "Anti glaucoma follow by Trabeculectomy"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "In open angle glaucoma, The patient come to see Doctor in case of:",
+    "options": [
+      "Eye painful",
+      "Lose of Visual field",
+      "Red eye",
+      "Eye irritation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "តើភ្នែកដុះកន្ទុយថ្លែនបណ្តាលមកពីមូលហេតុអ្វីខ្លះ លើកលែងតែ?",
+    "options": [
+      "ការប៉ះទង្គិចលើភ្នាសភ្នែក",
+      "រលាកដោយជាតិគីមី",
+      "ប៉ះកាំរស្មី UV",
+      "ប៉ះកម្តៅ, ខ្យល់",
+      "ប្រើថ្នាំ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 20,
+    "question": "មូលហេតុអ្វីខ្លះដែលបណ្តាលអោយដំបៅកញ្ចក់ភ្នែក លើកលែងតែ?",
+    "options": [
+      "មេរោគទុំលើកញ្ចក់ភ្នែក",
+      "ពាក់ contact lens មិនស្អាត",
+      "ការប៉ះទង្គិចលើកញ្ចក់ភ្នែក",
+      "ការប្រើថ្នាំអង់ទីប៊ីយ៉ូទិច (anti-biotique)"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 21,
+    "question": "ទឹកដក់ក្នុងភ្នែកចែកចេញជាប៉ុន្មានប្រភេទ?",
+    "options": [
+      "មួយប្រភេទ",
+      "ពីរប្រភេទ",
+      "បីប្រភេទ",
+      "បួនប្រភេទ"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 22,
+    "question": "ការព្យាបាលទឹកដក់ក្នុងភ្នែក លើកលែងតែ",
+    "options": [
+      "បន្តក់ថ្នាំភ្នែកបន្ថយសម្ពាធទឹក",
+      "បន្តក់ថ្នាំភ្នែកអង់ទីប៊ីយ៉ូទិច",
+      "ព្យាបាលដោយឡាស៊ែរ",
+      "វះកាត់ធ្វើផ្លូវទឹក"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "រោគសញ្ញាទឹកដក់ក្នុងភ្នែក លើកលែងតែ",
+    "options": [
+      "ភ្នែកក្រហម",
+      "ភ្នែកឈឺចាប់, ចុកគ្រាប់ភ្នែក",
+      "ភ្នែកស្រវាំង",
+      "បាត់ទំហំ",
+      "គ្រាប់ភ្នែកស មិនមានការឈឺចាប់"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 24,
+    "question": "មូលហេតុអ្វីខ្លះដែលបណ្តាលអោយភ្នែកឡើងបាយ លើកលែងតែ?",
+    "options": [
+      "ការប៉ះទង្គិចលើកែវភ្នែក",
+      "ការប្រើថ្នាំជាតិស្តេរ៉ូយ (streoide) យូរពេក",
+      "ជម្ងឺស៊ីស្តេមិច (systemic disease)",
+      "ពីកំណើតតំណរពូជ",
+      "កង្វះវីតាមីន អា"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 25,
+    "question": "អ្វីទៅហៅថាភ្នែកមីញ៉ូប (myopia) លើកលែងតែ?",
+    "options": [
+      "ទំហំគ្រាប់ភ្នែកធំខុសពីធម្មតា",
+      "មើលឃើញជិត",
+      "រូបភាពនៅពីមុខសរសៃបាតភ្នែក",
+      "មើលឃើញឆ្ងាយ"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 26,
+    "question": "រោគសញ្ញាភ្នែកមីញ៉ូប (myopia) លើកលែងតែ",
+    "options": [
+      "អានអក្សរកៀកៗភ្នែក",
+      "សម្លឹងមើលអក្សរធ្វើភ្នែកព្រឹមៗ",
+      "មើលឆ្ងាយមិនច្បាស់ មើលជិតច្បាស់",
+      "ភ្នែកក្រហម"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 27,
+    "question": "អ្វីទៅហៅថាភ្នែកអ៊ីពែម៉េត្រូប (Hypermetropice) លើកលែងតែ?",
+    "options": [
+      "ភ្នែកខ្លីខុសពីធម្មតា",
+      "មើលជិតមិនច្បាស់",
+      "រូបភាពនៅពីក្រោយសរសៃបាតភ្នែក",
+      "ទំហំគ្រាប់ភ្នែកធំខុសធម្មតា"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 28,
+    "question": "អ្វីទៅហៅថាភ្នែកប្រេសបាយអូបពា (prebyopia) លើកលែងតែ?",
+    "options": [
+      "កើតឡើងចាប់ពីអាយុ 40 ឆ្នាំឡើងទៅ",
+      "អាកុម៉ូដេហ្សិន (Accommodation) ថយចុះ",
+      "មើលជិតមិនច្បាស់",
+      "មើលឆ្ងាយមិនច្បាស់"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "ការព្យាបាលភ្នែកកំហុសកំណុំរូបភាពមានអ្វីខ្លះលើកលែងតែ?",
+    "options": [
+      "ពាក់វ៉ែនតា",
+      "ពាក់កុងតាក់លែន",
+      "បាញ់កាំរស្មីឡាស៊ែរ",
+      "ព្យាបាលដោយថ្នាំបន្តក់ភ្នែក"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "តើមួយណាដែលមិនមែនជាកម្រាស់ស្រទាប់ទឹកភ្នែក?",
+    "options": [
+      "ស្រទាប់ Oily Layer",
+      "ស្រទាប់ Water Layer",
+      "ស្រទាប់ Mucin layer",
+      "ស្រទាប់ Epithelium"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 31,
+    "question": "ក្មេងកើតមកមាន Dacryostenosis តើមួយណាជាចម្លើយខុស?",
+    "options": [
+      "ត្រូវធ្វើ DCR តែម្តងជាការស្រេច",
+      "ធ្វើ Massage of Lacrymal Sac មុនគេ",
+      "រយៈពេល 6 ខែចាប់ផ្តើមធ្វើ Probing",
+      "រយៈពេល 5 ឆ្នាំឡើងទៅអាចធ្វើ DCR បាន"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 32,
+    "question": "តើចម្លើយមួយណាដែលខុស Management នៃ Strabismus?",
+    "options": [
+      "Correct any refractive Component",
+      "In children, Patching or Occlusion therapy for amblyopia",
+      "Consider muscle Surgery",
+      "Medication treatment"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 33,
+    "question": "ប្រភេទផ្សេងៗនៃកំហុសកំណុំរូបភាពចំពោះកុមារ លើកលែងតែ ៖",
+    "options": [
+      "អាស្ទីកម៉ាត (astigmatism)",
+      "អ៊ីពែម៉េត្រូប (hypermetropia)",
+      "សំលាកកញ្ចក់ភ្នែក",
+      "ភ្នែកមីញ៉ូប (myopia)"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 34,
+    "question": "មូលហេតុនៃភ្នែកមីញ៉ូបកុមារ ៖",
+    "options": [
+      "តំណរពូជ",
+      "ការអានសៀវភៅ ឬ ធ្វើកិច្ចការជិតភ្នែកច្រើន",
+      "ការលេងហ្គេម ក្នុងកុំព្យូទ័រច្រើនម៉ោង",
+      "ញ៉ាំអាហារដែលមានសារជាតិ Carbohydrate ច្រើន",
+      "ទាំងអស់ខាងលើ"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 35,
+    "question": "ផលវិបាកធ្ងន់ធ្ងរដែលបណ្តាលមកពីភ្នែកស្រលៀង ៖",
+    "options": [
+      "ជម្ងឺភ្នែកឡើងបាយ",
+      "ជម្ងឺទឹកដក់ក្នុងភ្នែក",
+      "ជម្ងឺភ្នែកខ្ជិល",
+      "ជម្ងឺភ្នែកក្រហម",
+      "ភ្នែកអាស្ទីកម៉ាត"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 36,
+    "question": "ជម្ងឺភ្នែកឡើងបាយទារកបណ្តាលមកពី",
+    "options": [
+      "ការប៉ះទង្គិច",
+      "ត្រូវរបួសចំគ្រាប់ភ្នែក",
+      "ម្តាយមានជម្ងឺស្អួចនៅពេលមានផ្ទៃពោះ",
+      "ជម្ងឺទឹកនោមផ្អែម",
+      "ទាំងអស់ខាងលើ"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 37,
+    "question": "មូលហេតុដែលជាឧបសគ្គជួបញឹកញាប់ជាងគេរបស់ Dacryocystitis?",
+    "options": [
+      "Nasolacrimal duct obstruction",
+      "Diverticula of the lacrimal sac",
+      "Dacryoliths",
+      "Trauma",
+      "Lacrimal sac tumor"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
