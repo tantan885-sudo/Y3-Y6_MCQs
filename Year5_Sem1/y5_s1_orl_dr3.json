@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Le terme \"glotte\" correspond à :",
+    "options": [
+      "La totalité du larynx",
+      "L'ouverture supérieure du larynx",
+      "Le bord libre de l'épiglotte",
+      "Le plan entre les bords libres des cordes vocales",
+      "L’unité fonctionnelle comprenant la bande ventriculaire, la corde vocale et le ventricule"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 2,
+    "question": "Le larynx se divise en 3 étages et correspond à",
+    "options": [
+      "La base de la langue, l'épiglotte et l'étage sous-glottique",
+      "L'épiglotte, le vestibule laryngé et l'espace glottique",
+      "Le vestibule laryngé, le ventricule de Morgani et l'espace sous-glottique",
+      "L'espace sus-glottique, l'espace sous-glottique et l'étage glottique",
+      "Les cordes vocales, l'épiglotte, et le ventricule de Morgani."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 3,
+    "question": "Laquelle des formes suivantes de dyspnée correspond à la dyspnée laryngée?",
+    "options": [
+      "La sibilance expiratoire",
+      "La dyspnée à la fois inspiratoire et expiratoire",
+      "La dyspnée nasale",
+      "La dyspnée pharyngée",
+      "La bradyspnée inspiratoire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 4,
+    "question": "Laquelle des maladies suivantes causant la dyspnée laryngée est la plus fréquente chez le nouveau-né?",
+    "options": [
+      "L'épiglottite",
+      "L'angiome sous-glottique",
+      "La laryngite striduleuse",
+      "Le traumatisme obstétrical",
+      "La laryngomalacie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "Devant un malade ayant une voix rauque et toux persistante depuis des mois avec souvent douleur à la déglutition irridiant dans l'oreille, à quelle maladie faut-il faire l'attention avant tout?",
+    "options": [
+      "Amygdalite aigüe",
+      "Sinusite aigüe",
+      "Laryngite aigüe",
+      "Tuberculose laryngée",
+      "Cancer du larynx"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 6,
+    "question": "L’œdème de Reinke se développe :",
+    "options": [
+      "Sur l’épiglotte",
+      "Sur la luette",
+      "Dans le sinus piriforme",
+      "Dans la vallécule",
+      "Sur la corde vocale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 7,
+    "question": "Lequel des signes suivants n’est pas un signe de laryngite aiguë :",
+    "options": [
+      "Hémoptysie",
+      "Enrouement",
+      "Douleur cervicale",
+      "Rougeur des deux cordes vocales.",
+      "Crises de toux"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Un barman de 60 ans, gros fumeur, est enroué depuis 4 semaines, se racle la gorge continuellement, a une sensation de corps étranger intralaryngé. Quelle est l’affection la plus probable ?",
+    "options": [
+      "Diverticule de l’hypopharynx",
+      "Paralysie récurrentielle",
+      "Carcinome du larynx",
+      "Goître",
+      "Laryngite"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "La tumeur la plus fréquente du larynx est un",
+    "options": [
+      "Adénocarcinome",
+      "Carcinome lympho-épithélial",
+      "Chondrosarcome",
+      "Carcinome spinocellulaire",
+      "Carcinome adénoïde cystique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 10,
+    "question": "Un enfant présentant un stridor respiratoire aigu qui s’aggrave vous est amené en urgenc Vous diagnostiquez un pseudo-croup. Votre premier traitement est",
+    "options": [
+      "Une laryngotomie",
+      "Une intubation",
+      "Une trachéotomie en urgence",
+      "Une injection de morphine",
+      "Des corticoïdes intraveineux à hautes doses"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 11,
+    "question": "Un stridor inspiratoire passager, sans toux et sans fièvre peut être dû, chez un nourrisson, à une",
+    "options": [
+      "Fistule trachéo-bronchique",
+      "Laryngomalacie",
+      "Asthme",
+      "Trachéo-malacie",
+      "Trachéobronchite"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "Le stridor inspiratoire est typique de :",
+    "options": [
+      "Asthme bronchique",
+      "Insuffisance respiratoire obstructive",
+      "Insuffisance cardiaque",
+      "Insuffisance respiratoire extra-thoracique",
+      "insuffisance respiratoire psychique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "Un jeune garçon de 6 an, sans antécédents pathologiques, est amené par ses parents pour une dysphonie datant de quelques semaines et qui s’est nettement aggravée après la rentrée scolair Il n’y a pas de dyspnée et l’examen fait par le médecin généraliste est normal. Parmi les cinq prépositions suivantes, quel est celle que vous retenez en premier ?",
+    "options": [
+      "Epiglotite chronique",
+      "Dysphonie fonctionnelle",
+      "Papillomatose laryngée",
+      "Paralysie récurrentielle",
+      "Angiome sous-glottique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "Parmi les signes suivants, quel est le premier à survenir dans l’évolution d’un cancer de la corde vocale chez un homme adulte ?",
+    "options": [
+      "Dyspnée",
+      "Dysphonie",
+      "Dysphagie",
+      "Douleur",
+      "Cornage"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 15,
+    "question": "Une dyspnée laryngée fébrile avec dysphagie fait évoquer avant tout",
+    "options": [
+      "Une laryngite sous-glottique",
+      "Un corps étranger bronchique",
+      "Une épiglottite",
+      "Une laryngite striduleuse",
+      "Un stridor laryngé"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 16,
+    "question": "Un enfant de 2 ans présente une dyspnée inspiratoire avec tirage et température à 40°C, abondante salivation. Toute tentative pour l’allonger aggrave sa dyspné Quel diagnostic évoquez-vous ?",
+    "options": [
+      "Angine",
+      "Laryngite sous-glottique",
+      "Pneumopathie",
+      "Epiglottite",
+      "Asthme à commande infectieuse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 17,
+    "question": "Un enfant de 4 ans est hospitalisé en raison d’un état asphyxique par dyspnée laryngé Vous êtes frappé par le refus de l’enfant de se mettre en décubitus dorsal. Quel en est, probablement, la cause ?",
+    "options": [
+      "Laryngite striduleuse",
+      "Laryngite sous-glottite",
+      "Epiglottite aiguë",
+      "Corps étranger laryngé",
+      "Aucune de ces prépositions"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "Parmi les caractères suivants, lequel s’applique à la dyspnée d’origine laryngée ?",
+    "options": [
+      "Bradypnée inspiratoire",
+      "Dyspnée aux deux temps respiratoires",
+      "Bradypnée expiratoire",
+      "Polypnée avec battement des ailes du nez",
+      "Wheezing"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 19,
+    "question": "Quel est le type histologique le plus fréquent des cancers du larynx ?",
+    "options": [
+      "Adénocarcinome",
+      "Sarcome",
+      "Hémato-sarcome",
+      "Carcinome épidermoïde",
+      "Cylindrome"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 20,
+    "question": "Quel est le premier diagnostic à évoquer en présence d’une bradypnée inspiratoire avec tirage et cornage sans dysphagie, d’installation rapide et nocturne chez un enfant fébrile ?",
+    "options": [
+      "Asthme",
+      "Laryngite aiguë",
+      "Corps étranger des voies respiratoires",
+      "Malformation laryngé",
+      "Epiglottite"
+    ],
+    "correctAnswerIndex": 4
+  }
+]
