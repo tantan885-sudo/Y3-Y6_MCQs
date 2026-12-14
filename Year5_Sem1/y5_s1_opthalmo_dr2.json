@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "question": "តើកោសិកាប្រសាទណាដែលមិនមាននៅក្នុងរ៉េទីន?",
+    "options": [
+      "Müllers",
+      "Bipolar",
+      "Horizontal",
+      "Ganglion",
+      "Photoreceptors"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Photoreceptors៖ ជ្រើសរើសចម្លើយខាងក្រោមដែលមិនត្រឹមត្រូវ៖",
+    "options": [
+      "Rods responsible for night vision",
+      "Cones responsible for color vision",
+      "Cones are concentrated in fovea",
+      "Cones and got the same quantity as Rods",
+      "Rods are more concentrated all part of retina"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 3,
+    "question": "ជ្រើសរើសចម្លើយត្រឹមត្រូវ អំពី Macula:",
+    "options": [
+      "Responsible for Central and distance vision",
+      "Disease of macula with cause night blindness",
+      "Responsible for blind spot in visual field",
+      "Rod has got the highest concentration",
+      "All of above"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "ជ្រើសរើសចម្លើយត្រឹមត្រូវ ចំពោះ \"សរសៃប្រសាទ Optic បង្កើតឡើងដោយ\"៖",
+    "options": [
+      "Axon of Bipolar Cells",
+      "Axon of Horizontal cells",
+      "Axon of Ganglion Cells",
+      "Axon of Photoreceptor Cells",
+      "All of above"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "តើកោសិកាណាដែលមានចំនួនច្រើនជាងគេនៅក្នុងរ៉េទីន?",
+    "options": [
+      "Cone",
+      "Rod",
+      "Bipolar",
+      "Horizontal",
+      "Ganglion"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 6,
+    "question": "Photo receptors: ជ្រើសរើសចម្លើយដែលមិនត្រឹមត្រូវ",
+    "options": [
+      "Can capture image and convert to electric impulse",
+      "Cone responsible for color and daytime vision",
+      "Rod responsible for night and black and white vision",
+      "Rod had got more number than cone",
+      "Photoreceptor seat on internal limiting membrane"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 7,
+    "question": "ចូរជ្រើសរើសចម្លើយដែលមិនមាននៅក្នុងប្រព័ន្ធ the Visual Sensory system",
+    "options": [
+      "Optic Nerve",
+      "Optic Chiasm",
+      "Optic Tracts",
+      "Mid Brain stem",
+      "Occipital Cortex"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "ឧបករណ៍ទាំងអស់ត្រូវបានប្រើប្រាស់ដើម្បីពិនិត្យរ៉េទីណា លើកលែងតែ៖",
+    "options": [
+      "Slit Lamp with Bi-spheric Lens ( + 78D, +90D )",
+      "Direct Ophthalmoscope",
+      "Indirect Ophthalmoscope",
+      "Retinoscope",
+      "Fundus Camera"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 9,
+    "question": "ជម្ងឺងងឹតពណ៌ (Color Blind/ Deficiency) ភាគច្រើនកើតនៅលើ",
+    "options": [
+      "Men",
+      "Women",
+      "Diabetic patient",
+      "Obese person",
+      "Pregnant lady"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "តើកោសិកាមួយណាដែលមានតួនាទីសម្រាប់មើលឆ្ងាយ",
+    "options": [
+      "Cone",
+      "Rod",
+      "Bipolar cell",
+      "Horizontal cell",
+      "Ganglion cell"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "លក្ខណៈខាងក្រោមជា Risk factor នៃជម្ងឺ Diabetic Retinopathy លើកលែងតែ៖",
+    "options": [
+      "Hyperglycemia",
+      "Duration of diabetes",
+      "Close relation with System Lupus Erythematous",
+      "Blood pressure",
+      "Pregnancy"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "ស្ត្រីមានអាយុ ៥០ឆ្នាំ មានជម្ងឺទឹកនោមផ្អែម ១០ឆ្នាំមកហើយ។ តើអ្នកជម្ងឺនេះមាន Diabetic Retinopathy ប៉ុន្មានភាគរយ?",
+    "options": [
+      "15-30%",
+      "35-50%",
+      "55-65%",
+      "65-85%",
+      "75-90%"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "រោគសញ្ញាខាងក្រោមនេះ មាននៅក្នុង Non Proliferative Diabetic Retinopathy (NPDR), លើកលែងតែ៖",
+    "options": [
+      "Hard exudates",
+      "New vessels at the optic disc",
+      "Intraretinal hemorrhages",
+      "Microaneurysm (MA)",
+      "Dot and blot hemorrhages"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "ជ្រើសរើសចម្លើយដែលត្រឹមត្រូវចំពោះគោលការណ៍សំខាន់នៃការព្យាបាល Diabetic Retinopathy\":",
+    "options": [
+      "Tight control of blood glucose",
+      "Laser photocoagulation",
+      "Intra Vitreal Injection of Anti-VGF, Steroid",
+      "Surgery for Vitreous Hemorrhage",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "ជម្ងឺភ្នែកផ្សេងៗបណ្តាលមកពីជម្ងឺទឹកនោមផ្អែមគឺ (Ocular Manifestation in patient with Diabetic is/ are) :",
+    "options": [
+      "Retinopathy",
+      "Cataract",
+      "Vitreous Hemorrhage",
+      "Glaucoma",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 16,
+    "question": "ជ្រើសរើសចម្លើយត្រឹមត្រូវអំពីភាពពិការភ្នែក របស់អង្គការសុខភាពពិភពលោក គឺគំហើញល្អបំផុតរបស់ភ្នែក៖ (Select the most right answer for Blindness of WHO : Best Corrected Visual Acuity ) :",
+    "options": [
+      "< 3/60",
+      "< 4/60",
+      "< 1/60",
+      "< 6/60",
+      "< 2/60"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 17,
+    "question": "Diabetic Retinopathy pathogenesis:",
+    "options": [
+      "Reduce number of endothel and pericytes",
+      "Loss of vessel wall integrity",
+      "Distension of capillary wall and Causes Microaneurysms",
+      "Breakdown of blood retinal barrier causes leakage of plasma constituents",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 18,
+    "question": "ចំពោះ Microvascular Occlusion in Diabetic Retinopathy: ជ្រើសរើសប្រយោគដែលមិនត្រឹមត្រូវ:",
+    "options": [
+      "Capillary changes",
+      "Deformation of Red blood Cells",
+      "High Blood sugar",
+      "Changes in platelets",
+      "Retinal capillary non-perfusion & hypoxia"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 19,
+    "question": "រោគសញ្ញានៃ Non Prolipherative Diabetic Retinopathy (NPDR) មានដូចខាងក្រោម លើកលែងតែ៖",
+    "options": [
+      "Hard exudates",
+      "Intraretinal hemorrhages",
+      "Macula dystrophy",
+      "Microaneurysm (MA)",
+      "Dot and blot hemorrhages"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 20,
+    "question": "តើរោគសញ្ញាណាមួយដែលមិនត្រឹមត្រូវក្នុង Prolipherative Diabetic Retinopathy (PDR):",
+    "options": [
+      "Neovascularization of the disc (NVD)",
+      "Neovascularization elsewhere in the retina (NVE)",
+      "Pre retinal or vitreous hemorrhages",
+      "Tractional retinal detachment",
+      "Optic Disc edema"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 21,
+    "question": "ឃ្លាខាងក្រោមត្រឹមត្រូវ លើកលែងតែ (All statement below are correct except) :",
+    "options": [
+      "The cornea helps the lens to focus light on the retina",
+      "When looking into the distance the lens is pulled into a 'thin' shape",
+      "The retina reflects most of the light",
+      "The fovea is at the center of the macula region",
+      "The normal ratio of diameters of veins to arteries is 3 : 2"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 22,
+    "question": "ជ្រើសរើសចម្លើយដែលខុសអំពីសរសៃឈាមដុះថ្មី (Select the wrong answer about the News Vessels in retina):",
+    "options": [
+      "Grow in response to failure of the microcirculation in the retina",
+      "Arise from the retina, not the optic disc",
+      "Are fragile and may rupture to release blood",
+      "May be present without obvious background change",
+      "Cause pre-retinal hemorrhage if they rupture"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "ជ្រើសរើសចម្លើយដែលមិនមែនជាផលវិបាកនៃជម្ងឺទឹកនោមផ្អែមទៅលើភ្នែក៖",
+    "options": [
+      "Cataract",
+      "Glaucoma",
+      "Vitreou Hemorrhage",
+      "Neovasculaization on iris",
+      "Posterior Vitreous Detachment"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 24,
+    "question": "ការព្យាបាលនៃ Diabetic Retinopathy/ Maculopathy ដែលល្អជាងគេ :",
+    "options": [
+      "Control of Blood sugar",
+      "Control of Blood pressure",
+      "Laser photocoagulation",
+      "Injection of Anti VGF medication ( eg: Avastin)",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 25,
+    "question": "ថ្នាំប្រឆាំងសរសៃឈាមដុះថ្មីត្រូវបានប្រើប្រាស់សម្រាប់ព្យាបាលជម្ងឺរ៉េទីនខាងក្រោម លើកលែងតែ ( Anti-Vascular Growing Factor ( Anti-VGF) medication):",
+    "options": [
+      "Prolipherative Diabetic Retinopathy (PDR)",
+      "Non Prolipherative Diabetic Retinopathy (NPDR)",
+      "Diabetic Macula edema",
+      "Macular Edema from Branch Retinal Vein Occlusion",
+      "Central Retina Arterial Occlusion"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 26,
+    "question": "ការប្រើ Laser Photocoagulation: ចម្លើយខាងក្រោមត្រឹមត្រូវលើកលែងតែ:",
+    "options": [
+      "Will reduce the risk of Neovascularization of retina",
+      "Will destroy retina tissues",
+      "Can use for both NPDR and PDR",
+      "Will be mostly used for treatment of long standing Vitreous Hemorrhage",
+      "It is safe for eyes with Macula edema"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 27,
+    "question": "អ្នកជម្ងឺទឹកនោមផ្អែមម្នាក់មានគំហើញថយចុះភ្លាមៗ។ ការពិនិត្យខាងក្រោមត្រូវបានធ្វើឡើងបន្តបន្ទាប់លើកលែងតែ",
+    "options": [
+      "Retinoscopy",
+      "Direct ophthalmoscopy",
+      "Indirect ophthalmoscopy",
+      "Slit lamp examination",
+      "Examination with triple mirror"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 28,
+    "question": "នៅក្នុង Diabetic Retinopathy សរសៃឈាមថ្មី (new vessel) កើតឡើងបណ្តាលមកពី",
+    "options": [
+      "Retinal hemorrhage",
+      "Vitreous hemorrhage",
+      "Retinal oedema",
+      "Retinal ischemia",
+      "Retinal breaks"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "ការបាត់បង់គំហើញភ្លាមៗ ហើយមានលក្ខណៈធ្ងន់ធ្ងរបំផុតបណ្តាលមកពី",
+    "options": [
+      "Vitreous hemorrhage",
+      "Optic neuritis",
+      "Central retinal venous occlusion",
+      "Central retina artery occlusion",
+      "Retinal detachment"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "រោគសញ្ញាខាងក្រោមនេះធ្វើឲ្យគំហើញថយចុះក្នុង Diabetic Retinopathy លើកលែងតែ:",
+    "options": [
+      "Maculopathy",
+      "Vitreous haemorrhage",
+      "Cotton-wool spots",
+      "Tractional Retinal Detachement",
+      "Dot haemorrhages"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 31,
+    "question": "មូលហេតុនៃ Rhegmatogenous Retinal Detachment គឺបណ្តាលមកពី",
+    "options": [
+      "Sub Retinal mass",
+      "Retinal Fibrosis",
+      "Retinal Tumor",
+      "Retinal Hole/ Tear",
+      "None of above"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 32,
+    "question": "មូលហេតុនៃ Tractional Retinal Detachment គឺបណ្តាលមកពី",
+    "options": [
+      "Sub Retinal mass",
+      "Retinal Fibrosis",
+      "Retinal Tumor",
+      "Retinal Hole/ Tear",
+      "None of above"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 33,
+    "question": "មូលហេតុនៃ Exudative Retinal Detachment គឺបណ្តាលមកពី",
+    "options": [
+      "Sub Retinal mass",
+      "Retinal Fibrosis",
+      "Diabetic Retinopathy",
+      "Retinal Hole/ Tear",
+      "None of above"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 34,
+    "question": "ហានិភ័យ (Risk Factor) នៃ Rhegmatogenous Retinal Detachment គឺបណ្តាលមកពី៖",
+    "options": [
+      "Vitreous detachment (vitreous traction)",
+      "Lattice degeneration of Peripheral Retina",
+      "High myopia",
+      "Cataract surgery complicated by vitreous loss",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 35,
+    "question": "តើ Symptom ណាមួយដែលមិនមាននៅក្នុង Rhegmatogenous Retinal Detachment?",
+    "options": [
+      "Flashes of light,",
+      "Floaters,",
+      "Transient visual loss ( Amaurosis fugax)",
+      "Curtain or shadow moving over the field of vision,",
+      "Peripheral or central visual loss or both."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 36,
+    "question": "នៅក្នុង Rhegmatogenous Retinal Detachment ការរហែកស្រទាប់រ៉េទីន (retinal tear) ច្រើនប្រទះនៅផ្នែក៖",
+    "options": [
+      "Superior Temporal",
+      "Inferior Temporal",
+      "Superior Nasal",
+      "Inferior Nasal",
+      "Macula area"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 37,
+    "question": "ការព្យាបាល ការរហែកស្រទាប់ (Retina Tear) គឺ",
+    "options": [
+      "Scleral Buckle (ដាក់ក្រវ៉ាត់ក្រាប់ភ្នែក)",
+      "Injection of C3F8 ophthalmic gas",
+      "Vitrectomy and Endo-Laser",
+      "Injection of Silicon oil",
+      "Laser Photocoagulation"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 38,
+    "question": "ការព្យាបាល Retinal Detachment គឺ",
+    "options": [
+      "Scleral Buckle",
+      "Injection of C3F8 ophthalmic gas",
+      "Vitrectomy and Endo-laser",
+      "Injection of Silicon oil",
+      "May Combine all of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 39,
+    "question": "ករណីមាន Peripheral Retinal Degeneration អាចបណ្តាលឲ្យ",
+    "options": [
+      "Branch Retinal Vein Occlusion",
+      "Branch Retinal Arteria Occlusion",
+      "Macula Edema",
+      "Retinal Detachment",
+      "All of above"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 40,
+    "question": "ករណីបាត់បង់គំហើញភ្លាមៗ ហើយពុំមានការឈឺចាប់ភាគច្រើនបណ្តាលមកពីជម្ងឺ៖",
+    "options": [
+      "Central Retinal Thrombosis",
+      "Acute anterior uveitis",
+      "Herpes simplex keratitis (dendritic ulcer)",
+      "Primary open angle glaucoma",
+      "Giant cell arteritis"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 41,
+    "question": "មូលហេតុជួបប្រទះញឹកញាប់ជាងគេនៃ Branch Retinal Vein Occlusion គឺបណ្តាលមកពី",
+    "options": [
+      "Hypertension",
+      "Sub Retinal Mass",
+      "Diabetic Macula Edema",
+      "Neovascular Glaucoma",
+      "Hypermature Cataract"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "នៅក្នុង Branch Retinal Vein Occlusion, កន្លែងដែលបង្កឲ្យស្ទះសរសៃឈាមភាគច្រើនស្ថិតនៅកន្លែង៖",
+    "options": [
+      "Aterio-Veinus Crossing",
+      "At Lamina Cribrosia of optic nerve",
+      "At Pars Plana",
+      "At superior temporal part",
+      "At optic disc"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 43,
+    "question": "ផលវិបាកនៃ Branch Retinal Vein Occlusion មាន៖",
+    "options": [
+      "Sudden decrease vision",
+      "Macula edema",
+      "Vitreous Hemorrhage",
+      "Glaucoma",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 44,
+    "question": "នៅក្នុង Central Retinal Vein Occlusion, កន្លែងដែលបង្កឲ្យស្ទះសរសៃឈាមភាគច្រើនស្ថិតនៅកន្លែង៖",
+    "options": [
+      "Aterio-Veinus Crossing",
+      "At Lamina Cribrosia of optic nerve",
+      "At Pars Plana",
+      "At superior temporal part",
+      "At Ora Serrata"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 45,
+    "question": "មូលហេតុ (Etiology) នៃ Central Retinal Vein Occlusion",
+    "options": [
+      "Atherosclerosis of the adjacent central retinal artery",
+      "Hypertension.",
+      "Optic disc edema.",
+      "Drugs: e.g., oral contraceptives, diuretics.",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 46,
+    "question": "តើផលវិបាកណាមួយមិនមាននៅក្នុង Central Retinal Vein Occlusion",
+    "options": [
+      "Sudden painless decrease vision",
+      "Diffuse retinal hemorrhages in all four quadrants of the retina",
+      "Vitreous Hemorrhage",
+      "Optic disc edema",
+      "All of above"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 47,
+    "question": "មូលហេតុ (Etiology) នៃ Branch Retinal Artery Occlusion, មានដូចខាងក្រោម លើកលែងតែ៖",
+    "options": [
+      "Embolus",
+      "Thrombosis",
+      "Giant cell arteritis",
+      "Systemic lupus erythematosus",
+      "Diabetic Retinopathy"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 48,
+    "question": "ការព្យាបាលនៃ Branch Retinal Artery Occlusion គឺ៖",
+    "options": [
+      "Laser Photocoagulation",
+      "Avastin injection",
+      "C3F8 ophthalmic Gas injection",
+      "Treatment is mostly effective",
+      "Treat any underlying medical problem"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 49,
+    "question": "មូលហេតុ (Etiology) នៃ Central Retinal Artery Occlusion គឺ៖",
+    "options": [
+      "Embolus",
+      "Thrombosis",
+      "Giant cell arteritis",
+      "Systemic Lupus Erythematous",
+      "All of above"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 50,
+    "question": "តើរោគសញ្ញាណាមួយដែលមិនមាននៅក្នុង Central Retinal Artery Occlusion",
+    "options": [
+      "Whitening of the retina in the posterior pole",
+      "A cherry-red spot in the center of the macula",
+      "Narrowed retinal arterioles",
+      "Intra Retina Hemorrhage",
+      "May have a history of transient visual loss (Amaurosis Fugax)"
+    ],
+    "correctAnswerIndex": 3
+  }
+]
