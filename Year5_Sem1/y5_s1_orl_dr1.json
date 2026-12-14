@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Le pharynx ចែកចេញជា:",
+    "options": [
+      "Nasopharynx et oropharynx.",
+      "Nasopharynx et hypopharynx.",
+      "Nasopharynx, oropharynx et hypopharynx.",
+      "Oropharynx et hypopharynx.",
+      "Nasopharynx, oropharynx , laryngo-pharynx et hypopharynx."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "Trompe d’Eutache ស្ថិតនៅក្នុង :",
+    "options": [
+      "Nasopharynx.",
+      "Oropharynx.",
+      "Hypopharynx.",
+      "Nasopharynx et Oropharynx.",
+      "Nasopharynx, Oropharynx et Hypopharynx"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Les amygdale palatine ស្ថិតនៅក្នុង :",
+    "options": [
+      "Nasopharynx.",
+      "Oropharynx.",
+      "Hypopharynx.",
+      "Cavité buccal",
+      "Larynx"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Waldeyer’s Ring មាននៅក្នុង:",
+    "options": [
+      "Nasopharynx et oropharynx.",
+      "Nasopharynx, oropharynx et hypopharynx.",
+      "Nasopharynx et hypopharynx.",
+      "Hypopharynx et naso pharynx",
+      "Hypopharynx et oropharynx."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Amygdalite aigue គឺជា infection:",
+    "options": [
+      "Sur la surface de l’amygdale",
+      "នៅលើតែ pilier de l’amygdale",
+      "នៅលើតែ crypte",
+      "នៅលើតែ substanc",
+      "នៅលើទាំង crypte និង sunstanc"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 6,
+    "question": "Etiologie d’amygdalite aigue គឺ :",
+    "options": [
+      "Bactérie et virus",
+      "Bactérie",
+      "Virus",
+      "Allergie",
+      "Fungique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 7,
+    "question": "Le traitement de l’amygdalite aigue bactérienne ត្រូវព្យាបាល:",
+    "options": [
+      "នៅមជ្ឈមណ្ឌលព្យាបាលជំងឺឯកទេស ORL",
+      "សំរាកនៅផ្ទះដោយខ្ពុលមាត់ជាមួយទឹកអំបិល",
+      "គ្រាន់តែផឹកទឹកអោយច្រើន",
+      "គ្រាន់តែប្រឹងធ្វើការអោយច្រើន",
+      "ត្រូវផឹកទឹកនិងធ្វើការអោយច្រើន"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Complications générale របស់ amygdalite aigue គឺ:",
+    "options": [
+      "RAA, GNA",
+      "Abcès péri amygdalienne",
+      "OMA",
+      "Rhinosinusite aigue",
+      "Laryngite aigue"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 9,
+    "question": "មួយណាដែលមិនមែនជា complication របស់ amygdalite aigue?",
+    "options": [
+      "RAA",
+      "Abcès péri amygdalienne",
+      "OMA",
+      "Rhinosinusite aigue",
+      "Hépatite aigue"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 10,
+    "question": "ជាទូទៅ Abcès pèri-amygdalienne :",
+    "options": [
+      "ប៉ះពាល់តែ amygdale unilatérale និងលើបុរសពេញវ័យជាញឹកញាប់",
+      "ប៉ះពាល់តែ amygdale Bilatérale និងលើបុរសពេញវ័យជាញឹកញាប់",
+      "ភាគច្រើនប៉ះពាល់លើក្មេងៗ",
+      "ច្រើនកើតនៅរដូវក្តៅ",
+      "ច្រើនកើតនៅរដូវត្រជាក់"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
