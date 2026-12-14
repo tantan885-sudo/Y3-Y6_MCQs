@@ -1,0 +1,592 @@
+[
+  {
+    "id": 1,
+    "question": "The inner layer of the eye is:",
+    "options": [
+      "Cornea",
+      "Sclera",
+      "Uvea",
+      "Retina",
+      "Pupil"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 2,
+    "question": "Medium transparent of the eye is:",
+    "options": [
+      "Iris",
+      "Pupil",
+      "Cornea",
+      "Cataract",
+      "Optic nerve"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Which type of conjunctiva attach to eyelid?",
+    "options": [
+      "Conjunctiva palpebral",
+      "Conjunctiva bulbar",
+      "Conjunctiva fornix",
+      "Conjunctiva scaring"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Oily layer is produced by:",
+    "options": [
+      "Goblet cell",
+      "Gland of Krause and wolfring",
+      "Meibomian glands",
+      "Lacrimal gland"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "What is the inner layer of tear film?",
+    "options": [
+      "Lid layer",
+      "Aqueous layer",
+      "Mucin layer",
+      "Nerve fiber layer",
+      "Ganglion cell layer"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Most inner layer of the cornea is:",
+    "options": [
+      "Endothelium",
+      "Epithelium",
+      "Stroma",
+      "Descemet membrane",
+      "Bowman membrane"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "The thickness of cornea is:",
+    "options": [
+      "440 microns",
+      "500 microns",
+      "540 microns",
+      "600 microns",
+      "640 microns"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Normal intraocular pressure in adult is:",
+    "options": [
+      "5 mm Hg - 10 mm Hg",
+      "10 mm Hg - 20 mm Hg",
+      "20 mm Hg - 25 mm Hg",
+      "20 mm Hg - 30 mm Hg",
+      "10 mm Hg - 30 mm Hg"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Most common composition of vitreous is:",
+    "options": [
+      "Water",
+      "Collagen Fibre",
+      "Hyaluronic acid",
+      "Electrolyte",
+      "Vitamin(C)"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Volume of vitreous is:",
+    "options": [
+      "2 cc",
+      "3 cc",
+      "4 cc",
+      "5 cc",
+      "6 cc"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "The strongest attachment of vitreous locate in:",
+    "options": [
+      "lens capsule",
+      "retinal vessels",
+      "optic nerve",
+      "macula",
+      "Vitreous base"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 12,
+    "question": "Which cell of retina connect between ganglion cell with photoreceptor cell?",
+    "options": [
+      "Amacrine cell",
+      "Horizontal cell",
+      "Muller cell",
+      "Endothelial cell",
+      "Bipolar cell"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 13,
+    "question": "The outer most layer of the retina is:",
+    "options": [
+      "External limiting membrane",
+      "Retinal pigmented epithelium",
+      "Bruch membrane",
+      "Choroid",
+      "Outer segment of photoreceptor cell layer"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "Optic nerve has:",
+    "options": [
+      "2 parts",
+      "3 parts",
+      "4 parts",
+      "5 parts",
+      "6 parts"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "Which extraocular muscle attach near the limbus?",
+    "options": [
+      "Medial rectus",
+      "Lateral rectus",
+      "Superior rectus",
+      "Inferior rectus",
+      "Superior oblique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "How many millimeters from limbus to the insertion of lateral rectus?",
+    "options": [
+      "5.5 mm",
+      "6.9 mm",
+      "6.5 mm",
+      "7.7 mm",
+      "5.9 mm"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "Volume of orbit:",
+    "options": [
+      "20 cm3",
+      "30 cm3",
+      "40 cm3",
+      "50 cm3",
+      "10 cm3"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 18,
+    "question": "The strongest bone of the orbit is:",
+    "options": [
+      "Palatine bone",
+      "Sphenoid bone",
+      "Ethmoid bone",
+      "Zygomatic bone",
+      "Lacrimal bone"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Lateral wall of orbit is:",
+    "options": [
+      "Greater wing of sphenoid bone",
+      "Lesser wing of sphenoid bone",
+      "Palatine bone",
+      "Frontal bone",
+      "Maxillary bone"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "Floor of orbit is:",
+    "options": [
+      "lacrimal bone",
+      "ethmoid bone",
+      "lesser wing of sphenoid bone",
+      "Palatine bone",
+      "frontal bone"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 21,
+    "question": "Longer of nasolacrimal duct is:",
+    "options": [
+      "2 mm",
+      "4 mm",
+      "8 mm",
+      "10 mm",
+      "12 mm"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 22,
+    "question": "Which germ that is responsible for trachoma ?",
+    "options": [
+      "Adenovirus",
+      "Chlamydia",
+      "Coxaki virus",
+      "Staphylococus",
+      "Streptococus"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "Side effect of topical steroid to eye ?",
+    "options": [
+      "Conjunctivitis",
+      "Decrease intraocular pressure",
+      "Increase intraocular inflammation",
+      "Decrease risk of cornea ulcer",
+      "Increase intraocular and cataract"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 24,
+    "question": "The young lady had chemical injury with acid on both eyes about 3 months ago then she develop severe dry eye. What is the common cause of severe dry eye for this patient?",
+    "options": [
+      "Lacrimal gland injury",
+      "Corneal scarring",
+      "Allergy with substance injury",
+      "Conjunctiva scarring and fibrosis",
+      "Pterygium"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 25,
+    "question": "A 25-year-old man had many episodes of bacterial conjunctivitis on the right eye about 2 months ago. He is on treatment topical antibiotic and a lubricant eye drop. What is the common cause of recurrent bacterial conjunctivitis for this patient?",
+    "options": [
+      "Nasolacrimal duct obstruction",
+      "Inflammation of lacrimal sac",
+      "Pumtum stenosis",
+      "Canaliculus obstruction",
+      "Obstruction of valve of Hasner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 26,
+    "question": "A 7 months baby boy comes to ophthalmology departement because his mother concern about the pressure inside the eyes. The doctor said the pressure inside the eye was normal. What is the possible intraocular pressure of the baby?",
+    "options": [
+      "4 mm Hg",
+      "10 mm Hg",
+      "15 mm Hg",
+      "17 mm Hg",
+      "22mm Hg"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "A 75-year-old man has acute dacryocystitis. Appropriate management consists of which of the following procedures?",
+    "options": [
+      "Irrigation of the lacrimal sac",
+      "Oral antibiotics",
+      "Canalicular probing to relieve infection pressure",
+      "Oral steroids",
+      "Observation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "What is the optimal procedure for analysis of the bony orbit?",
+    "options": [
+      "Magnetic resonance imaging",
+      "Contrast enhanced plain X-ray films",
+      "Ultrasound",
+      "Computerized tomography"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "Infection with Chlamydia trachomatis serotypes A-C results in which one of the following?",
+    "options": [
+      "Lymphogranuloma venereum",
+      "Adult inclusion conjunctivitis",
+      "Neonatal inclusion conjunctivitis",
+      "Trachoma"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "Failure to treat gonococcal conjunctivitis may lead to which of the following conditions?",
+    "options": [
+      "Necrotizing scleritis",
+      "Orbital cellulitis",
+      "Corneal ulceration and perforation",
+      "Chancre formation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 31,
+    "question": "Which layer of the cornea is most susceptible to damage from ultraviolet radiation?",
+    "options": [
+      "Bowman membrane",
+      "Endothelial cells",
+      "Epithelial cells",
+      "Stroma",
+      "Descemet membrane"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 32,
+    "question": "What chemical damage is characterized by saponification of fatty acids in cell membranes, tissue pH elevation, and intense intraocular inflammation from penetration of the anterior chamber?",
+    "options": [
+      "Organic solvent",
+      "Weak acid",
+      "Strong acid",
+      "Strong alkali"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 33,
+    "question": "What is the most common pathogen(s) responsible for corneal ulcer in contact lens wearers?",
+    "options": [
+      "Streptococcal species",
+      "Staphylococcal species",
+      "Pseudomonas aeruginosa",
+      "Fungi"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 34,
+    "question": "Which of the following statements does not accurately describe chlamydial conjunctivitis of the newborn?",
+    "options": [
+      "Silver nitrate 1% solution provides prophylaxis.",
+      "Oral erythromycin should be prescribed.",
+      "It is commonly associated with pneumonitis.",
+      "It is the most common infectious cause of neonatal conjunctivitis"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 35,
+    "question": "A 10-month old, full-term gestation, and previously healthy child, presents for further evaluation of leukocoria (white pupil) in his left eye, which was first noted by the child's parents in a recent photograph. A CT scan shows evidence of a mass with localized calcification in the left eye. Which of the following is the most likely cause of the patient's condition?",
+    "options": [
+      "Organized vitreous hemorrhage",
+      "Retinopathy of prematurity",
+      "Coats disease",
+      "Retinoblastoma",
+      "Congenital cataract"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 36,
+    "question": "A 3-month-old infant presents with a history of constant epiphora since birth. On examination the patient appears relatively comfortable and is found to have epiphora with mucopurulent discharge from both eyes. Fluorescein solution is placed into the tear film of each eye, and the patient is noted to have significant retention of the fluorescein dye with failure of the dye to appear in the nose after 15 minutes. The remainder of the exam is normal. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Bilateral conjunctivitis",
+      "Congenital nasolacrimal duct obstruction",
+      "Congenital glaucoma",
+      "Bilateral punctual or canalicular atresia"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 37,
+    "question": "An infant boy presents with hyperacute purulent conjunctivitis. A diagnosis of Neisseria gonorrhoeae conjunctivitis is suspected. Which of the following is the most appropriate next step in the diagnosis?",
+    "options": [
+      "Examine for preauricular adenopathy.",
+      "Corneal culture",
+      "Prompt conjunctival biopsy.",
+      "Gram stain and culture"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 38,
+    "question": "Treatment of pterygium:",
+    "options": [
+      "Oral Medication",
+      "Topical medication",
+      "Wear sunglasses",
+      "Surgery",
+      "Observation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 39,
+    "question": "Cause of follicular conjunctivitis:",
+    "options": [
+      "Bacteria",
+      "Allergy",
+      "Virus",
+      "Fungus",
+      "Conjunctiva foreign body"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 40,
+    "question": "WHO grading of trachoma, Surgical intervention in:",
+    "options": [
+      "TF",
+      "TT",
+      "TS",
+      "CO",
+      "TI"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 41,
+    "question": "Which one is gram negative bacterial infection of the cornea?",
+    "options": [
+      "Staphylococci",
+      "Nocardia",
+      "Pseudomanas",
+      "Enterococci",
+      "Listeria"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 42,
+    "question": "Which germ can penetration to cornea through a healthy cornea epithelium?",
+    "options": [
+      "Neisseria gonorrhoeae",
+      "Staphylococci",
+      "Streptococci",
+      "Nocardia",
+      "Enterococci"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 43,
+    "question": "What is this type of medium for culture in bacterial corneal ulcer?","image": "https://raw.githubusercontent.com/tantan885-sudo/Y3-Y6_MCQs/refs/heads/main/Year4_s1_pic/Screenshot%202026-12-14%20132402.png",
+    "options": [
+      "Chocolate agar",
+      "Blood agar",
+      "MacConkey",
+      "Lowenstein Jensen medium",
+      "Saboraude dextrose agar"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 44,
+    "question": "Lowenstein Jensen medium use for:",
+    "options": [
+      "Neisseria",
+      "Moraxaella",
+      "Nocardia",
+      "Fungi",
+      "Acanthamoeba"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 45,
+    "question": "Which statement is true about Myopia?",
+    "options": [
+      "Correct with Convex lens",
+      "Correct with Concave lens",
+      "Correct with Cylinder lens",
+      "Cannot correct with laser vision correction",
+      "Advice not to wear glasses"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 46,
+    "question": "Which concentration of atropine (eye drop) use for decrease myopia progression in children?",
+    "options": [
+      "0.1%",
+      "0.01%",
+      "1%",
+      "0.001%",
+      "2%"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 47,
+    "question": "Corneal glue is indicated in case of corneal perforation:",
+    "options": [
+      "Smaller then 2 mm",
+      "Smaller then 3 mm",
+      "Smaller then 4 mm",
+      "Smaller then 5 mm",
+      "Smaller then 6 mm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 48,
+    "question": "Corneal scraping is not indicated in corneal ulcer:",
+    "options": [
+      "Large ulcer",
+      "central ulcer",
+      "not responding to current treatment",
+      "atypical infected organism is suspected",
+      "Small infiltrate and Peripherally located ulcer"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 49,
+    "question": "A 28-year-old woman consult with Cornea and Refractive specialist for myopia correction on both eyes for 10 years ago. She had a stable myopia around 5 years ago with -2.50 D on right eye and -3.00 D on left eye. Investigations show the normal of Corneal topography, intraocular pressure, retinal status and optic nerve. The cornea thickness is 550 micron. Which layer of cornea that is suitable place for laser vision correction ?",
+    "options": [
+      "Endothelim",
+      "Epithelium",
+      "Descemet membrane",
+      "Bowman membrane",
+      "Stroma"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 50,
+    "question": "A 3-year-old boy with recurrent follicular conjunctivitis with linear conjunctiva scarring (Arlt line). What is the best option of treatment for this patient?",
+    "options": [
+      "Lubricant eye drop",
+      "Eye drop antiviral",
+      "Oral Doxycycline",
+      "Oral erythromycine",
+      "Surgical correction"
+    ],
+    "correctAnswerIndex": 3
+  }
+]
