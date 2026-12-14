@@ -1,0 +1,289 @@
+[
+  {
+    "id": 1,
+    "question": "Woodruff’s plexus ស្ថិតនៅក្នុង:",
+    "options": [
+      "Partie antéro-inférieur du cornet supérieur",
+      "Partie supérieur du cornet moyen",
+      "Partie postérieur du cornet inferieur",
+      "Partie antério – inférieur du cornet inférieur",
+      "Partie postérieur du cornet moyen"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 2,
+    "question": "Tâche vasculaire de Kisselbach ស្ថិតនៅក្នុងកន្លែងណានៃ cloison nasal :",
+    "options": [
+      "Antéro- inférieur",
+      "Antéro- supérieur",
+      "Postéro- inférieur",
+      "Postéro- supérieur",
+      "Tous les parties de la cloison nasale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Sinus maxillaire achieves volume maximum នៅពេល :",
+    "options": [
+      "ពេលកើត",
+      "Au première dentition",
+      "Au deuxiième dentition",
+      "Au scolaire",
+      "Au puberté"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 4,
+    "question": "ក្នុងចំណោម sinus de la face ខាងក្រោមនេះតើមួយណាទាក់ទងនិង ជំងឺSinusite លើក្មេងតូចៗ :",
+    "options": [
+      "Sinus sphénoïdal",
+      "Sinus frontal",
+      "Sinus éthmoïdal",
+      "Sinus maxillaire",
+      "Canal lacrymo-nasal"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "រោគសញ្ញាសំខាន់ៗដែលឃើញនៅលើអ្នកជំងឺមាន Polypose naso sinusienne គឺ:",
+    "options": [
+      "Obstruction nasale; vertige et hypoacousie",
+      "Céphalée ; obstruction nasal et hyposmie",
+      "Vertige ; douleur de la gore et hyposmie",
+      "Douleur de la gorge ; hyposmie et obstruction nasal",
+      "Hyposomie ; hypoacousie et vertige"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 6,
+    "question": "Quel est le point départ le plus habituel du processus polypoide?",
+    "options": [
+      "Sinus sphénoidal",
+      "Sinus éthmoidal antérieur",
+      "Méat inférieur",
+      "Canal naso-frontal",
+      "Sinus maxillaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Caractère របស់ Polype nasal គឺ:",
+    "options": [
+      "Bilatérale ; translucide; gélactineuse",
+      "Unilatérale; translucide; gélactineuse",
+      "Masse; rouge unilatérale dans le FN",
+      "Masse ulcérante; saignant au contact",
+      "Masse ulcéreuse"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "គេធ្វើ Classification du PNS ជាប៉ុន្មាន Stade:",
+    "options": [
+      "1 Stade",
+      "2 Stade",
+      "3 Stade",
+      "4 Stade",
+      "5 Stade"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 9,
+    "question": "ការធ្វើ Diagnostic របស់ Polypose naso sinusienne ពឹងផ្អែកលើអ្វីខ្លះ?",
+    "options": [
+      "Histoire de la maladie, examen physique et TDM du massif facial",
+      "Examen physique (rhinoscopie antérieur ; endoscopie)et TDM du massif facial",
+      "TDM du massif facial et histoire de la maladie",
+      "Audiogramme, TDM du massif facial et examen du sang",
+      "Examen pan-endoscopie គ្រប់ករណីទាំងអស់"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Objective សំខាន់ៗក្នុង management de Polypose naso-sinusienne មាន:",
+    "options": [
+      "Elimination des symptômes rhinologiques",
+      "ទប់ស្កាត់កុំអោយទៅជា cancer",
+      "Rétablissement de respiration nasale et olfaction",
+      "Prévention de récidive de Polypose naso-sinusienn",
+      "Elimination des symptômes rhinologiques, Rétablissement de respiration nasale, olfaction et Prévention de récidive de Polypose naso-sinusienne"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 11,
+    "question": "តើការព្យាបាលសំខាន់ៗលើ Polypose naso sinusienne មានអ្វីខ្លះ?",
+    "options": [
+      "Saline irrigation",
+      "Cortico-steroide (oral ou local)",
+      "Anti histaminique, anti leucotriennes",
+      "Décongestant",
+      "Anti-biotique, saline irrigation, cortico-steroide(oral ou local), anti histaminique, anti-leucotriennes et décongestant"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 12,
+    "question": "PNS ត្រូវតែ:",
+    "options": [
+      "វះកាត់ភ្លាមដោយមិនបាច់ traitements médicales",
+      "ត្រូវ traitements médicales នូវពពួក Corticothérapie ជាមុនសិន",
+      "ករណី traitement médicales មិនធូរស្រាលទើបធ្វើការវះកាត់ជាក្រោយ",
+      "បន្ទាប់ពី traitement Corticothérapie local មិនធូរស្រាលត្រូវ traitement chirurgical ហើយបន្តដោយ Corticothérapie local បន្តទៀត.",
+      "ត្រូវ traitement médicales នូវពពួកCorticothérapie ជាមុនសិន, ករណី traitement médicales មិនធូរស្រាលទើបធ្វើរការវះកាត់ជាក្រោយ និង បន្ទាប់ពី traitement Corticothérapie local មិនធូរស្រាលត្រូវ traitement chirurgical ហើយបន្តដោយ Corticothérapie local បន្តទៀត."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 13,
+    "question": "Classification traditionnelle de rhinites allergique :",
+    "options": [
+      "Rhinites allergique saisonnaire et perannuelle",
+      "Rhinitie allergique légère et sévère",
+      "Rhinite allergique aigue et chronique",
+      "Rhinite allergique minime et modérée",
+      "Rhinite allergique intermittent et permanant"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "ចំណាត់ថ្នាក់ថ្មីនៃ Rhinite allergique ( ARIA) គឺ :",
+    "options": [
+      "Rhinite allergique saisonnaire et persistante",
+      "Rhinite allergique légère et sévères",
+      "Rhinite allergique aigue et chronique",
+      "Rhinite allergique légère et modérée",
+      "Rhinite allergique intermittent et permanant"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "La principale complication de rhinite allergique :",
+    "options": [
+      "Niveaux de vie",
+      "Perte d’argent",
+      "Complications vital",
+      "អាចឆ្លងទៅអ្នកជុំវិញខ្លួន",
+      "impact sur la qualité de la vie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 16,
+    "question": "Le co-morbilitié de rhinite allergique are :",
+    "options": [
+      "Rhinosinusite, polypose naso-sinusienne et asthme",
+      "Tumeur nasal maligne",
+      "Epistaxis",
+      "Pneumonie",
+      "Otitie moyen chronique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 17,
+    "question": "រោគសញ្ញារបស់ Rhinite allergique គឺ:",
+    "options": [
+      "Congestion nasale ou obstruction nasale bilatérales",
+      "Rhinorrhée claire et céphalée",
+      "Eternuement en salve et douleur de la gorge",
+      "Prurit nasal et obstruction nasale",
+      "Congestion nasale ou obstruction nasale bilatérales, rhinorrhée claire, eternuement en salve, prurit nasale et ជួនកាលមាន anosmie រួមផ្សំ។"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 18,
+    "question": "រោគសញ្ញាខាងក្រោមនេះគឺជារោគសញ្ញារបស់ Rhinite allergique លើកលែងតែមួយដែលមិនមែនគឺ:",
+    "options": [
+      "Congestion nasal",
+      "Rhinorrhéa claire",
+      "Surdité",
+      "Eternuement et salve",
+      "Prurit nasale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 19,
+    "question": "Diagnostic របស់ Rhinite allergique ផ្អែកទៅលើ:",
+    "options": [
+      "Histoire, examen physique, រក Ig E ក្នុងឈាម et Imagerie (TDM ,IRM )",
+      "Examen physique និងរក Ig E ក្នុងឈាម",
+      "Skin prick test ; nasal smear អាចធ្វើបានគ្រប់គ្រាន់",
+      "រក Ig E ក្នុងឈាម អាចធ្វើរោគវិនិច្ឆ័យបាន",
+      "Imagerie (TDM ,IRM )ជាដំណោះស្រាយចុងក្រោយដើម្បីរករោគវិនិច្ឆ័យ"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "ថ្នាំសំខាន់ៗដែលគេចូលចិត្តប្រើក្នុង RA គឺ:",
+    "options": [
+      "Antihistaminique et décongestants",
+      "Décongestants et anti leucotrienne",
+      "Corticothérapie local, Antihistaminique, Décongestants, Anti leucotrienne et Chromolyn sodium",
+      "Anti leucotrienne et Antihistaminique",
+      "Chromolyn sodium et Décongestants"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 21,
+    "question": "Principe de traitement ក្នុង Rhinite allergique គឺ:",
+    "options": [
+      "Prévention de l’environnement",
+      "Traitement médical",
+      "Immunothérapie",
+      "Chirurgie",
+      "Prévention de l’environnement, traitement médical et immunothérapie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 22,
+    "question": "Allergène សំខាន់ៗបង្ករអោយ Rhinite allergique គឺ:",
+    "options": [
+      "Pollène",
+      "Virus",
+      "Champignon",
+      "Animaux domestique (Chien,Cheuval)",
+      "Pollène, virus, champignon et animaux domestique"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 23,
+    "question": "Syndrôme grippal គឺបណ្តាលមកពី infection ពីពពួក:",
+    "options": [
+      "Virus",
+      "Bactérie",
+      "Fongique",
+      "Allergie"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 24,
+    "question": "Dans le rhinite allergique, Aspect de muqueuse des fosses nasales:",
+    "options": [
+      "Pâle et oedèmatié",
+      "ផ្កាឈូក et oedème",
+      "Atrophie et pâle",
+      "Bleu et atrophie",
+      "Rouge vif et oedèmatié"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
