@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Parmi les éléments suivants, citez celui qui évoque plutôt une origine ischémique qu'hémorragique d'un accident vasculaire cérébral.",
+    "options": [
+      "Survenue en pleine activité",
+      "Existence de signes méningés",
+      "Antécédents d'accident ischémique transitoire",
+      "Antécédents d'hypertension artérielle",
+      "Céphalée brutale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "Un infarctus cérébral peut être la conséquence de :",
+    "options": [
+      "Une artérite inflammatoire",
+      "Une obstruction vasculaire par un embole",
+      "Une dilatation vasculaire cérébrale",
+      "Un spasme vasculaire",
+      "Un abcès cérébral"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Un ramollissement cérébral est :",
+    "options": [
+      "Un abcès du cerveau",
+      "Une tumeur nécrosée",
+      "Un infarctus",
+      "Un nodule caséeux ramolli",
+      "Un hématome intraparenchymateux"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 4,
+    "question": "Chez un sujet droitier, on évoque une ischémie du territoire de l'artère sylvienne superficielle gauche devant :",
+    "options": [
+      "Hémianopsie latérale homonyme gauche",
+      "Dysarthrie",
+      "Anosognosie et hémiasomatognosie",
+      "Hémiplégie à prédominance crurale",
+      "Hémiplégie à prédominance facio-brachiale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "L'infarctus sylvien total comporte :",
+    "options": [
+      "Des vertiges",
+      "Un hoquet",
+      "Un trouble du comportement",
+      "Une hémiplégie",
+      "Une paralysie du III"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 6,
+    "question": "Lorsque le lobe frontal est touché, quel signe clinique peut apparaître ?",
+    "options": [
+      "Des troubles du comportement",
+      "Une aphasie de Broca",
+      "Une aphasie de Wernicke",
+      "Un trouble moteur",
+      "Un trouble sensitif"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "Les personnes victimes d'un AVC sont souvent prises en charge par les intervenants suivants, sauf :",
+    "options": [
+      "Un kinésithérapeute",
+      "Un orthophoniste",
+      "Un psychologue",
+      "Un néphrologue",
+      "Un ergothérapeute"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "Quel n'est pas un facteur de risque cardiovasculaire ?",
+    "options": [
+      "Hypertension artérielle",
+      "Hypercholestérolémie",
+      "Sédentarité",
+      "Alcool et tabac",
+      "Contraception orale en synergie avec le tabac"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "Le syndrome pyramidal s'accompagne :",
+    "options": [
+      "D'une exagération des réflexes cutanés abdominaux",
+      "De réflexes tendineux pendulaires",
+      "De fasciculations",
+      "D'une hypertonie élastique",
+      "D'une atrophie musculaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 10,
+    "question": "Un infarctus sylvien :",
+    "options": [
+      "Peut être secondaire à une obstruction vertébro-basilaire",
+      "Peut être secondaire à une obstruction de l'artère cérébrale antérieure",
+      "Entraîne en tomodensitométrie une hypodensité du pôle occipital",
+      "Peut être dû à une embolie d'origine cardiaque",
+      "Ne se complique jamais d'un œdème cérébral"
+    ],
+    "correctAnswerIndex": 3
+  }
+]
