@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "question": "Quels sont les symptômes de la leptospirose ?",
+    "options": [
+      "Boutons rouges, yeux gonflés",
+      "Fièvre élevée, courbatures, douleurs articulaires, musculaires et abdominales, maux de tête",
+      "Langue mauve, oreilles qui s'allongent",
+      "Nez qui coule, yeux qui piquent"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "La leptospirose :",
+    "options": [
+      "Survient préférentiellement pendant l'été et l'automne",
+      "Peut être responsable d'une méningite lymphocytaire",
+      "Est transmise dans plus de 75 % des cas par contact direct avec un rongeur",
+      "Peut être traitée par la pénicilline",
+      "Peut être prévenue par vaccination"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Sont des maladies transmises par piqûre de tique, sauf une ou un :",
+    "options": [
+      "La bilharziose",
+      "L'infection à Mycoplasma pneumoniae",
+      "L'infection à Rickettsia conorii",
+      "L'infection à Borrelia burgdorferi (maladie de Lyme)",
+      "La dengue"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Parmi les infections suivantes, lesquelles sont en général sans fièvre ? Cochez la réponse fausse.",
+    "options": [
+      "Tétanos",
+      "Amibiase intestinale",
+      "Hépatite chronique (B) ou (C)",
+      "Choléra",
+      "Leptospirose"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "Devant une leptospirose, il faut considérer le ou les diagnostics différentiels suivants, sauf un ou une :",
+    "options": [
+      "Fièvre typhoïde",
+      "Paludisme",
+      "Diphtérie",
+      "Rickettsiose",
+      "Grippe"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Leptospirose : la voie de contamination habituelle est :",
+    "options": [
+      "Aérienne",
+      "Muqueuse ou cutanée",
+      "Sanguine",
+      "Digestive",
+      "Morsure de rat"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Leptospirose : le diagnostic repose sur les éléments suivants, sauf :",
+    "options": [
+      "L'hémoculture sur gélose ordinaire",
+      "L'hémoculture sur milieu spécial enrichi en sérum",
+      "Un test ELISA IgM",
+      "La réaction de Martin et Petit (MAT)"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Leptospirose : parmi les symptômes et signes habituels figurent les suivants, sauf un ou une :",
+    "options": [
+      "Ictère",
+      "Hémorragies conjonctivales",
+      "Éruption cutanée",
+      "Myalgies aux mollets",
+      "Fièvre à début brutal"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "Leptospirose : quel traitement doit-on prescrire ?",
+    "options": [
+      "Sérothérapie",
+      "Arrêter l'alimentation orale",
+      "Doxycycline",
+      "Corticoïdes",
+      "Ofloxacine"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "Un homme de 30 ans pose le problème d'une monoarthrite du genou droit avec présence de Borrelia dans le liquide articulaire par technique PCR, parallèlement à une sérologie de Lyme positive en IgG. Laquelle est vraie ?",
+    "options": [
+      "J'utilise un traitement oral par amoxicilline car le résultat sera meilleur qu'avec la doxycycline.",
+      "J'utilise la doxycycline car le résultat risque d'être meilleur qu'avec l'amoxicilline.",
+      "J'utilise un traitement oral pendant 2 semaines car il s'agit d'une arthrite borrélienne.",
+      "J'utilise volontiers un traitement parentéral par ceftriaxone car il sera probablement plus efficace qu'un traitement oral.",
+      "Je contrôle mon efficacité thérapeutique par une sérologie 3 mois après l'arrêt du traitement, car la diminution du taux d'anticorps par technique ELISA est un élément essentiel de surveillance."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 11,
+    "question": "Il s'agit d'une jeune femme qui, depuis 3 à 4 mois, se plaint de douleurs articulaires migratrices touchant grosses et petites articulations. Le bilan sanguin est normal, pas d'auto-immunité, pas de syndrome inflammatoire, l'examen clinique est normal, mais la sérologie de Lyme est positive en ELISA pour les IgM et négative en ELISA pour les IgG. Laquelle est vraie ?",
+    "options": [
+      "Je la traite par antibiotiques oraux car il s'agit probablement d'une maladie de Lyme.",
+      "Je contrôle la sérologie de Lyme 5 semaines plus tard pour vérifier l'apparition d'IgG.",
+      "J'inclus d'emblée le diagnostic de maladie de Lyme (d'autant que l'intéressée a subi des violences sexuelles dans l'adolescence).",
+      "Je poursuis les explorations à la recherche d'une pathologie pouvant positiver la sérologie de Lyme par réaction croisée."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 12,
+    "question": "Un homme de 50 ans, chasseur, a une sérologie de Lyme positive en ELISA pour les IgG, négative en ELISA pour les IgM, et positive en western blot pour les IgG. Il se plaint de quelques nucalgies et rachialgies, d'une asthénie inhabituelle, et la pallesthésie des membres inférieurs est diminuée, témoin d'une polynévrite fruste. Laquelle est vraie ?",
+    "options": [
+      "L'absence d'IgM écarte toute idée de neuroborréliose.",
+      "L'absence d'IgM écarte toute idée d'infection active.",
+      "Il s'agit à l'évidence d'une cicatrice sérologique d'une ancienne maladie de Lyme guérie.",
+      "Je pratique une ponction lombaire, après avoir vérifié l'absence de contre-indication, pour rechercher une réaction méningée ou une synthèse intrathécale spécifique anti-Borrelia."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 13,
+    "question": "Une plage érythémateuse qui évolue de façon centrifuge sur plusieurs jours ou semaines, en zone endémique, et qui dépasse 5 cm. Laquelle est vraie ?",
+    "options": [
+      "C'est une borréliose, qui doit conduire à un traitement antibiotique sans sérologie préalable.",
+      "Elle nécessite une sérologie de Lyme avant traitement.",
+      "Elle doit relever d'une biopsie avec PCR afin de confirmer la borréliose avant traitement.",
+      "Elle doit conduire l'intéressé chez le dermatologue pour écarter un granulome annulaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "Un garçon de 12 ans, habitué aux sports extérieurs (VTT, course d'orientation), présente une paralysie faciale droite 3 semaines après une morsure de tique. Laquelle est vraie ?",
+    "options": [
+      "La sérologie de Lyme est négative en IgG et IgM et j'exclus par conséquent le diagnostic de neuroborréliose.",
+      "La sérologie de Lyme est positive pour les IgM, négative pour les IgG ; je redemande une sérologie 15 jours plus tard et le place sous corticoïdes en attendant.",
+      "La sérologie de Lyme est positive en IgM, négative en IgG ; j'affirme une neuroborréliose et je traite sans la ponction lombaire.",
+      "La sérologie de Lyme est positive en IgM et en IgG par ELISA et western blot : j'affirme une neuroborréliose et la traite sans effectuer de ponction lombaire.",
+      "La méningite borrélienne est confirmée par la ponction lombaire : j'utilise la ceftriaxone sans y associer de corticoïdes."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 15,
+    "question": "Un homme de 25 ans, chercheur de champignons, a des morsures de tiques fréquentes. La sérologie de Lyme est positive en IgG et IgM par technique ELISA, confirmée positive en western blot. Quel symptôme est très évocateur de la maladie de Lyme ?",
+    "options": [
+      "Un syndrome fébrile persistant inexpliqué par ailleurs",
+      "Un rhumatisme rhizomélique des membres supérieurs et inférieurs, symétrique",
+      "Des scapulalgies à recrudescence nocturne",
+      "Une polyarthrite distale symétrique des mains",
+      "Un syndrome inflammatoire biologique avec CRP à 25 mg/l"
+    ],
+    "correctAnswerIndex": 2
+  }
+]
