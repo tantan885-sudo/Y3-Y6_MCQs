@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nUne des propositions ci-dessous définit le caractère mécanique de la douleur coxo-fémorale droite. Laquelle choisissez-vous ?",
+    "options": [
+      "Augmentée à l'effort",
+      "Calmée par le mouvement",
+      "Réveillant le malade la nuit",
+      "Raideur matinale avec un dérouillage de plus d'une heure",
+      "Irradiation à la face interne de la cuisse droite"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nQuel diagnostic est le plus probable ?",
+    "options": [
+      "Coxarthrose droite",
+      "Goutte chronique",
+      "Rhumatisme psoriasique",
+      "Arthrite septique",
+      "Chondrocalcinose chronique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nQuelle étiologie provoque la destruction articulaire la plus rapide ?",
+    "options": [
+      "Primitive",
+      "Arthrite septique avec diagnostic retardé",
+      "Polyarthrite rhumatoïde",
+      "Goutte",
+      "Chondrocalcinose"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nVous demandez la radiographie du bassin pour compléter votre diagnostic. Parmi les images radiologiques suivantes, laquelle confirme une arthrose coxo-fémorale ?",
+    "options": [
+      "Œdème des parties molles",
+      "Déminéralisation osseuse de la tête fémorale associée",
+      "Condensation osseuse trabéculaire de la tête fémorale",
+      "Liseré radio-opaque articulaire",
+      "Pincement de l'interligne articulaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nQuel moyen majeur de traitement choisissez-vous chez le sujet jeune ?",
+    "options": [
+      "Célécoxib",
+      "Prednisolone",
+      "Tramadol",
+      "Chirurgie conservatrice",
+      "Chirurgie prothétique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 6,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nConcernant la douleur lombaire et fessière de votre patient, quel est le caractère de cette douleur ?",
+    "options": [
+      "Douleur de caractère mécanique",
+      "Douleur de caractère inflammatoire",
+      "Douleur de caractère plutôt mécanique",
+      "Douleur de caractère plutôt inflammatoire",
+      "Douleur de caractère mixte"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nQuel est votre diagnostic ?",
+    "options": [
+      "Spondylarthrite ankylosante",
+      "Polyarthrite rhumatoïde",
+      "Rhumatisme psoriasique",
+      "Lupus systémique",
+      "Goutte chronique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nConcernant le pronostic actuel de votre patient, une proposition présente un mauvais pronostic. Laquelle ?",
+    "options": [
+      "Fonction hépatique",
+      "Fonction rénale",
+      "Fonction endocrinienne",
+      "Fonction cérébrale",
+      "Fonction articulaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 9,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nParmi les résultats d'examens complémentaires suivants, lequel est le plus important dans la confirmation diagnostique ?",
+    "options": [
+      "CRP 12 mg/L",
+      "VS 30 mm à la première heure",
+      "Sacro-iliite bilatérale grade 2",
+      "HLA B27 positif",
+      "Hémoglobine 11 g/dl"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nParmi les médicaments ci-dessous, lequel prescrivez-vous comme traitement de fond ?",
+    "options": [
+      "Célécoxib",
+      "Prednisolone",
+      "Tramadol",
+      "Sulfasalazine",
+      "Alendronate"
+    ],
+    "correctAnswerIndex": 3
+  }
+]
