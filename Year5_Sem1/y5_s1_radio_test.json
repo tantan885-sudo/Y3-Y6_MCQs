@@ -1,0 +1,3052 @@
+[
+  {
+    "id": 1,
+    "question": "Quelle est la tension de la radiographie standard du thorax pour regarder le parenchyme pulmonaire ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Il est nécessaire de la haute tension (environ 115kv à 130kv) pour faire la radiographie standard du thorax.",
+      "Il n`est pas nécessaire de la haute tension pour la radiographie standard du thorax.",
+      "Il est nécessaire de la basse tension (80Kv) pour la radiographie standard du thorax.",
+      "Il est nécessaire de la plus haute tension ( > 140kv ) pour la radiographie standard du thorax.",
+      "Il est nécessaire de la plus basse tension ( < 50Kv ) pour la radiographie standard du thorax."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Qu`est ce que la radiographie standard utilist-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "La radiographie standard utilise des ultrsons.",
+      "La radiographie standard utilise des rayons X.",
+      "La radiographie standard utilise des protons hydrogènes.",
+      "La radiographie standard utilise des produits de contrastes.",
+      "La radiographie standard utilise des radio-actifs."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Qu`est ce que le scanner utilist-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Le scanner utilise des rayons X.",
+      "Le scanner utilise des ultrsons.",
+      "Le scanner utilise des protons hydrogènes.",
+      "Le scanner utilise des produits de contrastes.",
+      "Le scanner utilise des radio-actifs."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Parmi des réponses cités ci-dessous, cochez une réponse exacte :",
+    "options": [
+      "Os est forte absorption des rayons X (Rx).",
+      "Graisse est forte absorption des Rx",
+      "Air est forte absorption des Rx",
+      "Structure mixte est forte absorption des Rx.",
+      "Eau est forte absorption des Rx."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Quelle est la loi de tangence ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Le bord d`une image est bien visible si le rayon X est tangentiel à ce bord ( par example ombre du sein ).",
+      "Le bord d`une image est bien visible si le rayon n`est pas tangentiel à ce bor",
+      "Le bord d`une image est bien visible si le rayon est parallèle à ce bor",
+      "Le bord d`une image est bien visible si le rayon n`est pas parallèle à ce bor",
+      "Le bord d`une image est bien visible si le rayon est perpendiculaire à ce bor"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "On parle la radiographie du thorax est trop dure (ce cliché est plus noir) car elle est trop pénetrée par des rayons X et elle est trop mou (ce cliché est plus blanc) car elle n`est pas assez pénétrée par des rayons X. Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "On peut lire ce cliché.",
+      "Sans problème pour lire ce cliché.",
+      "On ne peut pas lire ce cliché.",
+      "On doit refaire ce cliché pour interprèter.",
+      "On ne doit pas refaire ce cliché."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 7,
+    "question": "Cochez une réponse exacte citée ci-dessous :",
+    "options": [
+      "Poumon gauche a cinq lobes.",
+      "Poumon a droit a cinq lobes.",
+      "Poumon droit a deux lobes.",
+      "Poumon droit a quadre lobes.",
+      "Poumon droit a trois lobes."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 8,
+    "question": "On dit que : le cliché de profil du thorax est inutile en cas de :(Cochez une réponse exacte ci- dessous)",
+    "options": [
+      "Radiographie de face est anormal",
+      "Radiographie de face est strictement normal",
+      "Radiographie de face est presque normal",
+      "Radiographie de face ne présente pas de lésion.",
+      "Radiographie de face montre un niveau hydro aériqu"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Pour la radiographie du thorax debout on observe : (Cochez une réponse exacte ci-dessous)",
+    "options": [
+      "Des vaisseaux pulmonaires prédominant aux bases pulmonaires.",
+      "Des vaisseaux pulmonaires n`est pas prédominant aux bases pulmonaires.",
+      "Des vaisseaux pulmonaires prédominant en hauts pulmonaires.",
+      "Des vaisseaux pulmonaires prédominant à la périphéries pulmonaires.",
+      "Des vaisseaux pulmonaires présentent le rapport apex sur base pulmonaire sont identiques."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Pour la radiographie du thorax de face et couchée, on observe :(Cochez une réponse exacte ci- dessous)",
+    "options": [
+      "Des vaisseaux pulmonaires montre un rapport apex pulmonaire sur base pulmonaire est 1 sur 1.",
+      "Des vaisseaux pulmonaires prédominant aux sommets pulmonair",
+      "Des vaisseaux pulmonaires prédominant aux bases pulmonair",
+      "Des vaisseaux pulmonaires montre un rapport apex pulmonaire sur base pulmonaire est 0,5 sur 1.",
+      "Des vaisseaux pulmonaires montre un rapport apex pulmonaire sur base pulmonaire est 1 sur 2."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Dans la radiographie de face du thorax normal, on voit des vaisseaux pulmonaires s`arrêtent de la paroi thoracique :(Cochez une réponse exacte ci-dessous)",
+    "options": [
+      "De 1,5 cm de la paroi thoraciqu",
+      "De 3 cm de la paroi thoraciqu",
+      "De 5 cm de la paroi thoraciqu",
+      "De 7 cm de la paroi thoraciqu",
+      "De 0,5 cm de la paroi thoraciqu"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 12,
+    "question": "Qui est un unité anatomique du poumon ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Lobule pulmonaire secondair",
+      "Lobule pulmonaire primair",
+      "Acinus.",
+      "Traché",
+      "Bronchiole respiratoir"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Parmi les lignes médiastinales cités ci-dessous, cochez une réponse exacte :",
+    "options": [
+      "Ligne médiastinale antérieure est constant",
+      "Ligne parvertébrale est constant",
+      "Ligne médiastinale postérieure est constant",
+      "Ligne paraortique gauche est constant",
+      "Ligne paroesophagienne est constant"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "Pour le cliché couché du thorax normal de face en position antéro-postérieure on voit : Cochez une réponse exacte cité ci-dessous :",
+    "options": [
+      "Coeur est de taille normal.",
+      "Coeur est plus grande taill",
+      "Coeur est de taille petit",
+      "Coeur est de taille plus petit",
+      "Coeur est un peu grande taill"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "Pour le cliché normal du thorax de face, on voit :(Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      "Hile droit est un peu bas de 1,5 cm environ que hile gauch",
+      "Hile droit est un peu haut que hile gauch",
+      "Hile droit est même niveau que hile gauch",
+      "Hile droit est un plus bas que hile gauch",
+      "Hile droit est un plus haut que hile gauch"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "Pour le sujet situs inversus , on retrouve la poche à air gastrique est : Cochez une réponse exacte cité ci-dessous.",
+    "options": [
+      "Au dessous de la coupole diaphragmatique gauch",
+      "Au dessus de la coupole diaphragmatique gauch",
+      "Au dessous de la coupole diaphragmatique droit.",
+      "Au dessus de la coupole diaphragmatique droit",
+      "Au milieu de la coupole diaphragmatiqu"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 17,
+    "question": "Dans le cliché thorax de face, on retrouve généralement la coupole diaphragmatique droit est : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      "Plus haute environ 8m que celle de la gauch",
+      "Plus basse 3cm environ que celle de la gauch",
+      "Elle est haute environ 3cm que celle de la gauch",
+      "Plus haute environ 5cm que celle de la gauch",
+      "Même niveau que celle de la gauch"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "Parmi des moyens d`explorations d`imagerie thoracique cités ci-dessous, quel est le moyen d`imagerie du premier choix dans la pathologie du thorax ? Cochez une réponse exacte cité ci- dessous",
+    "options": [
+      "Scanner.",
+      "Radiographi",
+      "IRM.",
+      "Bromchographi",
+      "Echographi"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "Un malade peut atteindre :(Cochez une réponse exacte cités ci-dessous) :",
+    "options": [
+      "Un syndrome ou plus.",
+      "Deux syndromes.",
+      "Trois syndromes.",
+      "Quadre syndromes.",
+      "Cinq syndromes."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "Pour éviter le problème d`agrandissement des structures thoraciques, on doit faire :(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Cliché de face en AP.",
+      "Cliché de face en P",
+      "Cliché oblique droit.",
+      "Cliché oblique gauch",
+      "Cliché de profil droit."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 21,
+    "question": "Pour visualiser le niveau hydro-aérique dans le cliché thoracique,On doit faire la radiographie en position debout : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Nécessair",
+      "Pas nécessair",
+      "N`importe quoi.",
+      "Absolument.",
+      "Pas absolument."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 22,
+    "question": "Dans le cliché du thorax de face, on retrouve généralement : (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Poche à air gastrique au dessous de la coupole diaphragmatique gauch",
+      "Poche à air gastrique au dessous de la coupole diaphragmatique droit.",
+      "Poche à air gastrique au dessous de la coupole diaphragmatique soit à gauche soit à droit.",
+      "Poche à air gastrique au milieu de la coupole diaphragmatiqu",
+      "Poche à air gastrique au dessus de la coupole diaphragmatique gauch"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 23,
+    "question": "Deux images de même densité hydrique, s`il y a un effacement du bord d`une autre image, on les pense être silhouette positif : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Même plan dans le médiastin.",
+      "Même plan dans le thorax.",
+      "Même plan dans la plèvr",
+      "Même plan dans le coeur.",
+      "Même plan dans la partie moll"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 24,
+    "question": "Quels sont des signes radiographies standards de face du syndrome alvéolaire ? Cochez une réponse exact",
+    "options": [
+      "Condensation plumonaire non rétractil",
+      "Condensation pulmonaire rétractil",
+      "Atélectasi",
+      "Une cavern",
+      "Une image niveau hydro-aériqu"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 25,
+    "question": "Quels sont des signes radiographies standards de face du syndrome bronchique ? Cochez une réponse exact",
+    "options": [
+      "Image cavitair",
+      "Bronchogramme et l`alvéologramme aérien.",
+      "Opacité de densité hydrique à contours flous.",
+      "Aspect en ailes de papillon.",
+      "Bronchectasi"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 26,
+    "question": "Quels sont des signes radiologiques standard du thorax du syndrome interstitiel ? Cochez une réponse exact",
+    "options": [
+      "Condensation pulmonair",
+      "Opacité réticulo-nodulair",
+      "Cavern",
+      "Atélectasie rond",
+      "Masse pulmonair"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "Quelle est la tention du radiographie thoracique pour visualiser la cage thoracique ?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Basse tension environ 80kv.",
+      "Basse tension environ 40kv.",
+      "Basse tension environ 20kv.",
+      "Basse tension environ 25kv.",
+      "Basse tension environ 15kv."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 28,
+    "question": "Combien des espaces clairs du cliché thoracique de profil ?(Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Il y a 4.",
+      "Il y a 5.",
+      "Il y a 3",
+      "Il y a 2",
+      "Il y a 6."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 29,
+    "question": "Dans le cliché thoracique de face, quand on ne voit pas des ombres des seins, nous pensons en général : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Homm",
+      "Femm",
+      "Obès",
+      "Sujet maigr",
+      "Soit homme soit femm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 30,
+    "question": "Pour la radiographie de face du thorax, le problème agrandissement du silhouette cardio- médiastinal causé par :(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Position du patient en antéro-postérieur.",
+      "Position du patient en postéro-antérieur.",
+      "Position du patient pas bien de fac",
+      "Position du patient en obliqu",
+      "Position du patient en inspiration insuffisanc"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 31,
+    "question": "Signe de silouhette négatif est :(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Effacé le bord du médiastin par un autre opacité.",
+      "Non effacé le bord du médistin.",
+      "Effacé le bord du sein.",
+      "Effacé le bord de la coupole diaphragmatiqu",
+      "Même plan avec le médiastin."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 32,
+    "question": "Quel est le signe de convergence hilaire d`origine non vasculaire ? (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité hilair",
+      "Opacité hilaire avec visibilité des vaisseaux à l`intérieur.",
+      "Opacité hilaire avec rétraction du hil",
+      "Opacité hilaire non visiblité des vaisseaux à l`intérieur.",
+      "Opacité hilaire avec hile flou."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 33,
+    "question": "Pourquoi on voit des vaisseaux et du rachis derrière du cœur sur la radiographie du thorax de face ?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "On règle la tention (Kv) et l`intensité (mAs) correct",
+      "On règle la tention et l`intensité incorrect",
+      "On règle la tention correct",
+      "On règle l`intensité correct",
+      "On règle la tention correcte et l`intensité incorrect"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 34,
+    "question": "Qui est le signe cervico-thoracique exact?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité du médiastin supérieur.",
+      "Opacité du médiastin moyen.",
+      "Opacité du médiastin inférieur.",
+      "Opacité du médiastin antérieur.",
+      "Opacité du médiastin supérieur et on prend la clavicule qui est son repèr"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 35,
+    "question": "Qui est le signe thoraco-abdominal exact ?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité du médistin inférieur.",
+      "Opacité du médistin supérieur.",
+      "Opacité du médistin moyen.",
+      "Opacité du médistin postérieur.",
+      "Opacité du médistin inférieur avec son bord inférieur de cette lésion rejoint ou non rejoint le rachis."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 36,
+    "question": "Quel organe du corp humain est plus irradié aux rayons X ?(Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Testicul",
+      "Os.",
+      "Peau.",
+      "Utérus.",
+      "Muscl"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 37,
+    "question": "Quel est le signe d`OAP d`origine du cœur sur la radiographie du thorax de fac (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité en ailes de papillon.",
+      "Opacité alvéolaire localisé.",
+      "Opacité alvéolaire multipl",
+      "Opacité alvéoalire en ailes de papillon avec gros artère pulmonair",
+      "Opacité en ailes de papillon, gros artère pulmonaire des deux hiles, pleurésie et cardiomégali"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 38,
+    "question": "Qui est le signe radiologique de l`abcès du poumon ?(Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Image cavitair",
+      "Image cavitaire avec niveau hydro-aériqu",
+      "Image cavitaire sans niveau.",
+      "Image cavitaire et contours net.",
+      "Image cavitaire avec niveau hydro-aérique et ses contours floux."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 39,
+    "question": "Devant une image cavitaire dans la radiographie standard du thorax, qui est son étiologie exacte ? Cochez une répons",
+    "options": [
+      "Caverne tuberculeus",
+      "Pneumoni",
+      "Tuberculose pulmonair",
+      "Emphysèm",
+      "Bronchectasi"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 40,
+    "question": "Pourquoi hile gauche est plus haut que hile droit à environ 15 mm ? Cochez une réponse exact",
+    "options": [
+      "Artère pulmonaire gauche monte sur le bord supérieur de la bronche souche gauch",
+      "Bronche souche gauche monte sur l`artère pulmonaire gauch",
+      "Artère pulmonaire droit descends au dessous de la bronche souche droit",
+      "Artère pulmonaire gauche monte sur la bronche souche droit",
+      "Bronche souche droite monte sur l`artère pulmonaire droit."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 41,
+    "question": "Il est utile de faire le cliché thoracique de profil dans le cas : (Cochez une réponse exacte cité ci- dessous)",
+    "options": [
+      "Pleurésie de grande abondance unilatéral",
+      "Pneumonie gauch",
+      "Cardiomégali",
+      "Traumatisme du thorax.",
+      "Emphysèm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "Quels sont des signes radiographies standards de face du thorax du syndrome médiastinal ? Cochez une réponse exact",
+    "options": [
+      "Opacités micronodulaires",
+      "Miliaires",
+      "Ligne de Kerley.",
+      "Images en nids d`abeilles (ou en rayons de miel).",
+      "Opacité convexe à contour externe net, contour interne non visible et raccordement en pence douce avec médiastin."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 43,
+    "question": "Quels sont des signes radiologiques standard du thorax pour le syndrome pleural ? Cochez une réponse exact",
+    "options": [
+      "Opacité à contour supérieur concave vers le haut.",
+      "Opacité à contour supérieur convexe vers le haut.",
+      "Opacité en nid d`abeill",
+      "Opacité en ailes de papillons.",
+      "Opacité arrondi"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 44,
+    "question": "Quels sont des signes radiologiques standard du thorax pour le syndrome pariétal ? Cochez une réponse exact",
+    "options": [
+      "Lyse costal",
+      "Opacité ronde pulmonair",
+      "Atélectasi",
+      "Cavern",
+      "Condensation pulmonair"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 45,
+    "question": "Quelle est la réponse exacte cité ci-dessous dans le syndrome parenchymateuse ? Cochez une réponse exat",
+    "options": [
+      "Epaississement de la paroi bronchiqu",
+      "Epanchement pleural.",
+      "Dilatation des bronches.",
+      "Image en ailes de papillon.",
+      "Emphysèm"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 46,
+    "question": "Tumeur médiastinale antérieure le plus fréquent (cochez une réponse plus exacte) :",
+    "options": [
+      "Thymom",
+      "Kyste bronchogéniqu",
+      "Tumeur vertébral.",
+      "Adénopathies.",
+      "Tératom"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 47,
+    "question": "Quel est le signe spécifique de radiographie standard pour la pneumothorax ? Cochez un",
+    "options": [
+      "Hyper clarté diffus",
+      "Disparition des vaisseaux à la périphérie de la paroi thoraciqu",
+      "Opacité à limite supérieure concave vers le haut.",
+      "Visibilité de la plèvre pariétal",
+      "Visibilité de la plèvre viscéral"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 48,
+    "question": "Quelle est la tension pour faire la radiographie standard du thorax ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "120kv",
+      "140kv.",
+      "100kv.",
+      "90kv.",
+      "80kv."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 49,
+    "question": "La radiographie standard utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Ultra-sons",
+      "Rayons X",
+      "Protons hydrogènes.",
+      "Gels.",
+      "Radio-actifs."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 50,
+    "question": "Le scanner utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Rayons X.",
+      "Ultra-sons.",
+      "Protons hydrogènes.",
+      "Gels.",
+      "Radio-actifs."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 51,
+    "question": "L`IRM utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Rayons X.",
+      "Ultra-sons.",
+      "Protons hydrogènes",
+      "Gels."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 52,
+    "question": "L`UIV utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Rayons X.",
+      "Ultra-sons.",
+      "Protons hydrogènes.",
+      "Produit de contraste iodé",
+      "Radio-actifs."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 53,
+    "question": "L`échographie utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Rayons X.",
+      "Ultra-sons",
+      "Protons hydrogènes.",
+      "Gels.",
+      "Radio-actifs."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 54,
+    "question": "Parmi des réponses cités ci-dessous, qui est juste en cas de l`absorption des rayons X ? cochez une réponse exacte :",
+    "options": [
+      "Os",
+      "Graisse",
+      "Air",
+      "Eau"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 55,
+    "question": "Quelle est la loi de tangence ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Bord d`une image est bien visible si le rayon X est tangentiel à ce bord",
+      "Bord d`une image est bien visible si le rayon X n`est pas tangentiel à ce bord.",
+      "Bord d`une image est bien visible si le rayon X est parallèle à ce bord.",
+      "Bord d`une image est bien visible si le rayon X est angulaire à ce bord."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 56,
+    "question": "On parle la radiographie du thorax est trop dure car elle est trop pénetrée par des rayons X et elle est trop mou car elle n`est pas assez pénétrée par des rayons X. Cochez une réponse exacte ci- dessous :",
+    "options": [
+      "On peut lire ce cliché.",
+      "On ne nécessite pas refaire ce cliché.",
+      "On ne peut pas lire ce cliché.",
+      "On doit refaire ce cliché"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 57,
+    "question": "Cochez une réponse exacte citée ci-dessous :",
+    "options": [
+      "Poumon gauche a 3 lobes.",
+      "Poumon gauche a 2 lobes",
+      "Poumon droit a 4 lobes.",
+      "Poumon droit a 2lobes."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 58,
+    "question": "On dit que : le cliché de profil du thorax est inutile en cas de :(Cochez une réponse exacte ci- dessous)",
+    "options": [
+      "Radiographie de face est anormale.",
+      "Radiographie de face est strictement normale",
+      "Radiographie de face présente la lésion.",
+      "Radiographie de ¾ est normale."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 59,
+    "question": "On dit que le cliché de profil du thorax est indispensable pour : (Cochez une réponse exacte ci- dessous)",
+    "options": [
+      "Différencier un nodule intra pulmonaire ou extra-pulmonaire",
+      "Différencier un nodule pulmonaire et pleurésie.",
+      "Différencier l`atélectasie d`un poumon.",
+      "Différencier la pleurésie de grande abondance.",
+      "Différencier la pneumonectomie d`un poumon."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 60,
+    "question": "Radiographie du thorax en position debout, on observe : (Cochez une réponse exacte ci-dessous)",
+    "options": [
+      "Vaisseaux pulmonaires prédominant aux bases pulmonaires",
+      "Vaisseaux pulmonaires n`est pas prédominant aux bases du poumon",
+      "Vaisseaux pulmonaires prédominant aux sommets pulmonaires.",
+      "Vaisseaux pulmonaires présentent le rapport de l` apex sur base pulmonaire est égal 1/1."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 61,
+    "question": "Pour la radiographie du thorax de face en position couchée, on observe (Cochez une réponse exacte ci-dessous) :",
+    "options": [
+      "Vaisseaux pulmonaires montre un rapport apex pulmonaire sur base est égal 1/1",
+      "Vaisseaux pulmonaires prédominant aux sommets.",
+      "Vaisseaux pulmonaires prédominant aux bases pulmonaire.",
+      "Vaisseaux pulmonaires montre un rapport apex pulmonaire sur base est égal 0,5 sur 1."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 62,
+    "question": "Radiographie de face du thorax normal, on voit généralement les vaisseaux pulmonaires s`arrêtent de la paroi thoracique (Cochez une réponse exacte ci-dessous) :",
+    "options": [
+      "1,5 cm de la paroi thoracique",
+      "3 cm de la paroi thoracique.",
+      "5 cm de la paroi thoracique.",
+      "à la paroi thoracique."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 63,
+    "question": "Qui est un unité anatomique du poumon ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Lobule pulmonaire secondaire",
+      "Lobule pulmonaire primaire.",
+      "Acinus.",
+      "Bronches.",
+      "Vaisseux pulmonaires."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 64,
+    "question": "Cochez une réponse exacte cité ci-dessous avec les lignes médistinales:",
+    "options": [
+      "Ligne médiastinale antérieure est constante.",
+      "Ligne médistinale postérieure est constante.",
+      "Ligne para-vertébrale est constante.",
+      "Ligne para-aortique gauche est constante",
+      "Ligne para-oesophagienne est constante."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 65,
+    "question": "Pour le cliché en position couchée du thorax normal de face, on observe (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Coeur est de taille normal.",
+      "Coeur est de petite taille.",
+      "Coeur est plus gande taille.",
+      "Coeur est une cardiomégalie modérée"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 66,
+    "question": "Pour éliminer une lésion extra-thoracique, on doit faire absolument le chiché (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Le chiché de profil et d`oblique.",
+      "Le chiché de profil seul.",
+      "Le chiché de face et de profil",
+      "Le chiché de face seul."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 67,
+    "question": "Pour le cliché normal du thorax de face, on voit : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      "Hile droit est un peu bas de 1,5 cm environ que hile gauche",
+      "Hile droit est un peu haut que hile gauche.",
+      "Hile droit est même niveau que hile gauche.",
+      "Hile droit est plus bas que hile gauche.",
+      "Hile droit est plus haut que hile gauche."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 68,
+    "question": "Pour le sujet situs inversus , on retrouve la poche à air gastrique : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      "Au dessous de la coupole diaphragmatique gauche.",
+      "Au dessus de la coupole diaphragmatique gauche.",
+      "Au dessous de la coupole diaphragmatique droit",
+      "Au dessus de la coupole diaphragmatique droite.",
+      "Au milieu de la coupole diaphragmatique."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 69,
+    "question": "Dans le cliché thorax de face, on retrouve généralement la coupole diaphragmatique droit est (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Plus haute que celle de la gauche.",
+      "Plus basse que celle de la gauche.",
+      "Plus haute environ 3cm que celle de la gauche",
+      "Plus haute environ 5cm que celle de la gauche.",
+      "Même niveau que celle de la gauche."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 70,
+    "question": "Dans le cliché du thorax de face, si l`épaisseur de la coupole diaphragmatique gauche épaisse plus de 2cm, on pense : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      "Pleurésie sous pulmonaire gauche",
+      "Pleurésie sous pulmonaire droite.",
+      "Pleurésie scissurale gauche.",
+      "Pleurésie scissurale droite.",
+      "Pas de pleurésie."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 71,
+    "question": "Parmi des moyens d`explorations d`imagerie thoracique cités ci-dessous, quel est le premier choix dans la pathologie du thorax ? Cochez une réponse exacte cité ci-dessous :",
+    "options": [
+      "Scanner.",
+      "Radiographie",
+      "IRM.",
+      "Bromchographie.",
+      "Echographie."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 72,
+    "question": "Dans la maladie du thorax, un malade peut atteindre : (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Un syndrome ou plus",
+      "Deux syndromes.",
+      "Trois syndromes.",
+      "Quadre syndromes.",
+      "Cinq syndromes."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 73,
+    "question": "Pour éviter le problème d`agrandissement des structures thoraciques du radiothoracique, on doit faire : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Cliché de face en AP.",
+      "Cliché de face en PA",
+      "Cliché oblique droit.",
+      "Cliché de profil droit."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 74,
+    "question": "Pour visualiser le niveau hydro-aérique dans le cliché, la radiographie thoracique doit être : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Debout",
+      "Couchée.",
+      "N`importe quoi de position.",
+      "Oblique."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 75,
+    "question": "Dans le cliché du thorax de face, on retrouve généralement : (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Coupole diaphragmatique droite est un peu haute que celle de la gauche environ 3cm",
+      "Coupole diaphragmatique droite est un peu basse que celle de la gauche.",
+      "Coupole diaphragmatique droite est un même niveau que celle de la gauche.",
+      "Coupole diaphragmatique droite est plus haute que celle de la gauche."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 76,
+    "question": "Signe de la silhouette : deux images de même densité hydrique, s`il y a un effacement d`une image sur le bord du coeur, on pense à cettelésion est : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Même plan dans le médiastin",
+      "Même plan dans le thorax.",
+      "Même plan dans la plèvre.",
+      "Différente plan dans le médiastin."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 77,
+    "question": "Pour la maladie insuffisance mitrale à forme aiguë, on observe dans la radiographie standart du thorax une OAP, mais cochez une réponse exacte cité ci-dessous :",
+    "options": [
+      "Une OAP à cœur normal",
+      "Une OAP avec cardiomégalie.",
+      "Une OAP avec hypertrophie du ventricule gauche.",
+      "Une OAP avec petit bouton aortique.",
+      "Une OAP avec insuffisance cardiaque globale."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 78,
+    "question": "Dans le cas d`une hypertension de l`artère pulmonaire montre une image cité ci-dessous dans la radiographie du thorax : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Un gros artère pulmonaire plus de 2cm .",
+      "Un petit artère pulmonaire moins de 1cm.",
+      "Un artère pulmonaire de calibre normal.",
+      "Un arc moyen gauche est convexe."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 79,
+    "question": "Dans la maladie rétrécissement mitrale évoluée montre des anomalies dans la radiographie thoracique de face commeci-dessous : (Cochez une réponse plus exacte)",
+    "options": [
+      "Double bosses de l`arc moyen gauche.",
+      "Arc moyen gauche convexe.",
+      "Double arcs inférieur droit.",
+      "Elargissement de la carène.",
+      "Arc moyen gauche convexe, double arcs inférieur droit et élargissement de la carène"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 80,
+    "question": "Quelle est la tention du radiographie thoracique pour visualiser Les côtes du thorax ? (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "80kv",
+      "90kv.",
+      "100kv.",
+      "125kv.",
+      "175kv."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 81,
+    "question": "Combien des espaces claires du cliché thoracique ? (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "2.",
+      "3.",
+      "4",
+      "5.",
+      "6."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 82,
+    "question": "Dans le cliché thoracique de face, quand on ne voit pas des ombres des seins, nous pençons : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Homme.",
+      "Femme.",
+      "Soit homme soit femme.",
+      "Plupart l`homme que la femme"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 83,
+    "question": "Parmi les signes suivants quel est celui qui est le plus fiable pour différencier une collection pleurale purulente et un abcès pulmonaire ?",
+    "options": [
+      "Présence d’air dans la collection.",
+      "Angle de raccordement à la paroi",
+      "Condensation alvéolaire associée",
+      "Epaisseur de la paroi de la collection",
+      "Refoulement du parenchyme pulmonaire en cas de collection pleurale."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 84,
+    "question": "Choississez une réponse exacte. Devant la pneumonie, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Condensation pulmonaire non rétractile",
+      "Dilatation des bronches.",
+      "Micronodules multiples.",
+      "Cavernes.",
+      "Niveau hydro-aérique."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 85,
+    "question": "Choississez une réponse exacte. Devant la broncho- pneumonie, on retrouve des images radiographique du thorax comme cités ci- dessous :",
+    "options": [
+      "Condensation pulmonaire non rétractile.",
+      "Foyers de condensations pulmonaires multiples bilatéraux",
+      "Bronchectasie.",
+      "Cavernes.",
+      "Niveau hydro-aérique."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 86,
+    "question": "Choississez une réponse exacte. Devant la pneumonie lobaire, on retrouve des images radiographique du thorax comme cités ci- dessous :",
+    "options": [
+      "Opacité alvéolaire multiple.",
+      "Condensation pulmonaire d`un lobe",
+      "Condensation pulmonaire d`un poumon.",
+      "Opacité alvéolaire bilatérale.",
+      "Opacité alvéolaire d`un segment pulmonaire."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 87,
+    "question": "Choississez une réponse exacte. Devant la pneumopathie d`inhalation, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Opacité alvéolaire localisé à la base pulmonaire",
+      "Condensation pulmonaire d`un lobe",
+      "Condensation pulmonaire d`un poumon.",
+      "Opacité alvéolaire bilatérale.",
+      "Opacité alvéolaire d`un segment pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 88,
+    "question": "Choississez une réponse exacte. Devant la pneumopathie virale, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Opacités alvéolaires multiples bilatérales",
+      "Condensation pulmonaire d`un lobe",
+      "Opacité réticulaire.",
+      "Pleurésie.",
+      "Gros cœur avec opacité en ailes de papillons."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 89,
+    "question": "Choississez une réponse exacte. Devant la tuberculose pulmonaire primaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Opacité alvéolaire localisé à l`apex pulmonaire",
+      "Condensation pulmonaire d`un lobe.",
+      "Caverne.",
+      "Cavité avec niveau hydro-aérique.",
+      "Opacité nodulaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 90,
+    "question": "Choississez une réponse exacte. Devant la tuberculose pulmonaire post-primaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Condensation pulmonaire de l`apex avec une excavation",
+      "Opacité réticulaire.",
+      "Condensation pulmonaire rétractile d`un poumon.",
+      "Dilatation des bronches.",
+      "Opacité alvéolaire d`un segment pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 91,
+    "question": "Choississez une réponse exacte. Devant la miliaire tuberculeuse pulmonaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Opacités micronodulaires multiples des deux poumons",
+      "Opacités réticulaires bilatérales.",
+      "Condensation pulmonaire rétractile d`un poumon.",
+      "Dilatation des bronches.",
+      "Opacité macronodulaires bilatérales."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 92,
+    "question": "Choississez une réponse exacte. Devant la tuberculose pulmonaire non évolutive, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Condensation pulmonaire du sommet avec calcification marquée",
+      "Opacité réticulaire.",
+      "Condensation pulmonaire rétractile d`un poumon.",
+      "Dilatation des bronches.",
+      "Aspergillome."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 93,
+    "question": "Choississez une réponse exacte. Devant la caverne tuberculeuse pulmonaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Lésion située dans la région apicale avec bronche de drainage et entouré par des micronodules périphériques",
+      "Lésion située dans la région basale avec bronche de drainage et entouré par des micronodules périphériques.",
+      "Condensation pulmonaire rétractile d`un lobe supérieur.",
+      "Dilatation des bronches du sommet.",
+      "Opacité alvéolaire d`un segment apical du lobe inférieur pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 94,
+    "question": "Choississez une réponse exacte. Devant l`abcès pulmonaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Lésion située dans la région déclive, contours flou avec niveau hydro-aérique de diamètre identique face et profile",
+      "Lésion située dans la région haute contours flou avec niveau hydro-aérique.",
+      "Lésion située dans la région déclive, contours flou avec niveau hydro-aérique de diamètre non identique face et profile.",
+      "Masse pulmonaire.",
+      "Opacité nodulaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 95,
+    "question": "Choississez une réponse exacte. Devant la tumeur excavée, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      "Lésion de bords nets en dedans et épais > 16mm avec séquestre possible",
+      "Lésion de bords nets en dedans et mince < 10mm avec séquestre possible.",
+      "Lésion de bords flou en dedans et épais > 16mm avec niveau hydro-aérique possible.",
+      "Lésion de bords flou en dedans et mince < 10mm avec niveau hydro- aérique possible.",
+      "Masse pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 96,
+    "question": "la cause de l’AVC hémorragique chez le sujet jeune:",
+    "options": [
+      "une hypertension artérielle chronique",
+      "une hypertension artérielle aiguë",
+      "une maladie mitrale",
+      "une malformation vasculaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 97,
+    "question": "AVC ischémique transitoire:",
+    "options": [
+      "une persistance de signe neurologique supérieur à 24heurs",
+      "une régression clinique inférieure à 24 heurs sans séquelle",
+      "une perte de circulation cérébrale typiquement supérieure à une heure",
+      "une zone d'hypodensité cérébrale en Scanner"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 98,
+    "question": "AVC ischémique constitué:",
+    "options": [
+      "une zone d'hypodensité cérébrale en Scanner avec déficit neurologique >24heurs",
+      "une zone d'hyperdensité intra cérébrale",
+      "la cause est malformation vasculaire",
+      "une attente chez le sujet jeune"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 99,
+    "question": "L'œdème de l'AVC ischémique est :",
+    "options": [
+      "œdème vasogénique",
+      "œdème cytotoxique",
+      "œdème interstitiel",
+      "apparition maximale dès l'accident"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 100,
+    "question": "le zone de pénombre de l'AVC ischémique:",
+    "options": [
+      "irréversible",
+      "absence de perte de fonction et réversible",
+      "une perte de fonction avec réversible",
+      "non vue en scanner ou IRM"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 101,
+    "question": "Facteur de risque le plus fréquent de l'AVC ischémique:",
+    "options": [
+      "insuffisance cardiaque",
+      "malformation vasculaire",
+      "hypertension artérielle",
+      "sédentarité"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 102,
+    "question": "L'hypodensité de l'AVC ischémique constitué:",
+    "options": [
+      "non systématisée",
+      "en doigt de gant",
+      "nette et systématisée avec effacement corticaux",
+      "de la substance blanche sans extension corticale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 103,
+    "question": "AVC ischémique précoce:",
+    "options": [
+      "IRM plus mieux que scanner",
+      "IRM plus mieux que scanner avec hyposignal en séquence Flair",
+      "IRM plus mieux que scanner avec hypersignal en séquence Flair, diffusion etT2",
+      "Scanner plus performance que l'IRM"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 104,
+    "question": "Leuco-araïose:",
+    "options": [
+      "hypodensité nette et systématisée",
+      "hypodensité des gyrus corticaux",
+      "hypodensité diffuse de substance blanche sans extension corticale",
+      "secondaire à une contraceptif"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 105,
+    "question": "AVC hémorragique:",
+    "options": [
+      "toujours non gravité",
+      "la cause le plus fréquence est l'hypertension artérielle chronique et aiguë",
+      "hypodensité en scanner",
+      "hypersignal en T2*"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 106,
+    "question": "Après un traumatisme du rachis cervical, présence d'une paralysie radiale:",
+    "options": [
+      "une atteinte de la racine C3 à C5",
+      "une atteinte de la racine C6",
+      "une atteinte de la racine C7",
+      "une atteinte de la racine C8"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 107,
+    "question": "Après un traumatisme du rachis, présence d'une tétraplégie avec anesthésie complète:",
+    "options": [
+      "une contusion de la moelle épinière",
+      "une section de la moelle épinière cervicale ou thoracique",
+      "un oedème de la moelle épinière",
+      "une sidération"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 108,
+    "question": "Signe de radiographie d'une entorse grave du rachis cervical:",
+    "options": [
+      "un recouvrement articulaire < 50% avec écarte inter-épineux",
+      "un recouvrement articulaire > 50%",
+      "anthélistésis moins de 3,5 mm",
+      "lordose cervicale normale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 109,
+    "question": "Une fracture du rachis:",
+    "options": [
+      "une fracture stable et instable sont toujours chirurgical",
+      "une fracture stable, c'est fracture de l'arc antérieur et postérieur",
+      "une fracture instable, c'est fracture de l'arc antérieur seul",
+      "une fracture instable, c'est fracture de l'arc antérieur et postérieur avec indication chirurgical"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 110,
+    "question": "Moyenne d'exploration en cas d'un traumatisme du rachis:",
+    "options": [
+      "IRM plus performance que scanner pour chercher une lésion osseuse",
+      "Scanner plus performance que IRM pour chercher une lésion médullaire",
+      "Scanner pour chercher une séquelle médullaire post traumatique",
+      "IRM pour chercher une lésion médullaire et une séquelle médullaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 111,
+    "question": "Traumatisme du rachis:",
+    "options": [
+      "plus atteint chez le sujet âgé",
+      "plus atteinte chez l'adulte jeune ( 15-40 ans)",
+      "Moins fréquente que la pathologie tumorale",
+      "atteint la femme plus que l'homme"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 112,
+    "question": "Traumatisme du rachis:",
+    "options": [
+      "toujours présence d'une corrélation entre lésion osseuse et médullaire",
+      "pas toujours de corrélation entre lésion osseuse et médullaire",
+      "toujours donne une complication médullaire",
+      "un bon pronostic en cas de l'âge > 60 ans"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 113,
+    "question": "Complication tardive d'un traumatisme du rachis:",
+    "options": [
+      "une crise épileptique",
+      "Syringomyélie ou atrophie médullaire",
+      "atrophie musculaire",
+      "tumeur osseuse du corps vertébral"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 114,
+    "question": "Indication en urgence en cas de traumatisme du rachis:",
+    "options": [
+      "syndrome infectieux",
+      "syndrome médullaire/ radiculaire",
+      "une suspicion d'une fracture osseuse",
+      "pour bilan neurologique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 115,
+    "question": "Œdème médullaire en IRM:",
+    "options": [
+      "hypersignal en T1",
+      "hyposignal en T2",
+      "hypersignal en T2 et hyposignal en T1",
+      "Absence de signal en T1 et T2"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 116,
+    "question": "Moyenne d'exploration de référence en cas d'un traumatisme crânien:",
+    "options": [
+      "Radiographie standard",
+      "Scanner cérébral sans ou avec injection",
+      "IRM cérébrale",
+      "Fluoroscopie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 117,
+    "question": "L'embarrure se caractérise:",
+    "options": [
+      "détachement osseux du crâne à l'extérieure",
+      "détachement d'un fragment osseux du crâne à l'intérieur",
+      "une hernie d'une partie encéphalique à l'extérieure",
+      "par toujours une indication chirurgicale"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 118,
+    "question": "l'hématome est dans le stade aiguë:",
+    "options": [
+      "toujours hyperdense de densité entre 60-80 UH en scanner",
+      "isodense en scanner",
+      "hypodesne en scanner",
+      "hétérogène en scanner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 119,
+    "question": "l'hématome au stade séquelle:",
+    "options": [
+      "hypersignal T1",
+      "hypersignal T2",
+      "hyposignal en T1 et T2",
+      "hyposignal T1 et hypersignal en T2"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 120,
+    "question": "Hématome extra dural:",
+    "options": [
+      "Biconvexe et ne dépasse pas la suture par rupture de l'artère méningée moyenne",
+      "en croissant et ne dépasse pas la structure",
+      "par une rupture de la veine cérébrale",
+      "toujours chirurgicale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 121,
+    "question": "Hématome sous dural:",
+    "options": [
+      "Biconvexe et ne dépasse pas la suture par rupture de l'artère méningée moyenne",
+      "en croissant et dépasse la suture par rupture veine corticale ou sinus veineux",
+      "collection sanguine entre dure mère et table interne du crâne",
+      "toujours s'accompagne d'un mydriase."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 122,
+    "question": "Hématome au stade chronique ( méthémoglobine libre):",
+    "options": [
+      "hyposignal en T1 et T2",
+      "hypersignal en T1 et T2",
+      "asignal en T1 et T2",
+      "Hypersignal T1 et hyposignal T2"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 123,
+    "question": "Engagement sous falcoriel:",
+    "options": [
+      "Déviation des structures médianes avec dilatation ventriculaire contro-latérale",
+      "Effacement des citernes de la base",
+      "hypodensité du parenchyme cérébrale diffuse",
+      "Diminution de taille du ventricule"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 124,
+    "question": "Engagement amygdalien:",
+    "options": [
+      "Diminution de taille du ventricule",
+      "Effacement des citernes pré bulbaire et mieux visible sur le plan sagittale",
+      "Dilatation du 4ème ventricule",
+      "présence d'une mydriase"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 125,
+    "question": "Lésions axonales hémorragique post traumatique crânienne:",
+    "options": [
+      "Mieux visible en scanner cérébral",
+      "hyposignal en T2* en IRM cérébrale",
+      "Non vue en IRM cérébrale",
+      "Aspect cérébral normal en scanner et IRM"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 126,
+    "question": "Une bonne indication d'ASP debout:",
+    "options": [
+      "dans le cas d'une suspicion d'une perforation ou d'une occlusion",
+      "dans le cas d'une suspicion d'une ascite",
+      "dans le cas d'une suspicion d'une hémorragie digestive",
+      "dans le cas d'un bilan abdominal sans douleur"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 127,
+    "question": "Une bonne indication d'ASP couché:",
+    "options": [
+      "dans le cas d'une suspicion d'une perforation ou d'une occlusion",
+      "dans le cas d'une suspicion d'une ascite",
+      "dans le cas d'une suspicion d'une hémorragie digestive",
+      "dans le cas d'une suspicion d'une lithiase rénale symptomatique ou d'un CE"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 128,
+    "question": "Abdomen aiguë non traumatique:",
+    "options": [
+      "Une douleur abdominale qui persiste supérieur à quelques heurs avec défense",
+      "Une douleur abdominale dans quelques minutes",
+      "Une douleur abdominale minime sans contracture musculaire",
+      "toujours sans cause évidente décelable"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 129,
+    "question": "Méthode d'exploration simple et peut diagnostique d'étiologie de l'abdomen aiguë:",
+    "options": [
+      "Échographie abdomino-pelvienne",
+      "Scanner abdominal",
+      "IRM abdominal",
+      "Artériographie"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 130,
+    "question": "Scanner abdomino-pelvien d'un abdomen aiguë non traumatique",
+    "options": [
+      "toujours sans injection de produit de contraste",
+      "sans et/ou avec injection de produit de contraste",
+      "avec injection de produit de contraste",
+      "l'examen de fonction rénale (créatinine) n'est pas nécessaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 131,
+    "question": "Appendicite aiguë:",
+    "options": [
+      "appendice hypertrophié > 6mm de diamètre",
+      "appendice hypertrophié et non rehaussement après injection",
+      "appendice hypertrophié, peu détectée par l'échographie et rehaussé après injection",
+      "appendice non hypertrophié et non rehaussement après injection"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 132,
+    "question": "Une occlusion du grêle ou du colon :",
+    "options": [
+      "calibre du grêle > 2.5cm et du colon > 6cm en scanner",
+      "calibre du grêle = 2.5cm et du colon = 6cm en scanner",
+      "calibre du grêle < 2.5cm et du colon < 6cm en scanner",
+      "scanner abdomino-pelvien avec injection n'étant pas nécessaire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 133,
+    "question": "Cause plus fréquence (90%) de l'occlusion colique:",
+    "options": [
+      "Un bride adhérente",
+      "injection entéro-colique",
+      "abcès",
+      "Tumeur du colon"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 134,
+    "question": "Une perforation grastique:",
+    "options": [
+      "présence de croissant gazeux sur l'ASP debout",
+      "présence de pneumatose pariétale sur le scanner",
+      "présence de stercolith en échographie",
+      "présence des niveau hydrique sur l'ASP"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 135,
+    "question": "une ischémie artérielle aiguë mésentérique:",
+    "options": [
+      "segment digestif ischémique non rehaussé en scanner avec injection",
+      "Dilatation du segment digestif ischémique",
+      "Diminution du calibre avec rehaussement normal du segment ischémique",
+      "cause par une occlusion de quelques minutes de perfusion"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 136,
+    "question": "L'étiologie d'une sciatique commune plus fréquence :",
+    "options": [
+      "une tumeur intra canal lombaire",
+      "une inflammatoire",
+      "une hernie discale",
+      "un traumatisme du rachis lombaire"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 137,
+    "question": "Le diagnostic positif d'une sciatique basé sur:",
+    "options": [
+      "un examen para-clinique biologique",
+      "des signes cliniques",
+      "le scanner du rachis",
+      "IRM du rachis"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 138,
+    "question": "la radiographie du rachis lombaire dans le contexte d'une sciatique:",
+    "options": [
+      "recherche d'une hernie discale",
+      "recherche des signes ostéo-discarthrose",
+      "recherche d'une tumeur intra canal lombaire",
+      "recherche d'une infection du rachis"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 139,
+    "question": "Une hernie discale postérieure paramédian gauche en L4/L5:",
+    "options": [
+      "atteinte racine L4 gauche",
+      "atteinte racine L5 gauche toujours",
+      "atteinte racines L4 et L5 gauche",
+      "atteinte racines L5 gauche et S1 gauche si une grosse saillie discale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 140,
+    "question": "indication d'une myélographie:",
+    "options": [
+      "dans contexte d'une sciatique rebelle au traitement",
+      "dans contexte d'une sciatique hyperalgique",
+      "dans contexte d'une discordance entre signes cliniques et IRM lombaire",
+      "dans contexte d'une sciatique paralysante"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 141,
+    "question": "Signes indirect dans le pathologie discale dans radiographie standard:",
+    "options": [
+      "Un pincement discal",
+      "vide discal",
+      "ostéophytes",
+      "un pincement discal, vide discal, ostéophytes et listel marginal éversé"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 142,
+    "question": "Disque normal:",
+    "options": [
+      "hypersignal en T2, hyposignal en T1",
+      "hypersignal en T1",
+      "hyposignal en T2",
+      "asignal en T1 et T2"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 143,
+    "question": "Dégénérescence discale:",
+    "options": [
+      "asignal en T1 et T2",
+      "hypersignal T2 et T1",
+      "hypersignal T2",
+      "non vue en IRM"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 144,
+    "question": "Spondylolisthésis :",
+    "options": [
+      "glissement latéral du corps vertébral",
+      "écartement de l'apophyse épineux",
+      "glissement vers l'avant d'un corps vertébral par rapport du vertébral sous jacent",
+      "toujours par rupture isthmique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 145,
+    "question": "Méthode d'exploration le plus performance d'une sciatique:",
+    "options": [
+      "Radiographie standard",
+      "Scanner du rachis",
+      "IRM du rachis",
+      "Myélographie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 146,
+    "question": "Dystrophie ovarienne, donner la vraie réponse",
+    "options": [
+      "Peut donner l’hypertrophie endométriale",
+      "Peut donner d’un kyste hémorragique",
+      "Cause de l’anovulation",
+      "Peut évoluer vers cancer de l’ovaire",
+      "Peut donner des kystes fonctionnels"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 147,
+    "question": "Cause de la stérilité féminine ? donner la fausse réponse",
+    "options": [
+      "Endométriose",
+      "Syndrome micropolikystique",
+      "synéchie utérine",
+      "Utérus bi-corne",
+      "Obstruction des trompes"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 148,
+    "question": "Hématocèle enkysté, donner la vraie réponse",
+    "options": [
+      "Kyste rompu ou tordu",
+      "GEU rompue au stade subaigüe",
+      "Kystes se développent à partir des follicules ou des corps jaune",
+      "Kystes de contenu graisseux",
+      "kyste endométriosique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 149,
+    "question": "Quel kyste peut évoluer vers cancer ? Donnez-vous la vraie réponse:",
+    "options": [
+      "Kystes de contenu fine d’échos",
+      "Kyste tordu",
+      "Kyste hémorragique",
+      "Kyste de contenu graisseux",
+      "Kyste avec végétation pariétale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 150,
+    "question": "Hémosalpynx? Donnez-vous la vraie réponse:",
+    "options": [
+      "Complication d’une salpingite",
+      "Rupture d’un kyste endométriosique",
+      "Complication d’un kyste hémorragique",
+      "Rupture d’un œuf extra-utérine dans la trompe",
+      "Rupture d’un œuf dans la cavité utérine"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 151,
+    "question": "Kystes hémorragique? Donnez-vous la vraie réponse:",
+    "options": [
+      "Kystes doivent opérer tous jour",
+      "Kyste après ménopause",
+      "Kystes saigné après ovulation",
+      "Kystes de contenu graisseux",
+      "Kystes avec végétation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 152,
+    "question": "Kystes folliculaire ? Donnez-vous la vraie réponse:",
+    "options": [
+      "Kystes doivent opérer tous jour",
+      "Kyste après ménopause",
+      "Kystes saigné après ovulation",
+      "Kystes avec décollement pariétal",
+      "Kystes avec végétation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 153,
+    "question": "Les kystes dermoides de l’ovaire ? Donnez-vous la vraie réponse:",
+    "options": [
+      "15 % des tumeurs ovariennes malignes",
+      "Kyste de composant liquidien, graisseux et poils",
+      "Kyste de contenu hémorragique",
+      "Kyste avec paroi fine, contenu anéchogène homogène",
+      "Kyste de contenu substance mucineuse"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 154,
+    "question": "Complication de l’angiomyolipomes rénales, Donnez-vous la vraie réponse :",
+    "options": [
+      "Transformation maligne",
+      "Dilatation des cavités pyélo-calicielles",
+      "Insuffisance rénale chronique",
+      "Hémorragie par rupture des vaisseaux",
+      "Pyélonéphrite"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 155,
+    "question": "Méthode de traitement chirurgical du fibrome utérin, forme intra-mural, Donnez-vous la vraie réponse :",
+    "options": [
+      "Myomectomie par laparotomie",
+      "Hystérectomie totale + Annexectomie",
+      "Hystérectomie subtotale",
+      "Myomectomie par hystéroscopie",
+      "cœlioscopie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 156,
+    "question": "Quel est la dose et quel type de produit de contraste utiliser pour hystégraphie ?",
+    "options": [
+      "Eau",
+      "Gadolinium",
+      "Baryte",
+      "Iode",
+      "hydrosoluble"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 157,
+    "question": "Les tumeurs borderline de l’ovaire, Donnez-vous la vraie réponse :",
+    "options": [
+      "Tumeur doit être surveillée",
+      "Adénocarcinome",
+      "Métastase ovarienne",
+      "Lymphome ovarienne",
+      "Tumeur bénigne"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 158,
+    "question": "Indication ASP urinaire, Donnez-vous la vraie réponse :",
+    "options": [
+      "Tumeur rénale",
+      "Perforation digestive",
+      "Fibrome utérin",
+      "Colique néphrétique",
+      "Sténose de l’artère rénale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 159,
+    "question": "Indication Doppler rénal, Donnez-vous la vraie réponse :",
+    "options": [
+      "Colique néphrétique",
+      "Traumatisme rénale",
+      "Tumeur rénale",
+      "Hématurie totale",
+      "HTA chez le sujet jeune"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 160,
+    "question": "Le point fort du rein dans la pathologie traumatique, Donnez-vous la vraie réponse :",
+    "options": [
+      "Très vascularisé",
+      "Proximité de la structure osseuse",
+      "Organe plein, fragile",
+      "Organe paire",
+      "Organe creux"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 161,
+    "question": "Quel examen pour faire le diagnostic avec bilan extension de tumeur rénal ?",
+    "options": [
+      "UIV",
+      "Lavement baryté",
+      "Echographie",
+      "Biopsie rénale",
+      "Uro-scanner"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 162,
+    "question": "Quel examen pour confirmer le diagnostic d’adénomyose utérine ?",
+    "options": [
+      "Hystérographie",
+      "Scanner",
+      "ASP",
+      "IRM",
+      "Colposcopie"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 163,
+    "question": "Sémiologie échographique de kyste endométriosique ?",
+    "options": [
+      "Purement anéchogène",
+      "Fine d’échos",
+      "Hétérogène",
+      "Contenu graisseux",
+      "Cloison multiple"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 164,
+    "question": "Quel examen pour faire le bilan d’extension d’un cancer de l’ovaire ?",
+    "options": [
+      "Echographie endovaginale",
+      "Echographie pelvienne",
+      "Hystérographie",
+      "ASP",
+      "Scanner abdomino-pelvienne"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 165,
+    "question": "T1 pour la classification TNM de la tumeur rénale est , donnez la vraie répons",
+    "options": [
+      "taille < 7 cm sans envahissement le fascia de Gérota",
+      "taille > 7 cm sans envahissement le fascia de Gérota",
+      "taille > 7 avec envahissement le fascia de Gérota",
+      "taille < 5 cm",
+      "taille > 5 cm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 166,
+    "question": "Quel examen le plus correct pour faire le diagnostic d’un cancer de la prostate ?",
+    "options": [
+      "Echographie pelvienne",
+      "Cystographie",
+      "Echographie endorectale",
+      "Scanner pelvien avec injection",
+      "IRM pelvienne avec injection"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 167,
+    "question": "Signe échographique de la GEU ? donner la vraie réponse",
+    "options": [
+      "visualisation d’un sac ovulaire intra-utérin",
+      "visualisation d’un corps jaune sur l’ovaire",
+      "utérus fibromateux",
+      "ovaire multikystique",
+      "visualisation d’une image anéchogène avec paroi épaisse à côté de l’ovaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 168,
+    "question": "Adénomyose est ? donner la vraie réponse",
+    "options": [
+      "greffe ectopique de tissu endométrial sur l’ovaire",
+      "greffe ectopique de tissu endométrial dans le myomètre",
+      "greffe ectopique de tissu endométrial sur la paroi vésical",
+      "greffe ectopique de tissu endométrial sur la cloison recto-vaginal",
+      "Epaississement de l’endomètre"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 169,
+    "question": "Traumatisme rénale stade I est ? donner la vraie réponse",
+    "options": [
+      "rupture de la cavité excrétrice",
+      "fracture multiple du parenchyme",
+      "présence d’hématurie",
+      "rein muet",
+      "hématome sous capsulaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 170,
+    "question": "Quel traitement pour traumatisme rénal stade II ?",
+    "options": [
+      "néphrectomie totale",
+      "néphrectomie avec curage ganglionnaire",
+      "drainage d’hématome",
+      "Leptotrepsie",
+      "médicale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 171,
+    "question": "Concernant la tuberculose, quel est la triade radiologique caractéristique en scanner d’une méningite tuberculeuse ?",
+    "options": [
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’une hydrocéphalie et d’un infarctus artériel des noyaux gris centraux",
+      "évidence radiologique d’un rehaussement en anneau périphérique, d’une atrophie cérébrale et d’un infarctus artériel cérébraux",
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’une hydrocéphalie et d’une atrophie cérébrale",
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’une atrophie cérébrale et d’un rehaussement périphérique des lésions cérébrale multiples",
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’un ramollissement cérébral et d’un œdème cérébral"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 172,
+    "question": "concernant la maladie granulomateuse du SNC, laquelle est la plus fréquente ?",
+    "options": [
+      "tuberculome",
+      "sarcoïdose",
+      "coccidioidomycose",
+      "toxoplasmose",
+      "cryptococcose"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 173,
+    "question": "l’examen radiologique de premier choix pour l’HSD aigu est",
+    "options": [
+      "CT sans injection de contraste",
+      "CT avec contraste",
+      "IRM",
+      "examen du LCR",
+      "Radiographie du crâne"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 174,
+    "question": "concernant la maladie infectieuse du SNC, la plus fréquente lésion cérébrale calcifiée est",
+    "options": [
+      "abcès cérébral",
+      "encéphalite",
+      "tuberculome",
+      "méningite",
+      "empyème péri- cérébral"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 175,
+    "question": "un enfant âgé de 5 ans avec oto- mastoïdite chronique droite présente une céphalée intense depuis une semaine. le CT avec injection de contraste donne une énorme lésion cérébrale hypodense centrale avec un rehaussement en anneau régulier dans l’hémisphère cérébelleux droit. Quelle est le diagnostic le plus possible ?",
+    "options": [
+      "astrocytome cérébelleux",
+      "kyste hydatique",
+      "abcès cérébelleux",
+      "tumeur kystique infecté",
+      "empyème cérébral"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 176,
+    "question": "quelle est la complication secondaire constituant les caractères de gravité dans le traumatisme crânien ?",
+    "options": [
+      "HED énorme",
+      "Fractures du crâne avec enfoncement",
+      "Hémorragie méningée diffuse",
+      "Hydrocéphalie",
+      "Gonflement cérébral malin et œdème cérébral"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 177,
+    "question": "un garçon de 18mois est admis pour douleur abdominal paroxystique et selles sanglantes. Quel est l’examen en imagerie de premier choix vous voulez demander ?",
+    "options": [
+      "échographie abdominale",
+      "Radiographie ASP",
+      "CT abdominal",
+      "TOGD",
+      "Lavement opaque"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 178,
+    "question": "échographie abdominale chez un enfant de 18mois avec douleur abdominal paroxystique et selles sanglantes a démontré une image en coupe d’oignon en transversale et image réniforme en longitudinale, quel est le diagnostic le plus possible ?",
+    "options": [
+      "Invagination intestinale aiguë",
+      "entérocolite",
+      "tumeur intestinale",
+      "appendicite aiguë",
+      "diverticulite de Mickel’s"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 179,
+    "question": "un nouveau-né âgé de 21 jours présente des vomissements lactés post-tétés avec une alcalose sanguine. Qu’est le diagnostic le plus possible ?",
+    "options": [
+      "malrotation intestinale",
+      "volvulus",
+      "sténose hypertrophique du pylore",
+      "sténose duodénale",
+      "reflux gastro-oesophagien"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 180,
+    "question": "l’examen en imagerie de premier choix pour une suspicion d’une sténose hypertrophique du pylore est",
+    "options": [
+      "échographie abdominale",
+      "TOGD",
+      "ASP",
+      "IRM",
+      "CT abdominal"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 181,
+    "question": "Signe clinique en faveur de cancer du sein.",
+    "options": [
+      "Ombilication mamelonnaire acquise et épaississement cutané.",
+      "Ombilication mamelonnaire congénitale san épaississement cutanée",
+      "Nodule mobile et écoulement mamelonnaire bilatérale.",
+      "Mamelon surnuméraire sans écoulement.",
+      "Glande surnuméraire sans mamelon."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 182,
+    "question": "Les aspects mammographiques des seins sont varies selon :",
+    "options": [
+      "ATCD familiale et personnel de cancer du sein",
+      "L’âge et période d’activité génitale.",
+      "L’incidence et nombre de cliché.",
+      "ATCD et Facteur de risque.",
+      "Taille et localisation de la tumeur."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 183,
+    "question": "Le moyen le plus efficace pour la détection précoce du cancer du sein est:",
+    "options": [
+      "Scanner du sein",
+      "IRM du sein",
+      "Echographie mammaire.",
+      "Mammographie.",
+      "Galactographie."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 184,
+    "question": "Chez la femme jeune :",
+    "options": [
+      "L’échographie est un examen le plus performant que mammographie pour détecter le nodule du sein.",
+      "Mammographie est un examen le plus performant que l’échographie pour détecter le nodule du sein.",
+      "La radiographie du thorax est un examen le plus efficace pour la détection de nodule du sein.",
+      "IRM du sein est un examen de première intention pour le diagnostic du nodule mammaire.",
+      "Scanner des seins compléter par l’échographie mammaire sont des examens de choix pour le meilleur diagnostic de la pathologie mammaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 185,
+    "question": "Parmi les calcifications suivantes, quelle est qui est typiques de bénignité, classé ACR 2 en mammographie?",
+    "options": [
+      "Vermiculaire.",
+      "Polymorphe.",
+      "Ronde à centre claire.",
+      "Coralliforme.",
+      "Poussiéreuse."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 186,
+    "question": "Les micro calcification malignes :",
+    "options": [
+      "Les calcifications vasculaires.",
+      "Les micro calcifications Type 1 de Le Gal",
+      "Les microcalcifications Type 4 de Le Gal",
+      "Les calcifications rondes à centre clair.",
+      "Les calcifications des parois kystiques."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 187,
+    "question": "Signe mammographique en faveur de cancer du sein.",
+    "options": [
+      "Opacité ovalaire à contours régulier sans d’autre signe associé.",
+      "Opacité ovalaire à contours floue avec spicule et rétraction mamelonnaire.",
+      "Opacité ovalaire à centre claire avec spicule fin et long et variable selon incidence.",
+      "Opacité rondes à paroi calcifié.",
+      "Opacité denses avec cicatrice post chirurgicale."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 188,
+    "question": "La classification BI-RADS 4 (ou ACR 4) en imagerie mammaire signifie :",
+    "options": [
+      "Mammographie normale.",
+      "Présence d'anomalie bénigne (kyste, lipome, calcifications bénignes).",
+      "Anomalie suspecté nécessitant une cytoponction ou micro biopsie.",
+      "A compléter avec d’autre examen.",
+      "Anomalie probablement bénigne"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 189,
+    "question": "Apport de l’échographie mammaire en faveur de nodule bénin du sein",
+    "options": [
+      "Grand axe transversale.",
+      "Contours micro lobulé des lésions.",
+      "Forme ovalaire, structure interne inhomogène avec atténuation postérieur.",
+      "Contours nets et réguliers sans envahissement les tissue environnant.",
+      "Contours irréguliers avec atténuation postérieur."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 190,
+    "question": "Apport de l’échographie mammaire dans le diagnostic des cancers du sein",
+    "options": [
+      "Renforcement postérieur du faisceau ultrasonore est un élément caractéristique des lésions malignes.",
+      "Forme triangulaire avec grande axe transversale.",
+      "Grand axe parallèle à la peau.",
+      "Structure interne homogène.",
+      "Forme ovalaire avec contours réguliers."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 191,
+    "question": "Chez la femme ménopausée :",
+    "options": [
+      "L’échographie mammaire est un examen le plus performant que la mammographie.",
+      "L’échographie mammaire est un examen de choix pour la recherche de micro calcification maligne.",
+      "IRM du sein est un examen de première intention pour détecter le cancer du sein.",
+      "Scanner du sein est un examen de première intention pour détecter précoce les cancers du sein.",
+      "Mammographie est un examen le plus performant pour détecter précoce les cancers du sein."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 192,
+    "question": "Une opacité nodulo-stellaire est compatible avec les diagnostics suivants.",
+    "options": [
+      "Un kyste.",
+      "Un lipome.",
+      "Un hamartome .",
+      "Un fibroadenome",
+      "Un carcinome canalaire infiltrant"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 193,
+    "question": "Après imageries mammaires qui montrent des microcalcifications annulaires et en rail aux deux seins, quelle classification proposez-vous ?",
+    "options": [
+      "ARC 3.",
+      "ACR 0.",
+      "ACR 5.",
+      "ACR 2.",
+      "ACR4."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 194,
+    "question": "Dépistage précoce de cancer du sein :",
+    "options": [
+      "Mammographie digital est la reine de l’imagerie mammaire.",
+      "Mammographie analogique est la reine de l’imagerie mammaire.",
+      "Mammographie est un moyen non efficace.",
+      "Echographie des seins est le moyen le plus efficace.",
+      "Scanner du sein est le moyen le plus efficace."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 195,
+    "question": "Au Cambodge :",
+    "options": [
+      "Le cancer du sein est la première cause de mortalité chez la femme.",
+      "Le cancer du sein est la deuxième cause de mortalité chez la femme.",
+      "Le cancer du sein est la troisième cause de mortalité chez la femme.",
+      "Le cancer du sein est la première cause de mortalité chez la jeune fille.",
+      "Le cancer du sein est la deuxième cause de mortalité chez l’homme."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 196,
+    "question": "Incidence de cancer du sein :",
+    "options": [
+      "Augment rapidement de 60 à 75 ans",
+      "Augment rapidement de 35 à 50 ans",
+      "Augment rapidement de 25 à 35 ans",
+      "Augment rapidement selon histoire familiale.",
+      "Augment rapidement selon la morphologie des femmes."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 197,
+    "question": "Indication de recherche facteur génétique chez la femme ayant ATCD familial :",
+    "options": [
+      "Une grand-mère cancer du sein et deux sœurs cancer du foie.",
+      "Une cousine cancer du sein et deux tantes cancer de la thyroïde.",
+      "Une tante et deux cousines ayant ATCD de cancer du sein.",
+      "Une tante et deux cousines ayant cancer de poumon.",
+      "Une tante cancer de l’ovaire et une cousine cancer du côlon."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 198,
+    "question": "Devant une tuméfaction mobile isolé, sans signe cutané associé survenant chez une patiente de 20ans, quel examen complémentaire faites vous en 1ère intention.",
+    "options": [
+      "Mammographie.",
+      "Galactogroaphie.",
+      "Ponction cytologique.",
+      "Echographie mammaire.",
+      "Micro biopsie."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 199,
+    "question": "Parmie les calcifications suivantes, quelles sont celles qui sont typique de bénignité, classé ACR 2 ?",
+    "options": [
+      "Granuleuse.",
+      "Ponctiforme.",
+      "Vermiculaire.",
+      "Groupé et polymorphe.",
+      "En rail."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 200,
+    "question": "Une opacité nodulo-stellaire `a centre dense irrégulier est compatible avec les diagnostiques suivants.",
+    "options": [
+      "Un nodule d’Aschoff.",
+      "Un nodule bénin.",
+      "Un nodule en faveur de lipome.",
+      "Une superposition de fibrose.",
+      "Un carcinome canalaire infiltrant."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 201,
+    "question": "Intérêt de la détection précoce de cancer du sein:",
+    "options": [
+      "Pronostic défavorable.",
+      "Pronostic favorable",
+      "Traitement médicales.",
+      "Traitement chirurgicale",
+      "Pas de traitement."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 202,
+    "question": "Les micro calcifications vermiculaires , branchées sont:",
+    "options": [
+      "Les microcalcifications bénignes type 4 de Le Gal.",
+      "Les microcalcifications Type 5 de Le Gal",
+      "Les microcalcifications Type 3 de Le Gal",
+      "Les calcifications des fibro-adénomes.",
+      "Les calcifications post opératoire de type cytosteatonerose."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 203,
+    "question": "Chez la femme symtomatique avec nodule palpable du sein, on réalise.",
+    "options": [
+      "Mammographie de dépistage.",
+      "Examen clinique et scanner des seins complémentaire.",
+      "Mammographie de diagnostic et échographie complémentaire.",
+      "Examen clinique et biopsie sous stéréotaxie.",
+      "Examen clinique et examen biologique dans six semaines."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 204,
+    "question": "Le facteur du risque de cancer du sein :",
+    "options": [
+      "Antécédent familiaux du cancer du foie",
+      "Antécédent personnel de cancer du sein.",
+      "Antécédent familiaux du cancer de l’estomac.",
+      "Antécédent personnel d’allaitement prolongé",
+      "Antécédent personnel de premier enfant < 25ans."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 205,
+    "question": "Les trois tonalités du sein en mammographie sont:",
+    "options": [
+      "Les tonalités adipeuses, gazeuses et hydriques",
+      "Les tonalités hydriques, calciques et adipeuses.",
+      "Les tonalités calciques, hydriques et osseuses.",
+      "Les tonalités adipeuses, conjonctives et épithéliales.",
+      "Les tonalités tissulaires, musculeuses et épithéliales"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 206,
+    "question": "Chez la femme ménopausée avec images kystiques typiquement bénin en mammographie et échographie, la classification ACR est:",
+    "options": [
+      "ACR 0",
+      "ACR 4",
+      "ACR 3",
+      "ACR 2",
+      "ACR 5"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 207,
+    "question": "Echographie mammaire :",
+    "options": [
+      "Rôle principal pour différencier lésion solide ou kystique",
+      "Rôle principal pour détection des micro calcifications maligne",
+      "Rôle faible dans le diagnostique primordial chez la femme jeune et dans la pathologie infectieuse",
+      "Rôle principal pour diagnostique chez la femme âgé",
+      "Rôle faible pour diagnostique chez la jeune fille."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 208,
+    "question": "Les phrases suivant son correcte sauf une.",
+    "options": [
+      "Opacité nodulo stellaire maligne est concordance de taille avec nodule palpable.",
+      "Opacité nodulo stellaire maligne dans mammographie est plus petite que nodule palpable.",
+      "Opacité nodulo-stellaire malignes dans mammographie est plus grande que nodule palpable.",
+      "Opacité nodulo stellaire maligne est souvent non palpable.",
+      "Opacité nodulo stellaire bénigne est souvent palpable"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 209,
+    "question": "Quelle est la méthode de la première intention de l’imagerie utile de l’examen dans les pathologies ostéo-articulaires?",
+    "options": [
+      "Echographie.",
+      "Radiographie standard",
+      "Tomodensitométrie (TDM)",
+      "Imagerie par résonance magnétique (IRM)",
+      "Arthrographie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 210,
+    "question": "La radiographie est utilisée:",
+    "options": [
+      "Vibration dont la fréquence est trop élevée",
+      "Radioactive",
+      "Energie de proton X",
+      "Résonance magnétique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 211,
+    "question": "Question La tomodensitométrie, la fenêtre osseuse: QRU",
+    "options": [
+      "La fenêtre large",
+      "La fenêtre étroite",
+      "La fenêtre pour l’analyse des structures tissulaires",
+      "La fenêtre pour utiliser avec le produit de contraste iodé"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 212,
+    "question": "Au principe, quel atome principal que l’on utiliser a l’IRM?",
+    "options": [
+      "Azote",
+      "Hydrogène",
+      "Oxygène",
+      "Calcium"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 213,
+    "question": "En général petit grain créé l’image en 2D, c’est",
+    "options": [
+      "Digital",
+      "Pixel",
+      "Numérique",
+      "Voxel"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 214,
+    "question": "En général, on utile le produit de contraste pour:",
+    "options": [
+      "Bien analysé les images de la lésion",
+      "Bien rehaussement de la lésion",
+      "Bien opacification des vaisseaux",
+      "Bien consommation des énergies"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 215,
+    "question": "Aspect d’une image de cartilage articulaire",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 216,
+    "question": "Aspect d’une image de périoste",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 217,
+    "question": "Os compact cortical",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hypo dense au scanner"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 218,
+    "question": "Os spongieux",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 219,
+    "question": "Os compact cortical",
+    "options": [
+      "Signal élevé en IRM",
+      "Même signal en IRM",
+      "Pas signal en IRM",
+      "Hypo dense au scanner"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 220,
+    "question": "Os spongieux",
+    "options": [
+      "Signal élevé en IRM",
+      "Même signal en IRM",
+      "Pas signal en IRM",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 221,
+    "question": "Aspect de l’image de cartilage articulaire",
+    "options": [
+      "Radio transparent.",
+      "Radio condensant.",
+      "Dense en TDM",
+      "Signal élevé en IRM"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 222,
+    "question": "Aspect de l’igame de l’os compact cortical",
+    "options": [
+      "Radio transparent.",
+      "Radio condensant.",
+      "Hypo dense en TDM",
+      "Signal élevé en IRM"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 223,
+    "question": "Aspect de l’image de l’os spongieux médullaire",
+    "options": [
+      "Radio condensant",
+      "Dense en TDM",
+      "Pas de signal en IRM",
+      "Signal élevé en IRM"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 224,
+    "question": "On distingue un os long en trois parties",
+    "options": [
+      "Spongieux, corticale et médullaire.",
+      "Corticale, médullaire et périoste.",
+      "Os compact, périoste et cartilage.",
+      "Epiphyse, métaphyse et diaphyse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 225,
+    "question": "Quelle technique radiographique est la meilleure ?",
+    "options": [
+      "Digital Radiographie (DR)",
+      "Computer Radiographie (CR)",
+      "Radiographie Analogique",
+      "Radiographie coupe écran-film"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 226,
+    "question": "Cartilage de conjugaison (ou physe) situé entre",
+    "options": [
+      "Corticale et médullaire",
+      "Corticale et périoste",
+      "Diaphyse et métaphyse",
+      "Epiphyse et métaphyse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 227,
+    "question": "Question Fracture diaphysaire des os long : QRU",
+    "options": [
+      "Après l’épiphyse, c’est la diaphyse",
+      "Après le cartilage de croissance, c’est la diaphyse",
+      "Après la métaphyse, c’est la diaphyse",
+      "Après le cartilage articulaire, c’est la diaphyse"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 228,
+    "question": "Question Fracture parcellaire : QRU",
+    "options": [
+      "Fracture diaphysaire",
+      "Fracture métaphysaire",
+      "Fracture épiphysaire",
+      "Fracture de cartilage de croissant"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 229,
+    "question": "Fracture engrenée",
+    "options": [
+      "Diaphyse",
+      "Corps vertébraux",
+      "Cartilage de croissant",
+      "Fracture chez l’enfant"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 230,
+    "question": "Ce qu’il n’est de déplacement de la fracture diaphysaire?",
+    "options": [
+      "Baïonnette",
+      "Engrenée",
+      "Angulation",
+      "Rotation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 231,
+    "question": "Combiens clichés minimum doit être de réaliser pour la fracture diaphysaire ?",
+    "options": [
+      "Un",
+      "Deux",
+      "Trois",
+      "Quatre"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 232,
+    "question": "Quel examen de l’imagerie de première intention pour la fracture diaphysaire ?",
+    "options": [
+      "Echographie",
+      "Radiographie",
+      "Tomodensitométrie",
+      "Imagerie par résonance magnétique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 233,
+    "question": "Quelle fracture est plus fréquence dans le traumatisme de l’épaule sur le sujet âgé?",
+    "options": [
+      "Fracture de la claviculaire",
+      "Fracture de l’omoplate",
+      "Fracture de l’extrémité proximale de l’humérus",
+      "Fracture de l’acromion"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 234,
+    "question": "Quelle fracture peut donner une ostéonécrose aseptique de la tête fémorale ?",
+    "options": [
+      "Fracture sous capitale",
+      "Fracture inter trochantérienne",
+      "Fracture per trochantérienne",
+      "Fracture de l’aile iliaque"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 235,
+    "question": "Luxation est la plus fréquente de l’épaule, c’est",
+    "options": [
+      "En arrière",
+      "Antero-interne",
+      "Inferieure",
+      "Vers le haut"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 236,
+    "question": "Quelle fracture n’est pas de fracture complexe?",
+    "options": [
+      "Fracture multi fragmentaire",
+      "Fracture ouverte",
+      "Fracture articulaire",
+      "Fracture engrenée"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 237,
+    "question": "Question Evaluation et prise en change initiale: traumatisme des membres",
+    "options": [
+      "Image radiologique en micro géode mouchetée, c’est une complication post traumatique de",
+      "Infection",
+      "Ostéonécrose aseptique",
+      "Algodystrophie",
+      "Cal vicieux"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 238,
+    "question": "Lacune dans le processus destructif",
+    "options": [
+      "Zone riche en calcium",
+      "Zone sans calcium",
+      "Zone de néo-ostéogenèse",
+      "Zone de réaction périostée"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 239,
+    "question": "Vertèbre d’ivoire, c’est",
+    "options": [
+      "Tumeur bénigne",
+      "Tumeur primitive",
+      "Tumeur secondaire",
+      "Lésion banale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 240,
+    "question": "Tumeur bénigne ostéogénique",
+    "options": [
+      "Ostéochondrome",
+      "Ostéome",
+      "Ostéosarcome",
+      "Chondrome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 241,
+    "question": "Tumeur bénigne vasculaire",
+    "options": [
+      "Lymphome primitif",
+      "Lymphangiome",
+      "Hodgkin",
+      "Sarcome d’Ewing"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 242,
+    "question": "Tumeur bénigne cartilagineuse",
+    "options": [
+      "Ostéochondrome",
+      "Ostéoblastome",
+      "Ostéome",
+      "Chondrosarcome"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 243,
+    "question": "Tumeur de l’hémopathie",
+    "options": [
+      "Sarcome d’Ewing",
+      "Sarcome parostéal",
+      "Sarcome périosté",
+      "Sarcome des tissus mous"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 244,
+    "question": "Tumeur maligne vasculaire",
+    "options": [
+      "Lymphome primitif",
+      "Lymphangiome",
+      "Hémangiome",
+      "Angiosarcome"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 245,
+    "question": "Tumeur bénigne conjonctive",
+    "options": [
+      "Lymphangiome",
+      "Lipome",
+      "Hémangiome",
+      "Dysplasie fibreuse"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 246,
+    "question": "Pseudotumeurs",
+    "options": [
+      "Lipome",
+      "Fibrome",
+      "Neurofibrome",
+      "Myosite ossifiant"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 247,
+    "question": "Densité de liquide",
+    "options": [
+      "- 2000 UH",
+      "- 100 UH",
+      "+ 5 UH",
+      "+ 100 UH"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 248,
+    "question": "Densité de graisse",
+    "options": [
+      "- 2000 UH",
+      "- 100 UH",
+      "+ 5 UH",
+      "+ 100 UH"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 249,
+    "question": "Densité de l’air",
+    "options": [
+      "- 2000 UH",
+      "- 100 UH",
+      "+ 5 UH",
+      "+ 100 UH"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 250,
+    "question": "Cochez une réponse correcte concernant des moyens d’exploration d’un ulcère gastrique",
+    "options": [
+      "Echographie abdominale",
+      "CT-Scan abdominale avec injection",
+      "IRM abdominale avec injection",
+      "ASP",
+      "TOGD"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 251,
+    "question": "Cochez une réponse correcte concernant des moyens d’exploration d’un ulcère gastrique",
+    "options": [
+      "Echographie abdominale",
+      "CT-Scan abdominal avec injection",
+      "IRM abdominal avec injection",
+      "ASP",
+      "Fibroscopie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 252,
+    "question": "Les signes radiologiques d’un TOGD suivants dans l’ulcère gastrique sont corrects, sauf un, quel est?",
+    "options": [
+      "Image addition(La niche)",
+      "Image de soustraction",
+      "Encoche",
+      "Rigidité segmentaire",
+      "Racourcissement"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 253,
+    "question": "Un épaississement de la paroi du tube digestif à l’échographie peuvent être visibles dans les pathologies suivantes, sauf une, Quelle est?",
+    "options": [
+      "Maladie coeliaque",
+      "Tuberculose digestive",
+      "Maladie de Crohn",
+      "Colite pseudo-membraneux",
+      "Lymphome du tube digestif"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 254,
+    "question": "Les moyens d’exploration d’une tumeur du colon suivants sont corrects, sauf un, quel est ?",
+    "options": [
+      "Echographie abdominale",
+      "Coloscopie",
+      "Scanner abdominal avec injection de produit de contraste iodé.",
+      "ASP",
+      "Lavement au produit opaque"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 255,
+    "question": "Cochez une réponse correcte d’un examen radiologique qui évalue T dans la classification TNM d’un cancer du rectum",
+    "options": [
+      "Echographie endorectal",
+      "Scanner abdominale avec injection",
+      "Coloscopie",
+      "ASP",
+      "Echographie abdominale par voie sus pubien"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 256,
+    "question": "Les signes radiologiques d’un TOGD suivants peuvent être trouvés dans une œsophagite peptique, sauf un, quel est ?",
+    "options": [
+      "Hypertrophie de la muqueuse œsophagienne",
+      "Une image addition",
+      "Une sténose de l’œsophage",
+      "Un raccourcissement cicatriciel de l’œsophage",
+      "Une image de soustraction"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 257,
+    "question": "L’un de ces examens radiologiques est contre-indiqué dans la perforation gastrique, quel est ?",
+    "options": [
+      "L’échographie abdominale",
+      "ASP debout",
+      "CT-Scan abdominale avec injection",
+      "TOGD avec sulfate de baryum",
+      "IRM abdominale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 258,
+    "question": "Image en tire bouchon vue en TOGD est visible dans une pathologie, laquelle ?",
+    "options": [
+      "Oesophagite",
+      "Tumeur de l’œsophage",
+      "Paralysie oesophagienne",
+      "Les varices oesophagiennes",
+      "Maladie de spasmes étagés de l’oesophage"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 259,
+    "question": "L’une de ces pathologies est contre-indiquée avec lavement en double contraste, laquelle ?",
+    "options": [
+      "Tuberculose colique",
+      "Tumeur du colon",
+      "Colite pseudo-membraneux avec méga-côlon toxique",
+      "Maladie de crohn",
+      "Diverticule colique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 260,
+    "question": "L’une de ces pathologies n’est pas contre-indiquée avec lavement en double contraste, laquelle ?",
+    "options": [
+      "Colectasie",
+      "Occlusion",
+      "Perforation du côlon",
+      "Biopsie récente du côlon",
+      "Rectocolite ulcéro-hémorragique"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 261,
+    "question": "La niche en TOGD est visible dans une pathologie gastrique, laquelle ?",
+    "options": [
+      "Gastrite",
+      "Ulcère",
+      "Adénome",
+      "Leiomyome",
+      "Schwanome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 262,
+    "question": "Une image scannographique avec aspect en accordéon est visible dans une pathologie colique, laquelle ?",
+    "options": [
+      "Colite amibienne",
+      "Colite pseudo-membraneux",
+      "Tuberculose colique",
+      "Maladie de crohn",
+      "Rectocolite ulcéro-hémorragique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 263,
+    "question": "Une image scannographique avec une masse mésentérique rétractile est visible dans une pathologie colique, laquelle ?",
+    "options": [
+      "Tumeur carcinoïde",
+      "Tumeur villeuse",
+      "Lipome",
+      "Lymphome",
+      "Endométriome"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
