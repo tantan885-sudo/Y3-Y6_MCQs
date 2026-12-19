@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "Dystrophie ovarienne, donner la vraie réponse",
+    "options": [
+      "Peut donner l’hypertrophie endométriale",
+      "Peut donner d’un kyste hémorragique",
+      "Cause de l’anovulation",
+      "Peut évoluer vers cancer de l’ovaire",
+      "Peut donner des kystes fonctionnels"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "Cause de la stérilité féminine ? donner la fausse réponse",
+    "options": [
+      "Endométriose",
+      "Syndrome micropolikystique",
+      "synéchie utérine",
+      "Utérus bi-corne",
+      "Obstruction des trompes"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 3,
+    "question": "Hématocèle enkysté, donner la vraie réponse",
+    "options": [
+      "Kyste rompu ou tordu",
+      "GEU rompue au stade subaigüe",
+      "Kystes se développent à partir des follicules ou des corps jaune",
+      "Kystes de contenu graisseux",
+      "kyste endométriosique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Quel kyste peut évoluer vers cancer ? Donnez-vous la vraie réponse:",
+    "options": [
+      "Kystes de contenu fine d’échos",
+      "Kyste tordu",
+      "Kyste hémorragique",
+      "Kyste de contenu graisseux",
+      "Kyste avec végétation pariétale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "Hémosalpynx? Donnez-vous la vraie réponse:",
+    "options": [
+      "Complication d’une salpingite",
+      "Rupture d’un kyste endométriosique",
+      "Complication d’un kyste hémorragique",
+      "Rupture d’un œuf extra-utérine dans la trompe",
+      "Rupture d’un œuf dans la cavité utérine"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 6,
+    "question": "Kystes hémorragique? Donnez-vous la vraie réponse:",
+    "options": [
+      "Kystes doivent opérer tous jour",
+      "Kyste après ménopause",
+      "Kystes saigné après ovulation",
+      "Kystes de contenu graisseux",
+      "Kystes avec végétation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "Kystes folliculaire ? Donnez-vous la vraie réponse:",
+    "options": [
+      "Kystes doivent opérer tous jour",
+      "Kyste après ménopause",
+      "Kystes saigné après ovulation",
+      "Kystes avec décollement pariétal",
+      "Kystes avec végétation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "Les kystes dermoides de l’ovaire ? Donnez-vous la vraie réponse:",
+    "options": [
+      "15 % des tumeurs ovariennes malignes",
+      "Kyste de composant liquidien, graisseux et poils",
+      "Kyste de contenu hémorragique",
+      "Kyste avec paroi fine, contenu anéchogène homogène",
+      "Kyste de contenu substance mucineuse"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Complication de l’angiomyolipomes rénales, Donnez-vous la vraie réponse :",
+    "options": [
+      "Transformation maligne",
+      "Dilatation des cavités pyélo-calicielles",
+      "Insuffisance rénale chronique",
+      "Hémorragie par rupture des vaisseaux",
+      "Pyélonéphrite"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 10,
+    "question": "Méthode de traitement chirurgical du fibrome utérin, forme intra-mural, Donnez-vous la vraie réponse :",
+    "options": [
+      "Myomectomie par laparotomie",
+      "Hystérectomie totale + Annexectomie",
+      "Hystérectomie subtotale",
+      "Myomectomie par hystéroscopie",
+      "cœlioscopie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "Quel est la dose et quel type de produit de contraste utiliser pour hystégraphie ?",
+    "options": [
+      "Eau",
+      "Gadolinium",
+      "Baryte",
+      "Iode",
+      "hydrosoluble"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 12,
+    "question": "Les tumeurs borderline de l’ovaire, Donnez-vous la vraie réponse :",
+    "options": [
+      "Tumeur doit être surveillée",
+      "Adénocarcinome",
+      "Métastase ovarienne",
+      "Lymphome ovarienne",
+      "Tumeur bénigne"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Indication ASP urinaire, Donnez-vous la vraie réponse :",
+    "options": [
+      "Tumeur rénale",
+      "Perforation digestive",
+      "Fibrome utérin",
+      "Colique néphrétique",
+      "Sténose de l’artère rénale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "Indication Doppler rénal, Donnez-vous la vraie réponse :",
+    "options": [
+      "Colique néphrétique",
+      "Traumatisme rénale",
+      "Tumeur rénale",
+      "Hématurie totale",
+      "HTA chez le sujet jeune"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "Le point fort du rein dans la pathologie traumatique, Donnez-vous la vraie réponse :",
+    "options": [
+      "Très vascularisé",
+      "Proximité de la structure osseuse",
+      "Organe plein, fragile",
+      "Organe paire",
+      "Organe creux"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 16,
+    "question": "Quel examen pour faire le diagnostic avec bilan extension de tumeur rénal ?",
+    "options": [
+      "UIV",
+      "Lavement baryté",
+      "Echographie",
+      "Biopsie rénale",
+      "Uro-scanner"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 17,
+    "question": "Quel examen pour confirmer le diagnostic d’adénomyose utérine ?",
+    "options": [
+      "Hystérographie",
+      "Scanner",
+      "ASP",
+      "IRM",
+      "Colposcopie"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 18,
+    "question": "Sémiologie échographique de kyste endométriosique ?",
+    "options": [
+      "Purement anéchogène",
+      "Fine d’échos",
+      "Hétérogène",
+      "Contenu graisseux",
+      "Cloison multiple"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "Quel examen pour faire le bilan d’extension d’un cancer de l’ovaire ?",
+    "options": [
+      "Echographie endovaginale",
+      "Echographie pelvienne",
+      "Hystérographie",
+      "ASP",
+      "Scanner abdomino-pelvienne"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 20,
+    "question": "T1 pour la classification TNM de la tumeur rénale est , donnez la vraie répons",
+    "options": [
+      "taille < 7 cm sans envahissement le fascia de Gérota",
+      "taille > 7 cm sans envahissement le fascia de Gérota",
+      "taille > 7 avec envahissement le fascia de Gérota",
+      "taille < 5 cm",
+      "taille > 5 cm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 21,
+    "question": "Quel examen le plus correct pour faire le diagnostic d’un cancer de la prostate ?",
+    "options": [
+      "Echographie pelvienne",
+      "Cystographie",
+      "Echographie endorectale",
+      "Scanner pelvien avec injection",
+      "IRM pelvienne avec injection"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 22,
+    "question": "Signe échographique de la GEU ? donner la vraie réponse",
+    "options": [
+      "visualisation d’un sac ovulaire intra-utérin",
+      "visualisation d’un corps jaune sur l’ovaire",
+      "utérus fibromateux",
+      "ovaire multikystique",
+      "visualisation d’une image anéchogène avec paroi épaisse à côté de l’ovaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 23,
+    "question": "Adénomyose est ? donner la vraie réponse",
+    "options": [
+      "greffe ectopique de tissu endométrial sur l’ovaire",
+      "greffe ectopique de tissu endométrial dans le myomètre",
+      "greffe ectopique de tissu endométrial sur la paroi vésical",
+      "greffe ectopique de tissu endométrial sur la cloison recto-vaginal",
+      "Epaississement de l’endomètre"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 24,
+    "question": "Traumatisme rénale stade I est ? donner la vraie réponse",
+    "options": [
+      "rupture de la cavité excrétrice",
+      "fracture multiple du parenchyme",
+      "présence d’hématurie",
+      "rein muet",
+      "hématome sous capsulaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 25,
+    "question": "Quel traitement pour traumatisme rénal stade II ?",
+    "options": [
+      "néphrectomie totale",
+      "néphrectomie avec curage ganglionnaire",
+      "drainage d’hématome",
+      "Leptotrepsie",
+      "médicale"
+    ],
+    "correctAnswerIndex": 4
+  }
+]
