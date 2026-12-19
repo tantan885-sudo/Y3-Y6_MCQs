@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Le syndrome de Cushing est une pathologie :",
+    "options": [
+      "De la couche médullaire surrénale",
+      "De la couche corticale de la surrénale",
+      "De la zone fasciculée de la surrénale",
+      "De la zone glomérulée de la surrénale",
+      "De la zone réticulée de la surrénale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 2,
+    "question": "Le syndrome de Cushing est causé par un excès de :",
+    "options": [
+      "Les minéralocorticoïdes",
+      "Les glucocorticostéroïdes",
+      "Les catécholamines",
+      "L'aldostérone",
+      "L'angiotensine"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "La production surrénalienne de glucocorticoïdes est stimulée par :",
+    "options": [
+      "ACTH",
+      "Cortisol",
+      "Dopamine",
+      "FSH",
+      "TSH"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Pour avoir un effet hypertensif, le cortisol :",
+    "options": [
+      "Se fixe sur le récepteur des corticostéroïdes",
+      "Se fixe sur le récepteur des minéralocorticoïdes",
+      "Se convertit en cortisone avant de se fixer sur un récepteur",
+      "Se fixe sur le récepteur à TSH de la thyroïde",
+      "Se fixe sur la couche médullo-surrénale"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "L'action physiologique du cortisol est :",
+    "options": [
+      "Hypoglycémiante",
+      "Hypotension artérielle",
+      "Hyperleucocytose",
+      "Anabolisante des protéines",
+      "Hyperkaliémiante"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Quelle est la pathologie qui s'accompagne d'un hypercorticisme ?",
+    "options": [
+      "Maladie d'Addison",
+      "Maladie de Cushing",
+      "Syndrome de Conn",
+      "Maladie de Basedow",
+      "Syndrome de Bartter"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Pour diagnostiquer un syndrome de Cushing, quel est le test le plus raisonnable ?",
+    "options": [
+      "ACTH",
+      "Kaliémie",
+      "Natrémie",
+      "Cortisolémie",
+      "Insulinémie"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "La cortisolémie n'est pas augmentée dans :",
+    "options": [
+      "Le pseudo-Cushing",
+      "La dépression",
+      "La maladie de Cushing",
+      "La corticothérapie",
+      "La maladie d'Addison"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 9,
+    "question": "Le test de freinage fort à la dexaméthasone positif est :",
+    "options": [
+      "Trouvé dans le Cushing d'origine ectopique",
+      "Trouvé dans le Cushing d'origine hypophysaire",
+      "Trouvé dans le Cushing dû à la corticothérapie",
+      "Trouvé dans le Cushing d'origine alcoolique",
+      "Trouvé dans le Cushing ACTH-indépendant"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "Parmi les traitements de l'hypercorticisme suivants, lequel est juste ?",
+    "options": [
+      "Métopirone",
+      "Fluconazole",
+      "Carbimazole",
+      "Kayexalate",
+      "Salbutamol"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Le phéochromocytome est une pathologie :",
+    "options": [
+      "De la couche médullaire surrénale",
+      "De la couche corticale de la surrénale",
+      "De la zone fasciculée de la surrénale",
+      "De la zone glomérulée de la surrénale",
+      "De la zone réticulée de la surrénale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 12,
+    "question": "Le phéochromocytome est causé par un excès de :",
+    "options": [
+      "Les minéralocorticoïdes",
+      "Les glucocorticostéroïdes",
+      "Les catécholamines",
+      "L'aldostérone",
+      "L'angiotensine"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 13,
+    "question": "La production surrénalienne de catécholamines est stimulée par :",
+    "options": [
+      "ACTH",
+      "Cortisol",
+      "Dopamine",
+      "SNS (système nerveux sympathique)",
+      "TSH"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "L'action physiologique des catécholamines est :",
+    "options": [
+      "Hypoglycémiante",
+      "Hypotension artérielle",
+      "Hypertension artérielle",
+      "Sécrétion de l'insuline",
+      "Sécrétion de l'aldostérone"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "L'hypersécrétion des catécholamines entraîne les signes ci-dessous, sauf :",
+    "options": [
+      "Les céphalées",
+      "Les vertiges",
+      "Les sueurs",
+      "Les palpitations",
+      "La tachycardie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 16,
+    "question": "La triade de Ménard est composée de :",
+    "options": [
+      "Pâleur + sueurs + céphalées",
+      "Pâleur + palpitations + céphalées",
+      "Pâleur + palpitations + sueurs",
+      "Sueurs + palpitations + céphalées",
+      "Vomissements + céphalées + sueurs"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 17,
+    "question": "Le signe pathognomonique du phéochromocytome est composé de :",
+    "options": [
+      "HTA + pâleur + sueurs + céphalées",
+      "HTA + pâleur + palpitations + céphalées",
+      "HTA + pâleur + palpitations + sueurs",
+      "HTA + sueurs + palpitations + céphalées",
+      "HTA + vomissements + céphalées + sueurs"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 18,
+    "question": "Les examens biologiques ci-dessous sont demandés dans le phéochromocytome, sauf :",
+    "options": [
+      "La métanéphrine urinaire",
+      "La normétanéphrine urinaire",
+      "Les catécholamines plasmatiques",
+      "La noradrénaline urinaire",
+      "La méthoxylamine plasmatique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Les examens radiologiques suivants sont indiqués pour le phéochromocytome, sauf :",
+    "options": [
+      "TDM abdominale",
+      "IRM abdominale",
+      "Radiographie abdominale",
+      "Échographie abdominale",
+      "Scintigraphie à la MIBG marquée"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 20,
+    "question": "Les traitements suivants du phéochromocytome sont vrais, sauf :",
+    "options": [
+      "Le bêtabloquant",
+      "L'alphabloquant",
+      "L'inhibiteur calcique",
+      "Le paracétamol",
+      "La prednisolone"
+    ],
+    "correctAnswerIndex": 4
+  }
+]
