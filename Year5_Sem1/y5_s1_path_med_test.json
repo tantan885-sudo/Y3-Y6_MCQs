@@ -1,0 +1,2436 @@
+[
+  {
+    "id": 1,
+    "question": "Monsieur G. La Tremblotte, 60 ans, droitier, est amené par son épouse à votre consultation. Cette dernière a remarqué qu'il tremblait de la main gauche, le soir, devant la télévision, surtout en cas de films ou émissions à sensation. Mr G. La Tremblotte est persuadé que sa femme exagère, et que c'est l'émotion qui occasionne ce tremblement. Son épouse n'est pas d'accord car elle a vu l'émission « santé plus » sur les maladies neurologiques et pense qu'il s'agit d'une maladie de Parkinson.\n\nParmi les propositions suivantes, laquelle est un facteur aggravant le tremblement parkinsonien ?",
+    "options": [
+      "Effort intellectuel",
+      "Ancienneté du tremblement",
+      "Circonstances de survenue",
+      "Localisation",
+      "Traitement à domicile"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Monsieur G. La Tremblotte, 60 ans, droitier, est amené par son épouse à votre consultation. Cette dernière a remarqué qu'il tremblait de la main gauche, le soir, devant la télévision, surtout en cas de films ou émissions à sensation. Mr G. La Tremblotte est persuadé que sa femme exagère, et que c'est l'émotion qui occasionne ce tremblement. Son épouse n'est pas d'accord car elle a vu l'émission « santé plus » sur les maladies neurologiques et pense qu'il s'agit d'une maladie de Parkinson.\n\nVous observez Monsieur La Tremblotte : il ne tremble pas. Connaissez-vous des manœuvres qui permettraient de faire réapparaître ce type de tremblement ?",
+    "options": [
+      "Compter les chiffres de 1 à 5",
+      "Dire les mois de l'année à l'envers",
+      "Faire lire une phrase simple",
+      "Demander son nom et prénom",
+      "Tout au-dessus"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Monsieur G. La Tremblotte, 60 ans, droitier, est amené par son épouse à votre consultation. Cette dernière a remarqué qu'il tremblait de la main gauche, le soir, devant la télévision, surtout en cas de films ou émissions à sensation. Mr G. La Tremblotte est persuadé que sa femme exagère, et que c'est l'émotion qui occasionne ce tremblement. Son épouse n'est pas d'accord car elle a vu l'émission « santé plus » sur les maladies neurologiques et pense qu'il s'agit d'une maladie de Parkinson.\n\nQue recherchez-vous à l'interrogatoire afin d'éliminer la cause iatrogène ?",
+    "options": [
+      "ATCD médical",
+      "ATCD chirurgical",
+      "Anciens traitements de TB",
+      "Traitement habituel",
+      "Notion d'allergies"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 4,
+    "question": "Monsieur G. La Tremblotte, 60 ans, droitier, est amené par son épouse à votre consultation. Cette dernière a remarqué qu'il tremblait de la main gauche, le soir, devant la télévision, surtout en cas de films ou émissions à sensation. Mr G. La Tremblotte est persuadé que sa femme exagère, et que c'est l'émotion qui occasionne ce tremblement. Son épouse n'est pas d'accord car elle a vu l'émission « santé plus » sur les maladies neurologiques et pense qu'il s'agit d'une maladie de Parkinson.\n\nQuelle est la proposition exacte devant un tremblement de repos isolé, asymétrique et sans neuroleptique par ailleurs ?",
+    "options": [
+      "Insuffisant au diagnostic d'un Parkinson",
+      "Lésion au niveau du cervelet",
+      "Diagnostic de Parkinson posé",
+      "Lésion au niveau du tronc cérébral",
+      "Disparaît lors des calculs mentaux"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "Monsieur G. La Tremblotte, 60 ans, droitier, est amené par son épouse à votre consultation. Cette dernière a remarqué qu'il tremblait de la main gauche, le soir, devant la télévision, surtout en cas de films ou émissions à sensation. Mr G. La Tremblotte est persuadé que sa femme exagère, et que c'est l'émotion qui occasionne ce tremblement. Son épouse n'est pas d'accord car elle a vu l'émission « santé plus » sur les maladies neurologiques et pense qu'il s'agit d'une maladie de Parkinson.\n\nFace à un tremblement de repos, que faites-vous ?",
+    "options": [
+      "Traitement précoce afin de ralentir l'évolution",
+      "Faire faire un bilan sanguin (NFS, VS et CRP)",
+      "Faire réaliser un électrocardiogramme",
+      "Faire réaliser une échographie abdominale",
+      "Rechercher avant tout un diagnostic précis"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 6,
+    "question": "Quelle est la proposition exacte devant un tremblement essentiel ?",
+    "options": [
+      "Aggravé par une dose modérée d'alcool",
+      "Aggravé par les benzodiazépines",
+      "Plus fréquent chez les sujets jeunes",
+      "Traitement de choix : propranolol",
+      "Amélioré par les émotions et la fatigue"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 7,
+    "question": "Quelle est la proposition exacte devant les tremblements cérébelleux ?",
+    "options": [
+      "Apparaît lors des mouvements volontaires",
+      "Traitement de choix par propranolol",
+      "Toujours pas de cause précise",
+      "La TDM thoracique est l'examen de première intention",
+      "Rémission progressive et complète sans traitement"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Quelle forme de dystonie connaissez-vous ?",
+    "options": [
+      "Primaire",
+      "Secondaire",
+      "Induite par les neuroleptiques",
+      "Dopa-sensible",
+      "Tout au-dessus"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 9,
+    "question": "Vous proposez le trihexyphénidyle comme traitement de la dystonie primaire. Quelle est la dose journalière ?",
+    "options": [
+      "1 mg/jour",
+      "2 mg/jour",
+      "3 mg/jour",
+      "4 mg/jour",
+      "5 mg/jour"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Que faites-vous devant tous les tremblements non gênants ?",
+    "options": [
+      "Traitement précoce afin d'éviter des complications",
+      "Pas de traitement spécifique souhaitable",
+      "Propranolol",
+      "Anticholinergique",
+      "Toxine botulinique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 11,
+    "question": "Un homme de 60 ans est hospitalisé pour perte de connaissance. Aucun ATCD particulier, il ne prend aucun médicament. Le soir même, alors qu'il regardait la télévision, il a brutalement perdu connaissance pendant quelques secondes (30 s selon sa femme), puis il a repris conscience tout aussi brutalement, tout en gardant une amnésie complète de la crise. Il n'y a pas eu de chute (il était dans son fauteuil), ni de mouvement anormal, mais il a perdu ses urines. À l'examen : PA 130/80 aux 2 bras couché (120/70 debout), BDC réguliers avec souffle systolique 1/6 en écharpe et B2 conservé. Pas de signes d'insuffisance cardiaque gauche ou droite. L'examen neurologique ne retrouve aucun signe de localisation, le reste de l'examen clinique est normal.\n\nParmi les propositions suivantes, laquelle n'est pas en faveur d'une épilepsie ?",
+    "options": [
+      "Survenue devant la télévision",
+      "Amnésie post-critique",
+      "Perte des urines",
+      "Début brutal",
+      "Pas de mouvements anormaux"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 12,
+    "question": "Un homme de 60 ans est hospitalisé pour perte de connaissance. Aucun ATCD particulier, il ne prend aucun médicament. Le soir même, alors qu'il regardait la télévision, il a brutalement perdu connaissance pendant quelques secondes (30 s selon sa femme), puis il a repris conscience tout aussi brutalement, tout en gardant une amnésie complète de la crise. Il n'y a pas eu de chute (il était dans son fauteuil), ni de mouvement anormal, mais il a perdu ses urines. À l'examen : PA 130/80 aux 2 bras couché (120/70 debout), BDC réguliers avec souffle systolique 1/6 en écharpe et B2 conservé. Pas de signes d'insuffisance cardiaque gauche ou droite. L'examen neurologique ne retrouve aucun signe de localisation, le reste de l'examen clinique est normal.\n\nLes éléments proposés sont contre une épilepsie sauf un. Lequel ?",
+    "options": [
+      "Présence de mouvements tonico-cloniques",
+      "Absence de confusion post-critique",
+      "Absence de morsure latérale de la langue",
+      "Normalité de l'examen neurologique post-critique",
+      "Absence d'ATCD d'épilepsie"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Un homme de 60 ans est hospitalisé pour perte de connaissance. Aucun ATCD particulier, il ne prend aucun médicament. Le soir même, alors qu'il regardait la télévision, il a brutalement perdu connaissance pendant quelques secondes (30 s selon sa femme), puis il a repris conscience tout aussi brutalement, tout en gardant une amnésie complète de la crise. Il n'y a pas eu de chute (il était dans son fauteuil), ni de mouvement anormal, mais il a perdu ses urines. À l'examen : PA 130/80 aux 2 bras couché (120/70 debout), BDC réguliers avec souffle systolique 1/6 en écharpe et B2 conservé. Pas de signes d'insuffisance cardiaque gauche ou droite. L'examen neurologique ne retrouve aucun signe de localisation, le reste de l'examen clinique est normal.\n\nQuel examen complémentaire demandez-vous en première intention face à cette hypothèse ?",
+    "options": [
+      "TDM cérébrale",
+      "Électroencéphalogramme",
+      "IRM cérébrale",
+      "Électrocardiogramme",
+      "PET scan"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "Un homme de 60 ans est hospitalisé pour perte de connaissance. Aucun ATCD particulier, il ne prend aucun médicament. Le soir même, alors qu'il regardait la télévision, il a brutalement perdu connaissance pendant quelques secondes (30 s selon sa femme), puis il a repris conscience tout aussi brutalement, tout en gardant une amnésie complète de la crise. Il n'y a pas eu de chute (il était dans son fauteuil), ni de mouvement anormal, mais il a perdu ses urines. À l'examen : PA 130/80 aux 2 bras couché (120/70 debout), BDC réguliers avec souffle systolique 1/6 en écharpe et B2 conservé. Pas de signes d'insuffisance cardiaque gauche ou droite. L'examen neurologique ne retrouve aucun signe de localisation, le reste de l'examen clinique est normal.\n\nQuel argument n'est pas une cause cardio-vasculaire de syncope ?",
+    "options": [
+      "Troubles du rythme",
+      "Infarctus du myocarde",
+      "Troubles de conduction",
+      "Angor de Prinzmetal",
+      "Tachycardie liée à la fièvre"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "Quelle est la définition d'une syncope ?",
+    "options": [
+      "PDC complète, brutale, brève, à début rapide",
+      "PDC brève avec trouble de la mémoire prolongé",
+      "PDC avec séquelles neurologiques",
+      "PDC complète avec durée ≥ 15 min",
+      "PDC brutale avec crise tonico-clonique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "Quelle est la démarche diagnostique la plus importante devant une syncope ?",
+    "options": [
+      "Rechercher une morsure de la langue",
+      "Examen des paires crâniennes",
+      "Interrogatoire policier",
+      "ATCD personnel de TB",
+      "Rechercher des anomalies biologiques"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 17,
+    "question": "Citez le principe de la physiopathologie d'une syncope.",
+    "options": [
+      "Syncope d'origine migraineuse",
+      "Syncope par hypoperfusion cérébrale",
+      "Syncope d'origine infectieuse",
+      "Syncope d'origine inflammatoire",
+      "Syncope d'origine cancéreuse"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 18,
+    "question": "Quel est le critère de gravité d'une syncope ci-dessous ?",
+    "options": [
+      "Âge ≥ 70 ans",
+      "Cause idiopathique",
+      "Sexe féminin",
+      "Gros tabagisme",
+      "Amnésie post-critique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 19,
+    "question": "Quel élément recherchez-vous à l'interrogatoire pour orienter vers une étiologie iatrogène d'une syncope ?",
+    "options": [
+      "ATCD personnel d'anxiété",
+      "Conflit familial",
+      "Traitement en cours (bêtabloquant)",
+      "Épisodes d'angor stable",
+      "Amnésie post-critique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 20,
+    "question": "Choisissez la proposition exacte concernant les troubles des fonctions cognitives.",
+    "options": [
+      "Trouble du langage",
+      "Apraxie",
+      "Trouble des fonctions exécutives",
+      "Trouble de la mémoire",
+      "Tout au-dessus"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 21,
+    "question": "Quelle est la zone responsable du langage ?",
+    "options": [
+      "Hémisphère gauche du droitier",
+      "Hémisphère gauche du gaucher",
+      "Hémisphère droit du droitier",
+      "Lobe occipital",
+      "Tout au-dessus"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 22,
+    "question": "Que faites-vous à l'examen clinique face à un malade aphasique ?",
+    "options": [
+      "Compréhension écrite",
+      "Compréhension orale",
+      "Expression écrite",
+      "Expression orale",
+      "Tout au-dessus"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 23,
+    "question": "Quel est le rôle de l'aire de Broca ?",
+    "options": [
+      "Commande du pôle réceptif",
+      "Commande de l'appareil phono-articulatoire",
+      "Commande de l'appareil articulaire",
+      "Commande de l'aire de Wernicke",
+      "Commande des accommodations"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 24,
+    "question": "Choisissez une forme clinique de l'aphasie parmi les éléments proposés.",
+    "options": [
+      "Aphasie de Broca",
+      "Aphasie iatrogène",
+      "Aphasie idiopathique",
+      "Aphasie de l'HTA",
+      "Aphasie de tension"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 25,
+    "question": "Les propositions ci-dessous sont des systèmes de la mémoire sauf une. Laquelle ?",
+    "options": [
+      "La mémoire de travail",
+      "La mémoire épisodique",
+      "La mémoire sémantique",
+      "La mémoire occipitale",
+      "La mémoire procédurale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 26,
+    "question": "Quel est le système qui correspond à la mémoire dans le cerveau ?",
+    "options": [
+      "Système périphérique",
+      "Système neuro-végétatif",
+      "Système nerveux central",
+      "Système limbique",
+      "Système vertébro-basilaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 27,
+    "question": "Quel lobe du cerveau joue un rôle important dans la mémoire et le rappel ?",
+    "options": [
+      "Lobe pariétal",
+      "Lobe frontal",
+      "Lobe occipital",
+      "Lobe temporal",
+      "Lobe insulaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "Quelle pathologie infectieuse responsable de troubles de la mémoire connaissez-vous ?",
+    "options": [
+      "Encéphalopathie virale (herpès)",
+      "Creutzfeldt-Jakob",
+      "Syphilis",
+      "VIH",
+      "Tout au-dessus"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 29,
+    "question": "Que faites-vous en priorité, quand vous êtes de garde aux urgences, devant un malade amnésique ?",
+    "options": [
+      "Échographie abdominale",
+      "Antalgique majeur",
+      "Examen des crachats",
+      "Interrogatoire et examen clinique",
+      "Radio pulmonaire de face et de profil"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "Parmi les réponses ci-dessous, quel est le facteur de risque principal de la glomérulopathie diabétique ?",
+    "options": [
+      "Dyslipidémie",
+      "Obésité",
+      "HTA",
+      "Le mauvais équilibre chronique de la glycémie",
+      "Sédentarité"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 31,
+    "question": "Au stade I de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "Lésions rénales histologiques sans traduction clinique",
+      "Pas de lésions histologiques, pression artérielle normale",
+      "HTA volodépendante",
+      "Croissance annuelle de 20 à 50 %",
+      "Augmentation de la filtration glomérulaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 32,
+    "question": "Au stade II de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "Pas de lésions histologiques, pression artérielle normale",
+      "Obstructions glomérulaires",
+      "Lésions rénales histologiques sans traduction clinique",
+      "Augmentation de la filtration glomérulaire",
+      "Albuminurie normale < 20 μg/min ou 30 mg/24h"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 33,
+    "question": "Au stade III de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "Albuminurie normale < 20 μg/min ou 30 mg/24h",
+      "Filtration glomérulaire < 10 ml/min",
+      "Augmentation de la filtration glomérulaire de 20 à 40 %",
+      "Obstructions glomérulaires",
+      "Augmentation annuelle de la pression artérielle de 3 à 4 mmHg (micro HTA)"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 34,
+    "question": "Au stade IV de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "HTA volodépendante, filtration glomérulaire < 10 ml/min",
+      "Augmentation de la filtration glomérulaire",
+      "Néphropathie incipiens",
+      "Augmentation de la filtration glomérulaire de 20 à 40 %",
+      "Albuminurie (> 20 μg/min ou 30 mg/24h, soit environ 20 mg/l)"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 35,
+    "question": "Une patiente de 75 ans est entrée pour son diabète de type II évoluant depuis 20 ans. À l'examen on trouve : augmentation de la filtration glomérulaire, albuminurie > 20 μg/min (ou > 30 mg/24h) (croissance annuelle de 20 à 50 %), augmentation annuelle de la pression artérielle de 3 à 4 mmHg (micro HTA). Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 36,
+    "question": "Une patiente de 55 ans est entrée pour son diabète de type II évoluant depuis 25 ans. À l'examen on trouve : obstructions glomérulaires, filtration glomérulaire < 10 ml/min, HTA volodépendante. Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 37,
+    "question": "Une patiente de 49 ans est entrée pour son diabète de type II évoluant depuis 10 ans. À l'examen on trouve : pas de lésions histologiques, pas de signes cliniques, pression artérielle normale, albuminurie normale (< 20 μg/min ou 30 mg/24h), augmentation de la taille des 2 reins et du volume glomérulaire. Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 38,
+    "question": "Une patiente de 53 ans est entrée pour son diabète de type II évoluant depuis 16 ans. À l'examen on trouve : lésions rénales histologiques sans traduction clinique. Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 39,
+    "question": "On évoque le diagnostic de néphropathie diabétique lorsque la microalbuminurie est en valeur de :",
+    "options": [
+      "< 20 mg/24h",
+      "> 10 mg/24h",
+      "> 30 mg/24h (ou 20 μg/min)",
+      "Égale à 22 mg/24h"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 40,
+    "question": "Au stade de néphropathie incipiens ou stade III, la clairance de la créatinine :",
+    "options": [
+      "Commence à décroître",
+      "Est augmentée (jusqu'à 200 ml/mn)",
+      "Hyperfiltration glomérulaire",
+      "Microalbuminurie est de 30 mg/24h",
+      "La clairance de la créatinine a une valeur normale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 41,
+    "question": "Le diagnostic de néphropathie diabétique est certain en cas de :",
+    "options": [
+      "Protéinurie croissante succédant à une microalbuminurie croissante, présence d'une HTA au stade de protéinurie",
+      "Glomérulopathies membraneuses, à IgA, post-streptococciques",
+      "Prostatite chronique, médicaments",
+      "Sténose bilatérale de l'artère rénale avec HTA d'aggravation brutale",
+      "Augmentation importante de la créatininémie sous IEC"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "Concernant la surveillance du traitement et son efficacité clinique, parmi les propositions suivantes, laquelle est vraie ?",
+    "options": [
+      "TA, poids, créatininémie",
+      "HbA1c, microalbuminurie ou protéinurie sur urines de 24h",
+      "Recherche OMI, ionogramme sanguin",
+      "Protéinurie sur urines de 24h, TA, poids",
+      "TA, poids, recherche OMI"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 43,
+    "question": "Il faut arrêter le traitement par metformine chez le sujet diabétique de type II lorsque la clairance est à :",
+    "options": [
+      "> 200 ml/mn",
+      "> 100 ml/mn",
+      "= 60 ml/mn",
+      "< 30 ml/mn",
+      "< 150 ml/mn"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 44,
+    "question": "Principaux signes de rétinopathie (à l'examen du fond d'œil et/ou à l'angiographie) : au cours de la rétinopathie non proliférante nous montre :",
+    "options": [
+      "Hémorragies intrarétiniennes",
+      "Néovaisseaux (+ ou -)",
+      "Dilatations veineuses",
+      "Microanévrismes, hémorragies punctiformes, occlusions capillaires, exsudats durs (circinés)",
+      "Exsudats cotonneux"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 45,
+    "question": "Principaux signes de rétinopathie (à l'examen du fond d'œil et/ou à l'angiographie) : au cours de la rétinopathie proliférante nous montre :",
+    "options": [
+      "Microanévrismes",
+      "Hémorragies punctiformes",
+      "Occlusions capillaires",
+      "Exsudats durs (circinés)",
+      "Hémorragies intrarétiniennes"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 46,
+    "question": "Les symptômes de la gastroparésie diabétique sont les suivants, quelle est la réponse qui n'est pas vraie ?",
+    "options": [
+      "Douleur abdominale vive et insupportable",
+      "Douleur de l'épigastre",
+      "Une sensation de réplétion avec nausées et vomissements",
+      "Des épisodes de diarrhée, le transit est normal, ni douleur, ni ténesme",
+      "Ou se caractérise même par une constipation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 47,
+    "question": "Monsieur D, âgé de 65 ans, diagnostiqué depuis 10 ans d'un diabète de type 2, sa glycémie est incontrôlable. À quel taux de LDL-cholestérol doit-il être traité ?",
+    "options": [
+      "LDL-cholestérol = 120 g/l",
+      "LDL-cholestérol = 140 g/l",
+      "LDL-cholestérol = 100 g/l",
+      "LDL-cholestérol < 1 g/l",
+      "LDL-cholestérol = 190 g/l"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 48,
+    "question": "Sa femme rapporte que son mari se plaignait de problèmes abdominaux fréquents. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Au niveau des coronaires",
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 49,
+    "question": "Monsieur X, âgé de 55 ans, diagnostiqué depuis 15 ans d'un diabète de type 2, sa glycémie est incontrôlable, il se plaignait de crises d'angor fréquentes. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales",
+      "Au niveau des coronaires"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 50,
+    "question": "Monsieur X, âgé de 55 ans, diagnostiqué depuis 14 ans d'un diabète de type 2, sa glycémie est incontrôlable, il se plaignait de problèmes d'érection. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales",
+      "Au niveau des coronaires"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 51,
+    "question": "Monsieur X, âgé de 45 ans, diagnostiqué depuis 10 ans d'un diabète de type 2, sa glycémie est incontrôlable, il se plaignait de HTA. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales",
+      "Au niveau des coronaires"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 52,
+    "question": "Une patiente présente un syndrome néphrotique avec les résultats paracliniques suivants : protéinurie, œdème. Quel type de dyslipidémie présente-t-elle ?",
+    "options": [
+      "Hypertriglycéridémie",
+      "Hypertriglycéridémie/hyperlipidémie mixte",
+      "Hyperlipidémie mixte",
+      "Hypercholestérolémie",
+      "Cholestase"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 53,
+    "question": "Un patient présente une insuffisance rénale chronique avec une créatinine sérique élevée. Quel type de dyslipidémie présente-t-il ?",
+    "options": [
+      "Hyperlipidémie mixte",
+      "Hypertriglycéridémie",
+      "Cholestase",
+      "Hypercholestérolémie",
+      "Hyperlipidémie mixte/hypertriglycéridémie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 54,
+    "question": "Une patiente en hypothyroïdie présente les résultats suivants : TSH élevée = 6 uUI/ml (valeurs de référence : 0,27 – 4,20 uUI/ml), T4 et T3 basses. Quel type de dyslipidémie présente-t-elle ?",
+    "options": [
+      "Hyperlipidémie mixte",
+      "Hypertriglycéridémie",
+      "Hypercholestérolémie/hyperlipidémie mixte/cholestase",
+      "Hyperlipidémie mixte/hypertriglycéridémie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 55,
+    "question": "À l'examen de laboratoire, on trouve les types hypercholestérolémie/hyperlipidémie mixte/cholestase. Quelle est leur étiologie ? (une seule réponse correcte)",
+    "options": [
+      "Cholestase",
+      "Insuffisance rénale chronique",
+      "Hypothyroïdie",
+      "Diabète",
+      "HTA"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 56,
+    "question": "Quel type de dyslipidémie est secondaire à un syndrome néphrotique ?",
+    "options": [
+      "Hypertriglycéridémie",
+      "Hypercholestérolémie",
+      "Hyperlipidémie mixte",
+      "Chylomicronémie",
+      "HypoHDL"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 57,
+    "question": "Vous avez un patient qui présente 3 facteurs de risque. À quelle valeur de LDL-cholestérol doit-il être traité ?",
+    "options": [
+      "2,5 g/l",
+      "3 g/l",
+      "0,45 g/l",
+      "1,3 g/l",
+      "1 g/l"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 58,
+    "question": "Une autre patiente âgée de 65 ans, diabétique depuis 5 ans. À quelle valeur de LDL-cholestérol doit-elle être traitée ?",
+    "options": [
+      "≥ 1 g/l",
+      "2 g/l",
+      "1,9 g/l",
+      "1,6 g/l",
+      "1,3 g/l"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 59,
+    "question": "Il y a une seule proposition vraie : laquelle montre un bon facteur de protection pour les patients qui présentent une dyslipidémie ?",
+    "options": [
+      "Triglycéridémie",
+      "LDL-cholestérol",
+      "HDL-cholestérol = 60 mg/l",
+      "HDL-cholestérol < 0,35 g/l",
+      "Cholestérol/HDL-cholestérol = 4,5"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 60,
+    "question": "Sous antibiothérapie, le traitement de votre patient atteint de spondylite et sacro-coxite infectieuses est bien considéré. Quels sont les marqueurs les plus spécifiques et les plus faciles, considérés par tous les praticiens ?",
+    "options": [
+      "L'hyperleucocytose est diminuée",
+      "La VS est diminuée",
+      "La douleur persiste",
+      "La température, la douleur et l'état général sont améliorés"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 61,
+    "question": "Quel phénomène donne une enthésopathie ?",
+    "options": [
+      "Hyperuricémie",
+      "Infection virale de l'articulation",
+      "Arthrose des articulations",
+      "Arthrite réactionnelle",
+      "Arthrite infectieuse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 62,
+    "question": "Quel type de lipoprotéine a le contenu le plus riche en triglycérides ? (une seule réponse la plus correcte)",
+    "options": [
+      "VLDL",
+      "Les HDL",
+      "LDL",
+      "IDL",
+      "Les chylomicrons"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 63,
+    "question": "Les moyens thérapeutiques d'un cancer vésiculaire différencié de la thyroïde comportent :",
+    "options": [
+      "L'exérèse chirurgicale, la radiothérapie externe, l'administration d'iode radioactif",
+      "L'exérèse chirurgicale, la chimiothérapie, l'administration d'iode radioactif",
+      "La radiothérapie externe, la chimiothérapie, l'administration d'iode radioactif",
+      "La chimiothérapie, la freination par les hormones thyroïdiennes, l'administration d'iode radioactif",
+      "L'exérèse chirurgicale, la freination par les hormones thyroïdiennes, l'administration d'iode radioactif"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 64,
+    "question": "Le cancer médullaire de la thyroïde :",
+    "options": [
+      "Fait partie des cancers différenciés de la cellule folliculaire",
+      "Représente plus de 30 % des cancers thyroïdiens",
+      "Est une affection génétique héréditaire dans moins de 10 % des cas",
+      "Sécrète de la calcitonine",
+      "A un meilleur pronostic que le cancer papillaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 65,
+    "question": "Parmi les formes histologiques suivantes de cancer thyroïdien, indiquez celle dont le pronostic est le meilleur sur le plan évolutif :",
+    "options": [
+      "Papillaire",
+      "Vésiculaire moyennement différencié (trabéculaire)",
+      "À cellules de Hürthle",
+      "Médullaire",
+      "Anaplasique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 66,
+    "question": "Un des marqueurs biologiques ci-après peut s'élever en cas de métastases d'un cancer différencié de la thyroïde :",
+    "options": [
+      "Thyrocalcitonine",
+      "TSH",
+      "Thyroglobuline",
+      "T4 libre",
+      "Aucune des réponses précédentes n'est exacte"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 67,
+    "question": "Parmi les différents cancers de la thyroïde, indiquez celui ou ceux qui déterminent le plus souvent des métastases ganglionnaires à distance :",
+    "options": [
+      "Papillaire",
+      "Vésiculaire (vésiculaire bien différencié)",
+      "Trabéculaire (vésiculaire moyennement différencié)",
+      "Anaplasique",
+      "Médullaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 68,
+    "question": "Certaines variétés de cancer de la thyroïde s'accompagnent d'une sécrétion anormalement élevée de thyrocalcitonine. Parmi les variétés ci-après, indiquez celle(s) qui a (ont) cette caractéristique :",
+    "options": [
+      "Cancer anaplasique",
+      "Cancer papillaire",
+      "Cancer médullaire à stroma amyloïde",
+      "Cancer vésiculaire peu différencié (trabéculaire)",
+      "Cancer épidermoïde"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 69,
+    "question": "Parmi les localisations métastatiques suivantes, quelle est la plus fréquente au cours du cancer papillaire de la thyroïde ?",
+    "options": [
+      "Pulmonaire",
+      "Osseuse",
+      "Cérébrale",
+      "Ganglionnaire",
+      "Hépatique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 70,
+    "question": "Un cancer thyroïdien évoluant de façon subaiguë avec syndrome inflammatoire local et général, adénopathies locorégionales évoquera en premier lieu :",
+    "options": [
+      "Un cancer papillaire",
+      "Un carcinome indifférencié (ou anaplasique)",
+      "Un carcinome médullaire",
+      "Un cancer vésiculaire",
+      "Un sarcome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 71,
+    "question": "Quel est, parmi les signes ci-après, celui que l'on retrouve dans le cancer médullaire de la thyroïde ?",
+    "options": [
+      "Baisse de la calcémie",
+      "Baisse de la thyroglobuline",
+      "Élévation de la thyroxine",
+      "Élévation de FSH-LH"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 72,
+    "question": "L'exérèse chirurgicale d'un cancer thyroïdien est contre-indiquée en cas de :",
+    "options": [
+      "Existence d'une trachéomalacie",
+      "Présence de métastases pulmonaires",
+      "Existence d'une paralysie récurrentielle",
+      "Présence d'adénopathies jugulo-carotidiennes bilatérales",
+      "Cancer blindant le cou et anaplasique à la biopsie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 73,
+    "question": "Quel cancer thyroïdien envisagez-vous devant l'association d'un nodule thyroïdien « froid », d'une diarrhée et d'une hypertension artérielle ?",
+    "options": [
+      "Cancer papillaire",
+      "Cancer vésiculaire",
+      "Cancer vésiculo-trabéculaire",
+      "Cancer médullaire",
+      "Cancer indifférencié"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 74,
+    "question": "Parmi ces propositions concernant le cancer thyroïdien, laquelle est exacte ?",
+    "options": [
+      "Le cancer papillaire donne surtout des métastases osseuses",
+      "Le cancer thyroïdien s'accompagne souvent de signes d'hypothyroïdie lors du diagnostic",
+      "Le pronostic du cancer thyroïdien semble meilleur chez le sujet âgé",
+      "L'image scintigraphique habituelle est un nodule froid",
+      "La scintigraphie à l'iode 131 avant la thyroïdectomie permet de reconnaître les métastases"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 75,
+    "question": "Dans quel cas la ponction cytologique d'un nodule thyroïdien peut-elle exclure la malignité dans un nodule hypofixant ?",
+    "options": [
+      "Nodule solide, la ponction ne ramène rien (ponction blanche)",
+      "Nodule solide, la ponction ramène du sang",
+      "La ponction amène du liquide brun foncé et n'effondre pas le nodule",
+      "La ponction effondre totalement le nodule et ramène du liquide citrin sans cellules",
+      "La ponction ramène des cellules normales"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 76,
+    "question": "Après thyroïdectomie totale pour un nodule thyroïdien froid unique, bien encapsulé, d'épithélioma vésiculo-papillaire, sans métastase ganglionnaire, on décide de ne pas donner d'iode radioactif. Un traitement par hormone thyroïdienne :",
+    "options": [
+      "Est contre-indiqué car il stimulerait d'éventuelles métastases",
+      "Doit être prescrit à dose dégressive pendant un ou deux mois en tout",
+      "Doit être prescrit uniquement si la thyroglobuline plasmatique est élevée",
+      "Doit être prescrit à vie à la dose minimale suffisante pour éviter une hypothyroïdie",
+      "Doit être prescrit à vie à une dose qui freine bien la TSH"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 77,
+    "question": "Cancer thyroïdien différencié : citez le caractère qui est un facteur de moins bon pronostic.",
+    "options": [
+      "Type papillaire",
+      "Localisation isthmique",
+      "Âge 60 ans",
+      "Pas de fixation de l'iode à la scintigraphie",
+      "Caractère hypoéchogène à l'échographie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 78,
+    "question": "Cancer thyroïdien différencié : dans quel cas peut-on discuter une loboisthmectomie, plutôt qu'une thyroïdectomie totale ?",
+    "options": [
+      "Cancer vésiculaire lobaire de 1 cm de diamètre, patient de 40 ans",
+      "Cancer papillaire lobaire de 1 cm de diamètre, unifocal, patient de 12 ans",
+      "Cancer papillaire lobaire de 1 cm de diamètre, unifocal, patiente de 60 ans",
+      "Cancer papillaire lobaire de 1 cm de diamètre, unifocal, patient de 30 ans",
+      "Cancers papillaires de 1 cm de diamètre, multifocaux, patiente de 35 ans"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 79,
+    "question": "Différents examens ont été pratiqués sur un nodule thyroïdien. Lesquels de ces résultats sont suffisamment spécifiques du diagnostic de cancer thyroïdien pour vous faire porter une indication chirurgicale ?",
+    "options": [
+      "Caractère froid à la scintigraphie",
+      "Caractère hypoéchogène à l'échographie",
+      "Cytoponction rapportant des amas cellulaires de structures normales",
+      "Caractère hyperéchogène à l'échographie",
+      "Nodule dur avec adénopathies homolatérales"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 80,
+    "question": "Vous avez exploré un nodule thyroïdien avec différents examens : précisez quelle réponse est la plus spécifique de malignité.",
+    "options": [
+      "Nodule froid à la scintigraphie",
+      "Nodule hypoéchogène à l'échographie",
+      "TSH normale",
+      "Cellules avec noyau d'aspect dépoli et structures papillaires à la cytoponction",
+      "Consistance ferme à la palpation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 81,
+    "question": "Dans quelle situation est-il justifié de doser la thyroglobuline ?",
+    "options": [
+      "Nodule thyroïdien avec adénopathie cervicale homolatérale",
+      "Volumineux goitre nodulaire",
+      "Nodule thyroïdien froid à la scintigraphie",
+      "Nodule thyroïdien avec cytoponction très en faveur de la malignité",
+      "Suivi d'un patient traité par thyroïdectomie totale et totalisation isotopique pour cancer thyroïdien"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 82,
+    "question": "Chez quel patient doit-on utiliser un traitement par lévothyroxine à des doses permettant de freiner la TSH ?",
+    "options": [
+      "Femme 60 ans, hypothyroïdie par thyroïdite de Hashimoto, ATCD coronarien",
+      "Femme 30 ans, hypothyroïdie par thyroïdite atrophique, pas d'ATCD cardiaques",
+      "Homme 65 ans, thyroïdectomie totale pour cancer papillaire",
+      "Homme 65 ans, goitre nodulaire",
+      "Femme 70 ans, goitre simple"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 83,
+    "question": "Marqueurs des cancers thyroïdiens : indiquez la réponse exacte.",
+    "options": [
+      "Le dosage de la thyroglobuline est un bon outil de dépistage des cancers thyroïdiens différenciés",
+      "Le dosage de la thyroglobuline est un bon outil de suivi des cancers thyroïdiens médullaires après chirurgie",
+      "Un taux de thyroglobuline dans les valeurs normales 1 an après thyroïdectomie totale pour cancer papillaire signe sa guérison",
+      "Pour interpréter un taux de thyroglobuline il faut s'assurer de l'absence de surcharge iodée",
+      "Les anticorps anti-thyroglobuline peuvent interférer avec le dosage de la thyroglobuline"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 84,
+    "question": "Chez un patient de 60 ans, le traitement d'un cancer thyroïdien papillaire de 3 cm de diamètre du lobe droit doit comprendre :",
+    "options": [
+      "Une lobectomie droite",
+      "Une thyroïdectomie totale",
+      "Une parathyroïdectomie",
+      "Une radiothérapie externe",
+      "Une chimiothérapie adjuvante"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 85,
+    "question": "Devant un nodule thyroïdien, quels critères vous orientent vers un cancer thyroïdien ?",
+    "options": [
+      "Antécédent de radiographie cervicale",
+      "Nodule dur à la palpation",
+      "Aspect hyperéchogène à l'échographie",
+      "Prise d'amiodarone",
+      "Concentration plasmatique de calcitonine de base"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 86,
+    "question": "La suspicion clinique de cancer est plus forte si :",
+    "options": [
+      "Le nodule est mobile à la déglutition",
+      "La consistance du nodule est pierreuse",
+      "La palpation de la thyroïde est très douloureuse",
+      "Une augmentation brusque du volume du nodule a été observée",
+      "L'examen clinique identifie des adénopathies mobiles à la palpation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 87,
+    "question": "Parmi les éléments suivants, citez celui qui évoque plutôt une origine ischémique qu'hémorragique d'un accident vasculaire cérébral.",
+    "options": [
+      "Survenue en pleine activité",
+      "Existence de signes méningés",
+      "Antécédents d'accident ischémique transitoire",
+      "Antécédents d'hypertension artérielle",
+      "Céphalée brutale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 88,
+    "question": "Un infarctus cérébral peut être la conséquence de :",
+    "options": [
+      "Une artérite inflammatoire",
+      "Une obstruction vasculaire par un embole",
+      "Une dilatation vasculaire cérébrale",
+      "Un spasme vasculaire",
+      "Un abcès cérébral"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 89,
+    "question": "Un ramollissement cérébral est :",
+    "options": [
+      "Un abcès du cerveau",
+      "Une tumeur nécrosée",
+      "Un infarctus",
+      "Un nodule caséeux ramolli",
+      "Un hématome intraparenchymateux"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 90,
+    "question": "Chez un sujet droitier, on évoque une ischémie du territoire de l'artère sylvienne superficielle gauche devant :",
+    "options": [
+      "Hémianopsie latérale homonyme gauche",
+      "Dysarthrie",
+      "Anosognosie et hémiasomatognosie",
+      "Hémiplégie à prédominance crurale",
+      "Hémiplégie à prédominance facio-brachiale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 91,
+    "question": "L'infarctus sylvien total comporte :",
+    "options": [
+      "Des vertiges",
+      "Un hoquet",
+      "Un trouble du comportement",
+      "Une hémiplégie",
+      "Une paralysie du III"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 92,
+    "question": "Lorsque le lobe frontal est touché, quel signe clinique peut apparaître ?",
+    "options": [
+      "Des troubles du comportement",
+      "Une aphasie de Broca",
+      "Une aphasie de Wernicke",
+      "Un trouble moteur",
+      "Un trouble sensitif"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 93,
+    "question": "Les personnes victimes d'un AVC sont souvent prises en charge par les intervenants suivants, sauf :",
+    "options": [
+      "Un kinésithérapeute",
+      "Un orthophoniste",
+      "Un psychologue",
+      "Un néphrologue",
+      "Un ergothérapeute"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 94,
+    "question": "Quel n'est pas un facteur de risque cardiovasculaire ?",
+    "options": [
+      "Hypertension artérielle",
+      "Hypercholestérolémie",
+      "Sédentarité",
+      "Alcool et tabac",
+      "Contraception orale en synergie avec le tabac"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 95,
+    "question": "Le syndrome pyramidal s'accompagne :",
+    "options": [
+      "D'une exagération des réflexes cutanés abdominaux",
+      "De réflexes tendineux pendulaires",
+      "De fasciculations",
+      "D'une hypertonie élastique",
+      "D'une atrophie musculaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 96,
+    "question": "Un infarctus sylvien :",
+    "options": [
+      "Peut être secondaire à une obstruction vertébro-basilaire",
+      "Peut être secondaire à une obstruction de l'artère cérébrale antérieure",
+      "Entraîne en tomodensitométrie une hypodensité du pôle occipital",
+      "Peut être dû à une embolie d'origine cardiaque",
+      "Ne se complique jamais d'un œdème cérébral"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 97,
+    "question": "Quelles anomalies sont observées habituellement à la numération formule sanguine dans la fièvre typhoïde ?",
+    "options": [
+      "Leuconeutropénie",
+      "Neutrophilie",
+      "Hyperleucocytose",
+      "Hyperéosinophilie",
+      "Lymphocytose"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 98,
+    "question": "Le meilleur examen pour faire le diagnostic de fièvre typhoïde au début est :",
+    "options": [
+      "La numération formule sanguine",
+      "L'électrocardiogramme",
+      "Le sérodiagnostic de Widal",
+      "Le prélèvement de gorge",
+      "Aucune des réponses précédentes n'est exacte"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 99,
+    "question": "Après traitement correct d'une fièvre typhoïde, un sujet reste porteur de salmonelle. Que doit-on rechercher ?",
+    "options": [
+      "Un abcès splénique",
+      "Une lithiase biliaire",
+      "Un ulcère de l'estomac",
+      "Un diverticule de Meckel",
+      "Un abcès appendiculaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 100,
+    "question": "Au cours d'une fièvre typhoïde, quels sont les signes ou complications qui relèvent de l'inondation endotoxinique de l'organisme ?",
+    "options": [
+      "Bradycardie",
+      "Perforations digestives",
+      "Tuphos",
+      "Splénomégalie",
+      "Collapsus cardio-vasculaire"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 101,
+    "question": "Un traitement efficace des fièvres typhoïdes peut être réalisé par :",
+    "options": [
+      "Pénicilline G",
+      "Ampicilline",
+      "Ofloxacine",
+      "Sulfaméthoxazole - triméthoprime",
+      "Gentamicine"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 102,
+    "question": "Un traitement efficace des fièvres typhoïdes peut être réalisé par :",
+    "options": [
+      "Ceftriaxone",
+      "Ampicilline",
+      "Doxycycline",
+      "Sulfaméthoxazole - triméthoprime",
+      "Péfloxacine"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 103,
+    "question": "Quel est l'élément de diagnostic de certitude positif au cours du premier septénaire de la fièvre typhoïde ?",
+    "options": [
+      "Vitesse de sédimentation",
+      "Hémogramme",
+      "Hémoculture",
+      "Coproculture",
+      "Sérodiagnostic de Widal et de Wright"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 104,
+    "question": "Quelles sont les deux propriétés essentielles que doit présenter un antibiotique pour être efficace dans le traitement de la fièvre typhoïde ?",
+    "options": [
+      "Se concentrer dans le système nerveux splanchnique",
+      "Se concentrer dans les ganglions lymphatiques et dans la lymphe",
+      "Se concentrer dans le plancher du IVème ventricule cérébral",
+      "S'éliminer sous forme active dans la bile",
+      "S'éliminer dans les urines"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 105,
+    "question": "La fièvre typhoïde est une maladie du péril fécal qui :",
+    "options": [
+      "Se transmet par voie sexuelle",
+      "Se transmet par voie entérale",
+      "Se transmet par voie parentérale",
+      "Est à l'origine d'une bactériémie à point de départ lymphatique",
+      "Se manifeste par des vésicules en bouquet"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 106,
+    "question": "Les complications de la fièvre typhoïde sont :",
+    "options": [
+      "De type endotoxinique",
+      "Dues à un plasmodium",
+      "Dues à la consommation de laitages crus non pasteurisés",
+      "De type thrombophlébitique",
+      "À l'origine d'une contamination par transfusion"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 107,
+    "question": "Au 2ème septénaire, le tableau clinique de la fièvre typhoïde associe :",
+    "options": [
+      "Fièvre, ictère, diarrhées, splénomégalie, convulsions",
+      "Fièvre, syndrome méningé, constipation",
+      "Fièvre, hémorragies digestives, hépatomégalie",
+      "Fièvre, tuphos, taches rosées lenticulaires, diarrhées, pouls dissocié, splénomégalie",
+      "Fièvre, convulsions, diarrhées"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 108,
+    "question": "En cas de suspicion de méningite et de purpura fulminans, quel examen bactériologique demandez-vous ?",
+    "options": [
+      "Culture de prélèvement de la gorge",
+      "Biopsie cutanée purpurique pour examen bactériologique",
+      "Sérologie",
+      "Coproculture",
+      "Hémoculture et ponction lombaire exploratrice"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 109,
+    "question": "Le mode de transmission de la méningite à méningocoque est :",
+    "options": [
+      "Indirect par des sécrétions nasales",
+      "Direct par des sécrétions respiratoires ou salivaires à courte distance interhumaine",
+      "Par les matières fécales",
+      "Par voie sanguine",
+      "Direct par les urines"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 110,
+    "question": "Tous les cas suspects d'infection à méningocoques doivent :",
+    "options": [
+      "Être suivis au cabinet médical",
+      "Être admis au dispensaire",
+      "Recevoir un traitement ambulatoire à la maison",
+      "Être admis à l'hôpital de référence",
+      "Ne nécessiter aucun suivi"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 111,
+    "question": "Le sérodiagnostic de Widal-Félix est une réaction :",
+    "options": [
+      "De fixation du complément",
+      "D'agglutination conditionnée (indirecte)",
+      "De précipitation",
+      "D'immunofluorescence",
+      "D'agglutination directe"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 112,
+    "question": "Quelles anomalies sont observées habituellement à la numération formule sanguine dans la fièvre typhoïde ?",
+    "options": [
+      "Leuconeutropénie",
+      "Neutrophilie",
+      "Hyperleucocytose",
+      "Hyperéosinophilie",
+      "Lymphocytose"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 113,
+    "question": "La bilharziose est une maladie causée par les schistosomes. Dans quelle région du Cambodge existe-t-elle ?",
+    "options": [
+      "Kampot et Kep",
+      "Prey Veng et Svay Rieng",
+      "Siem Reap et Kampong Thom",
+      "Stung Treng et Kratie",
+      "Koh Kong et Sre Ambil"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 114,
+    "question": "Le mollusque hôte intermédiaire de la bilharziose à S. japonicum appartient au genre :",
+    "options": [
+      "Oncomelania",
+      "Bulinus",
+      "Biomphalaria",
+      "Lymnea",
+      "Tricula"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 115,
+    "question": "Selon l'épidémiologie, les groupes suivants sont à risque pour cette maladie, sauf un :",
+    "options": [
+      "Les enfants (baignades)",
+      "Les femmes (lessive, corvée d'eau)",
+      "Les nourrissons",
+      "Les cultivateurs et les personnels agricoles travaillant sur des terres inondées ou irriguées sont particulièrement exposés",
+      "Les touristes le sont occasionnellement"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 116,
+    "question": "La bilharziose urinaire se retrouve :",
+    "options": [
+      "En Polynésie",
+      "Aux Antilles",
+      "En Asie du Sud-Est",
+      "En Afrique",
+      "En Amérique du Sud"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 117,
+    "question": "Les manifestations urinaires (hématurie) sont causées par quel schistosome ?",
+    "options": [
+      "Schistosoma mansoni",
+      "Schistosoma haematobium",
+      "Schistosoma intercalatum",
+      "Schistosoma japonicum",
+      "Schistosoma mekongi"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 118,
+    "question": "La bilharziose intestinale est causée par :",
+    "options": [
+      "Schistosoma mansoni et Schistosoma intercalatum",
+      "Schistosoma mekongi et japonicum",
+      "Schistosoma haematobium",
+      "Schistosoma japonicum",
+      "Schistosoma mekongi"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 119,
+    "question": "La fièvre de Katayama est une phase d'état de quelle maladie ?",
+    "options": [
+      "Filariose",
+      "Onchocercose",
+      "Loase",
+      "Dracunculose",
+      "Bilharziose"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 120,
+    "question": "Les manifestations cutanées de la bilharziose peuvent, sauf une :",
+    "options": [
+      "Être dues à une embolisation aberrante d'œufs",
+      "S'observer au cours de la phase d'invasion",
+      "S'observer au cours de la phase d'état",
+      "Être dues à une réaction allergique",
+      "Évoquer un syndrome de larva migrans"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 121,
+    "question": "Dans la bilharziose à la phase d'état, l'essentiel du pouvoir pathogène est dû à :",
+    "options": [
+      "L'action mécanique des parasites adultes",
+      "L'action des toxines élaborées par les parasites adultes",
+      "La présence d'œufs dans les tissus",
+      "La migration sous-cutanée des formes larvaires",
+      "L'hématophagie des parasites adultes"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 122,
+    "question": "Quelle est la question la plus pertinente à poser à un patient chez lequel vous suspectez une bilharziose en phase d'invasion ?",
+    "options": [
+      "Avez-vous consommé des crudités ou des fruits non épluchés ?",
+      "Vous êtes-vous baigné en eau douce ?",
+      "Avez-vous eu des rapports sexuels non protégés ?",
+      "Vous êtes-vous protégé contre les piqûres de moustiques ?",
+      "Avez-vous bu de l'eau non traitée ?"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 123,
+    "question": "Quels sont les examens les plus utiles pour le diagnostic d'une bilharziose en phase d'invasion ?",
+    "options": [
+      "Recherche des œufs dans les urines",
+      "Recherche des œufs dans les selles",
+      "Sérologie bilharzienne et numération formule sanguine",
+      "Examen des selles et PCR",
+      "Radiographie abdominale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 124,
+    "question": "Le diagnostic de certitude de la bilharziose uro-génitale repose sur la recherche des œufs :",
+    "options": [
+      "Dans les urines de 24 heures et sur biopsie rectale",
+      "Dans les urines de début de miction",
+      "Sur hémoculture et formule sanguine",
+      "En uroculture et coproculture",
+      "Sur un frottis du col utérin"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 125,
+    "question": "Les complications majeures de la bilharziose hépatique sont les suivantes, sauf :",
+    "options": [
+      "Hypersplénisme",
+      "Hypertension portale",
+      "Rupture de varices œsophagiennes",
+      "Ascite",
+      "Surinfection bactérienne intestinale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 126,
+    "question": "Le traitement médical des bilharzioses repose sur :",
+    "options": [
+      "Métronidazole (Flagyl®)",
+      "Kétoconazole (Nizoral®)",
+      "Flubendazole (Fluvermal®)",
+      "Atovaquone-proguanil (Malarone®)",
+      "Praziquantel (Biltricide®)"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 127,
+    "question": "La transmission de la filariose à Loa loa est assurée :",
+    "options": [
+      "Par voie orale",
+      "Par piqûre de moustiques",
+      "Par piqûre de Culex",
+      "Par pénétration cutanée de cercaires",
+      "Par un Chrysops"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 128,
+    "question": "Quelle est la manifestation clinique de la filariose lymphatique ?",
+    "options": [
+      "Hépatomégalie",
+      "Splénomégalie",
+      "Hématurie",
+      "Raideur de la nuque",
+      "Hydrocèle"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 129,
+    "question": "Parasitose dans laquelle les parasites pénètrent par voie transcutanée :",
+    "options": [
+      "Amibiase",
+      "Ascaridiose",
+      "Bilharziose / schistosomiase",
+      "Filarioses",
+      "Loa loa"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 130,
+    "question": "La piqûre d'anophèle ou de Culex peut transmettre :",
+    "options": [
+      "La bilharziose",
+      "La filariose lymphatique",
+      "Les trypanosomiases",
+      "La leishmaniose"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 131,
+    "question": "L'éléphantiasis et l'hydrocèle sont les manifestations de quelle maladie ?",
+    "options": [
+      "Bilharziose",
+      "Loase",
+      "Onchocercose",
+      "Dracunculose",
+      "Filariose lymphatique"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 132,
+    "question": "Quel est l'hôte intermédiaire de la dracunculose ?",
+    "options": [
+      "La simulie",
+      "L'anophèle",
+      "Aedes",
+      "Mollusque",
+      "Cyclops"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 133,
+    "question": "Quel est l'hôte intermédiaire de l'onchocercose ?",
+    "options": [
+      "La simulie",
+      "L'anophèle",
+      "Aedes",
+      "Mollusque",
+      "Cyclops"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 134,
+    "question": "Quels sont les médicaments pour traiter la filariose ?",
+    "options": [
+      "Ivermectine (Mectizan®) et albendazole (Eskazole®) ou Notézine®",
+      "Ampicilline et gentamicine",
+      "Ivermectine et amoxicilline",
+      "Ciclosporine et prednisolone",
+      "Clindamycine et prednisolone"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 135,
+    "question": "Quelle maladie présente comme signes cliniques des œdèmes fugaces et mobiles de Calabar (Calabar swelling) ?",
+    "options": [
+      "Filariose",
+      "Schistosomiase",
+      "Loase",
+      "Dracunculose",
+      "Onchocercose"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 136,
+    "question": "Parmi les propositions suivantes concernant le diagnostic positif de l'onchocercose, quelle est la proposition qui ne correspond pas à l'onchocercose ?",
+    "options": [
+      "La notion de séjour en pays d'endémie ou cécité des rivières",
+      "L'onchocercose est une maladie d'Asie",
+      "Signes cliniques : prurit, nodules, œdèmes sous-cutanés",
+      "Hyperéosinophilie",
+      "La présence de microfilaires dans une biopsie cutanée ou dans l'œil (vers adultes)"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 137,
+    "question": "Parmi les propositions suivantes concernant le diagnostic de la dracunculose, quelle est la proposition qui ne correspond pas à la dracunculose ?",
+    "options": [
+      "L'œdème fugace de Calabar",
+      "La découverte d'un cordon induré, roulant sous la peau",
+      "L'hyperéosinophilie sanguine est absente",
+      "Une filaire calcifiée sur un cliché des parties molles signifie une infestation ancienne et non évolutive",
+      "La femelle perce le derme. Il se forme une phlyctène prurigineuse qui se rompt dès que la peau est au contact de l'eau"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 138,
+    "question": "La dracunculose est une maladie transmise par :",
+    "options": [
+      "Pénétration cutanée par le moustique",
+      "Ingestion d'eau contaminée par des cyclops infectés",
+      "Pénétration cutanée par des cercaires",
+      "Piqûre de l'anophèle",
+      "Piqûre de la simulie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 139,
+    "question": "Les propositions suivantes concernent la transmission et le cycle de la dracunculose, sauf une :",
+    "options": [
+      "La femelle de Dracunculus perce le derme",
+      "Il se forme une phlyctène prurigineuse qui se rompt dès que la peau est au contact de l'eau",
+      "L'utérus qui saille au fond de la plaie libère les microfilaires dans l'eau",
+      "Les femelles sont aussi dans l'eau",
+      "Elles doivent être avalées par le cyclops et le cyclops est avalé par l'homme"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 140,
+    "question": "What is the recrudescence of malaria?",
+    "options": [
+      "Parasites re-appear in blood circulation after remaining below microscopic detection level.",
+      "Usually in P. falciparum / P. malariae infections.",
+      "Parasites remain undetected in blood after infection within 28 days from primary attack.",
+      "Can occur in all malaria species.",
+      "All are true"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 141,
+    "question": "Reactivation of the dormant hypnozoite stage in liver cells occurs with which Plasmodium below?",
+    "options": [
+      "Plasmodium malariae",
+      "Plasmodium falciparum",
+      "Plasmodium ovale and Plasmodium vivax",
+      "Plasmodium vivax",
+      "Plasmodium knowlesi"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 142,
+    "question": "Regarding the cause of severe or complicated malaria, all are true, EXCEPT:",
+    "options": [
+      "The blood cells stick to the walls of small blood vessels",
+      "Sequestered red blood cells can breach the blood-brain barrier",
+      "The blockage of the microvasculature",
+      "Relapses after initial treatment due to the dormant stage in the liver",
+      "The parasite displays adhesive proteins on the surface of the infected blood cells"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 143,
+    "question": "Which stage is released in the salivary glands of the female Anopheles?",
+    "options": [
+      "The sporozoites",
+      "The oocysts",
+      "Ookinetes",
+      "Gametocytes",
+      "The zygotes"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 144,
+    "question": "Le syndrome de Cushing est une pathologie :",
+    "options": [
+      "De la couche médullaire surrénale",
+      "De la couche corticale de la surrénale",
+      "De la zone fasciculée de la surrénale",
+      "De la zone glomérulée de la surrénale",
+      "De la zone réticulée de la surrénale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 145,
+    "question": "Le syndrome de Cushing est causé par un excès de :",
+    "options": [
+      "Les minéralocorticoïdes",
+      "Les glucocorticostéroïdes",
+      "Les catécholamines",
+      "L'aldostérone",
+      "L'angiotensine"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 146,
+    "question": "La production surrénalienne de glucocorticoïdes est stimulée par :",
+    "options": [
+      "ACTH",
+      "Cortisol",
+      "Dopamine",
+      "FSH",
+      "TSH"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 147,
+    "question": "Pour avoir un effet hypertensif, le cortisol :",
+    "options": [
+      "Se fixe sur le récepteur des corticostéroïdes",
+      "Se fixe sur le récepteur des minéralocorticoïdes",
+      "Se convertit en cortisone avant de se fixer sur un récepteur",
+      "Se fixe sur le récepteur à TSH de la thyroïde",
+      "Se fixe sur la couche médullo-surrénale"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 148,
+    "question": "L'action physiologique du cortisol est :",
+    "options": [
+      "Hypoglycémiante",
+      "Hypotension artérielle",
+      "Hyperleucocytose",
+      "Anabolisante des protéines",
+      "Hyperkaliémiante"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 149,
+    "question": "Quelle est la pathologie qui s'accompagne d'un hypercorticisme ?",
+    "options": [
+      "Maladie d'Addison",
+      "Maladie de Cushing",
+      "Syndrome de Conn",
+      "Maladie de Basedow",
+      "Syndrome de Bartter"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 150,
+    "question": "Pour diagnostiquer un syndrome de Cushing, quel est le test le plus raisonnable ?",
+    "options": [
+      "ACTH",
+      "Kaliémie",
+      "Natrémie",
+      "Cortisolémie",
+      "Insulinémie"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 151,
+    "question": "La cortisolémie n'est pas augmentée dans :",
+    "options": [
+      "Le pseudo-Cushing",
+      "La dépression",
+      "La maladie de Cushing",
+      "La corticothérapie",
+      "La maladie d'Addison"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 152,
+    "question": "Le test de freinage fort à la dexaméthasone positif est :",
+    "options": [
+      "Trouvé dans le Cushing d'origine ectopique",
+      "Trouvé dans le Cushing d'origine hypophysaire",
+      "Trouvé dans le Cushing dû à la corticothérapie",
+      "Trouvé dans le Cushing d'origine alcoolique",
+      "Trouvé dans le Cushing ACTH-indépendant"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 153,
+    "question": "Parmi les traitements de l'hypercorticisme suivants, lequel est juste ?",
+    "options": [
+      "Métopirone",
+      "Fluconazole",
+      "Carbimazole",
+      "Kayexalate",
+      "Salbutamol"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 154,
+    "question": "Le phéochromocytome est une pathologie :",
+    "options": [
+      "De la couche médullaire surrénale",
+      "De la couche corticale de la surrénale",
+      "De la zone fasciculée de la surrénale",
+      "De la zone glomérulée de la surrénale",
+      "De la zone réticulée de la surrénale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 155,
+    "question": "Le phéochromocytome est causé par un excès de :",
+    "options": [
+      "Les minéralocorticoïdes",
+      "Les glucocorticostéroïdes",
+      "Les catécholamines",
+      "L'aldostérone",
+      "L'angiotensine"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 156,
+    "question": "La production surrénalienne de catécholamines est stimulée par :",
+    "options": [
+      "ACTH",
+      "Cortisol",
+      "Dopamine",
+      "SNS (système nerveux sympathique)",
+      "TSH"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 157,
+    "question": "L'action physiologique des catécholamines est :",
+    "options": [
+      "Hypoglycémiante",
+      "Hypotension artérielle",
+      "Hypertension artérielle",
+      "Sécrétion de l'insuline",
+      "Sécrétion de l'aldostérone"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 158,
+    "question": "L'hypersécrétion des catécholamines entraîne les signes ci-dessous, sauf :",
+    "options": [
+      "Les céphalées",
+      "Les vertiges",
+      "Les sueurs",
+      "Les palpitations",
+      "La tachycardie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 159,
+    "question": "La triade de Ménard est composée de :",
+    "options": [
+      "Pâleur + sueurs + céphalées",
+      "Pâleur + palpitations + céphalées",
+      "Pâleur + palpitations + sueurs",
+      "Sueurs + palpitations + céphalées",
+      "Vomissements + céphalées + sueurs"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 160,
+    "question": "Le signe pathognomonique du phéochromocytome est composé de :",
+    "options": [
+      "HTA + pâleur + sueurs + céphalées",
+      "HTA + pâleur + palpitations + céphalées",
+      "HTA + pâleur + palpitations + sueurs",
+      "HTA + sueurs + palpitations + céphalées",
+      "HTA + vomissements + céphalées + sueurs"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 161,
+    "question": "Les examens biologiques ci-dessous sont demandés dans le phéochromocytome, sauf :",
+    "options": [
+      "La métanéphrine urinaire",
+      "La normétanéphrine urinaire",
+      "Les catécholamines plasmatiques",
+      "La noradrénaline urinaire",
+      "La méthoxylamine plasmatique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 162,
+    "question": "Les examens radiologiques suivants sont indiqués pour le phéochromocytome, sauf :",
+    "options": [
+      "TDM abdominale",
+      "IRM abdominale",
+      "Radiographie abdominale",
+      "Échographie abdominale",
+      "Scintigraphie à la MIBG marquée"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 163,
+    "question": "Les traitements suivants du phéochromocytome sont vrais, sauf :",
+    "options": [
+      "Le bêtabloquant",
+      "L'alphabloquant",
+      "L'inhibiteur calcique",
+      "Le paracétamol",
+      "La prednisolone"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 164,
+    "question": "Concernant l'hémiplégie corticale :",
+    "options": [
+      "L'hémiplégie corticale est proportionnelle",
+      "L'hémiplégie corticale est non proportionnelle et souvent associée à des signes neurologiques d'atteinte corticale (aphasie, troubles sensitifs, hémianopsie, ...)",
+      "L'hémiplégie corticale respecte toujours la face",
+      "L'hémiplégie corticale associe souvent une paralysie d'un nerf crânien",
+      "L'hémiplégie corticale ne touche que les membres"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 165,
+    "question": "Concernant l'hémiplégie capsulaire (capsule interne) :",
+    "options": [
+      "L'hémiplégie capsulaire est proportionnelle",
+      "L'hémiplégie capsulaire est non proportionnelle et souvent associée à des signes neurologiques d'atteinte corticale (aphasie, troubles sensitifs, hémianopsie, ...)",
+      "L'hémiplégie capsulaire respecte toujours la face",
+      "L'hémiplégie capsulaire associe souvent une paralysie d'un nerf crânien",
+      "L'hémiplégie capsulaire ne touche que les membres"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 166,
+    "question": "Concernant l'hémiplégie du tronc cérébral :",
+    "options": [
+      "L'hémiplégie du tronc cérébral ne donne pas de trouble de conscience",
+      "L'hémiplégie du tronc cérébral est non proportionnelle et souvent associée à des signes neurologiques d'atteinte corticale (aphasie, troubles sensitifs, hémianopsie, ...)",
+      "L'hémiplégie au-dessus de la protubérance inférieure respecte toujours la face",
+      "L'hémiplégie du tronc cérébral associe souvent une paralysie d'un nerf crânien réalisant un syndrome alterne",
+      "L'hémiplégie du tronc cérébral ne touche que les membres"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 167,
+    "question": "Concernant l'étiologie de l'hémiplégie d'installation brutale en l'absence de contexte traumatique, à quelle étiologie préférentielle pensez-vous ?",
+    "options": [
+      "Tumeurs cérébrales",
+      "Abcès cérébral",
+      "Accident vasculaire cérébral",
+      "Hématome sous-dural chronique",
+      "Malformation vasculaire cérébrale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 168,
+    "question": "En cas de suspicion d'un AVC, quel est l'examen morphologique indispensable de première intention à réaliser en urgence si l'état du malade le permet ?",
+    "options": [
+      "Électrocardiogramme (ECG)",
+      "Échocardiographie",
+      "Scanner cérébral sans injection",
+      "Radiographie du poumon",
+      "Écho-Doppler des vaisseaux du cou"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 169,
+    "question": "En cas de suspicion d'un AVC, quelle est la décision à prendre (famille ou personnel de santé) ?",
+    "options": [
+      "Faire hospitaliser le patient en urgence dans une unité neurovasculaire",
+      "Garder le patient pour le soigner à la maison",
+      "Traiter par les médicaments traditionnels",
+      "Donner une perfusion de sérum glucosé",
+      "Faire abaisser rapidement la pression artérielle"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 170,
+    "question": "Si l'athérosclérose est la cause d'un AVC ischémique et si le patient arrive trop tard, c'est-à-dire au-delà de 4 h 30 min, quel est le médicament spécifique à prescrire ?",
+    "options": [
+      "Neuroprotecteur",
+      "Anticoagulant",
+      "Antiagrégant plaquettaire",
+      "Antihypertenseur",
+      "Antibiotique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 171,
+    "question": "Si une cause cardiaque d'embolie est retrouvée, quel est le médicament spécifique à prescrire ?",
+    "options": [
+      "Neuroprotecteur",
+      "Anticoagulant",
+      "Antiagrégant plaquettaire",
+      "Antihypertenseur",
+      "Antibiotique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 172,
+    "question": "Vous recevez le 12 février 2016 en consultation un homme âgé de 54 ans pour fièvre prolongée et dyspnée. Principal antécédent : diabète sucré de type 2 déséquilibré. Apparition de la fièvre, de la toux et d'une douleur thoracique fin décembre 2015. La fièvre persiste et se complique d'un hydropneumothorax droit pendant l'hospitalisation. État général altéré, amaigrissement. TA : 110/56 mmHg, pouls : 112/min, T : 38,5 °C, FR : 22/min, SpO2 : 93 %.\n\nQuel est le germe responsable de la mélioïdose ?",
+    "options": [
+      "Histoplasma capsulatum",
+      "Burkholderia pseudomallei",
+      "Pneumocystis jirovecii",
+      "Pseudomonas aeruginosa",
+      "Penicillium marneffei"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 173,
+    "question": "Quel est le pays ou le continent connu comme hyperendémique de la mélioïdose dans le monde ?",
+    "options": [
+      "États-Unis",
+      "Union européenne",
+      "Argentine",
+      "Asie du Sud-Est",
+      "Amérique latine"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 174,
+    "question": "Quel facteur de risque ou comorbidité favorise la mélioïdose ?",
+    "options": [
+      "Insuffisance en insuline",
+      "Insuffisance cardiaque",
+      "Insuffisance hépatocellulaire",
+      "Insuffisance rénale aiguë",
+      "Insuffisance respiratoire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 175,
+    "question": "Quel(s) facteur(s) de risque ou comorbidité(s) favorise(nt) la mélioïdose ?",
+    "options": [
+      "Insuffisance cardiaque chronique",
+      "Insuffisance hépatocellulaire",
+      "Insuffisance en Hb par thalassémie",
+      "Insuffisance vasculaire cérébrale",
+      "Insuffisance respiratoire chronique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 176,
+    "question": "Quel est le métier qui favorise le plus la mélioïdose ?",
+    "options": [
+      "Pêcheur",
+      "Femme de ménage",
+      "Électricien",
+      "Ouvrier",
+      "Cultivateur"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 177,
+    "question": "Quel est le signe clinique de la mélioïdose le plus vraisemblable ?",
+    "options": [
+      "Malaria-like",
+      "Mycobactériose-like",
+      "Mycoplasmose-like",
+      "Mononucléose-like",
+      "Myosite-like"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 178,
+    "question": "Quelle est l'antibiothérapie de choix pour le traitement intensif visant à diminuer la mortalité et la morbidité de la mélioïdose ?",
+    "options": [
+      "Ceftriaxone (Rocéphine)",
+      "Céfotaxime (Claforan)",
+      "Céfobactam (Sulbactam)",
+      "Ceftazidime (Fortum)",
+      "Céfalexine (Keforal)"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 179,
+    "question": "Quelle est l'antibiothérapie de choix pour le traitement d'éradication visant à éviter la rechute de la mélioïdose ?",
+    "options": [
+      "Cotrimoxazole + doxycycline",
+      "Rifampicine + isoniazide",
+      "Amoxicilline + acide clavulanique",
+      "Lamivudine + ténofovir",
+      "Ceftriaxone + métronidazole"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 180,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nUne des propositions ci-dessous définit le caractère mécanique de la douleur coxo-fémorale droite. Laquelle choisissez-vous ?",
+    "options": [
+      "Augmentée à l'effort",
+      "Calmée par le mouvement",
+      "Réveillant le malade la nuit",
+      "Raideur matinale avec un dérouillage de plus d'une heure",
+      "Irradiation à la face interne de la cuisse droite"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 181,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nQuel diagnostic est le plus probable ?",
+    "options": [
+      "Coxarthrose droite",
+      "Goutte chronique",
+      "Rhumatisme psoriasique",
+      "Arthrite septique",
+      "Chondrocalcinose chronique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 182,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nQuelle étiologie provoque la destruction articulaire la plus rapide ?",
+    "options": [
+      "Primitive",
+      "Arthrite septique avec diagnostic retardé",
+      "Polyarthrite rhumatoïde",
+      "Goutte",
+      "Chondrocalcinose"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 183,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nVous demandez la radiographie du bassin pour compléter votre diagnostic. Parmi les images radiologiques suivantes, laquelle confirme une arthrose coxo-fémorale ?",
+    "options": [
+      "Œdème des parties molles",
+      "Déminéralisation osseuse de la tête fémorale associée",
+      "Condensation osseuse trabéculaire de la tête fémorale",
+      "Liseré radio-opaque articulaire",
+      "Pincement de l'interligne articulaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 184,
+    "question": "Un patient cultivateur de 64 ans venant de Kampot vient vous consulter pour une douleur mécanique au niveau du pli de l'aine droite. Cette douleur a débuté il y a deux ans. À l'interrogatoire, vous apprenez que cet homme est marié et a 6 enfants en bonne santé. Notion d'antécédents d'obésité et d'HTA traitée depuis 15 ans par Coversyl Plus. Il fume un paquet par jour depuis 44 ans. Votre examen physique note une douleur et une limitation modérée à la rotation interne de la hanche droite. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 14 g/dl, VS 15 mm à la première heure, CRP 5 mg/L, et la radiographie du bassin présente des signes arthrosiques de la hanche droite.\n\nQuel moyen majeur de traitement choisissez-vous chez le sujet jeune ?",
+    "options": [
+      "Célécoxib",
+      "Prednisolone",
+      "Tramadol",
+      "Chirurgie conservatrice",
+      "Chirurgie prothétique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 185,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nConcernant la douleur lombaire et fessière de votre patient, quel est le caractère de cette douleur ?",
+    "options": [
+      "Douleur de caractère mécanique",
+      "Douleur de caractère inflammatoire",
+      "Douleur de caractère plutôt mécanique",
+      "Douleur de caractère plutôt inflammatoire",
+      "Douleur de caractère mixte"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 186,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nQuel est votre diagnostic ?",
+    "options": [
+      "Spondylarthrite ankylosante",
+      "Polyarthrite rhumatoïde",
+      "Rhumatisme psoriasique",
+      "Lupus systémique",
+      "Goutte chronique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 187,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nConcernant le pronostic actuel de votre patient, une proposition présente un mauvais pronostic. Laquelle ?",
+    "options": [
+      "Fonction hépatique",
+      "Fonction rénale",
+      "Fonction endocrinienne",
+      "Fonction cérébrale",
+      "Fonction articulaire"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 188,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nParmi les résultats d'examens complémentaires suivants, lequel est le plus important dans la confirmation diagnostique ?",
+    "options": [
+      "CRP 12 mg/L",
+      "VS 30 mm à la première heure",
+      "Sacro-iliite bilatérale grade 2",
+      "HLA B27 positif",
+      "Hémoglobine 11 g/dl"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 189,
+    "question": "Vous voyez en consultation un patient de 23 ans venant de Phnom Penh pour une douleur pénible lombaire droite et fessière à bascule, surtout le matin au réveil, ayant débuté progressivement il y a 6 ans, associée à une arthrite du genou et de la cheville droits avec ankylose du genou droit. À l'interrogatoire, vous apprenez que cet homme est étudiant et n'est pas encore marié. Notion d'antécédent de lombalgies chroniques chez son père, traitées depuis environ 25 ans. Votre examen physique note une raideur modérée du rachis lombaire en flexion. Le reste de l'examen clinique est sans particularité. Le bilan initial montre : hémoglobine 11 g/dl, VS 30 mm à la première heure, CRP 12 mg/L, HLA B27 positif, sacro-iliite bilatérale grade 2 à la radiographie du bassin. Les autres examens biologiques sont normaux.\n\nParmi les médicaments ci-dessous, lequel prescrivez-vous comme traitement de fond ?",
+    "options": [
+      "Célécoxib",
+      "Prednisolone",
+      "Tramadol",
+      "Sulfasalazine",
+      "Alendronate"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 190,
+    "question": "Quels sont les symptômes de la leptospirose ?",
+    "options": [
+      "Boutons rouges, yeux gonflés",
+      "Fièvre élevée, courbatures, douleurs articulaires, musculaires et abdominales, maux de tête",
+      "Langue mauve, oreilles qui s'allongent",
+      "Nez qui coule, yeux qui piquent"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 191,
+    "question": "La leptospirose :",
+    "options": [
+      "Survient préférentiellement pendant l'été et l'automne",
+      "Peut être responsable d'une méningite lymphocytaire",
+      "Est transmise dans plus de 75 % des cas par contact direct avec un rongeur",
+      "Peut être traitée par la pénicilline",
+      "Peut être prévenue par vaccination"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 192,
+    "question": "Sont des maladies transmises par piqûre de tique, sauf une ou un :",
+    "options": [
+      "La bilharziose",
+      "L'infection à Mycoplasma pneumoniae",
+      "L'infection à Rickettsia conorii",
+      "L'infection à Borrelia burgdorferi (maladie de Lyme)",
+      "La dengue"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 193,
+    "question": "Parmi les infections suivantes, lesquelles sont en général sans fièvre ? Cochez la réponse fausse.",
+    "options": [
+      "Tétanos",
+      "Amibiase intestinale",
+      "Hépatite chronique (B) ou (C)",
+      "Choléra",
+      "Leptospirose"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 194,
+    "question": "Devant une leptospirose, il faut considérer le ou les diagnostics différentiels suivants, sauf un ou une :",
+    "options": [
+      "Fièvre typhoïde",
+      "Paludisme",
+      "Diphtérie",
+      "Rickettsiose",
+      "Grippe"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 195,
+    "question": "Leptospirose : la voie de contamination habituelle est :",
+    "options": [
+      "Aérienne",
+      "Muqueuse ou cutanée",
+      "Sanguine",
+      "Digestive",
+      "Morsure de rat"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 196,
+    "question": "Leptospirose : le diagnostic repose sur les éléments suivants, sauf :",
+    "options": [
+      "L'hémoculture sur gélose ordinaire",
+      "L'hémoculture sur milieu spécial enrichi en sérum",
+      "Un test ELISA IgM",
+      "La réaction de Martin et Petit (MAT)"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 197,
+    "question": "Leptospirose : parmi les symptômes et signes habituels figurent les suivants, sauf un ou une :",
+    "options": [
+      "Ictère",
+      "Hémorragies conjonctivales",
+      "Éruption cutanée",
+      "Myalgies aux mollets",
+      "Fièvre à début brutal"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 198,
+    "question": "Leptospirose : quel traitement doit-on prescrire ?",
+    "options": [
+      "Sérothérapie",
+      "Arrêter l'alimentation orale",
+      "Doxycycline",
+      "Corticoïdes",
+      "Ofloxacine"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 199,
+    "question": "Un homme de 30 ans pose le problème d'une monoarthrite du genou droit avec présence de Borrelia dans le liquide articulaire par technique PCR, parallèlement à une sérologie de Lyme positive en IgG. Laquelle est vraie ?",
+    "options": [
+      "J'utilise un traitement oral par amoxicilline car le résultat sera meilleur qu'avec la doxycycline.",
+      "J'utilise la doxycycline car le résultat risque d'être meilleur qu'avec l'amoxicilline.",
+      "J'utilise un traitement oral pendant 2 semaines car il s'agit d'une arthrite borrélienne.",
+      "J'utilise volontiers un traitement parentéral par ceftriaxone car il sera probablement plus efficace qu'un traitement oral.",
+      "Je contrôle mon efficacité thérapeutique par une sérologie 3 mois après l'arrêt du traitement, car la diminution du taux d'anticorps par technique ELISA est un élément essentiel de surveillance."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 200,
+    "question": "Il s'agit d'une jeune femme qui, depuis 3 à 4 mois, se plaint de douleurs articulaires migratrices touchant grosses et petites articulations. Le bilan sanguin est normal, pas d'auto-immunité, pas de syndrome inflammatoire, l'examen clinique est normal, mais la sérologie de Lyme est positive en ELISA pour les IgM et négative en ELISA pour les IgG. Laquelle est vraie ?",
+    "options": [
+      "Je la traite par antibiotiques oraux car il s'agit probablement d'une maladie de Lyme.",
+      "Je contrôle la sérologie de Lyme 5 semaines plus tard pour vérifier l'apparition d'IgG.",
+      "J'inclus d'emblée le diagnostic de maladie de Lyme (d'autant que l'intéressée a subi des violences sexuelles dans l'adolescence).",
+      "Je poursuis les explorations à la recherche d'une pathologie pouvant positiver la sérologie de Lyme par réaction croisée."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 201,
+    "question": "Un homme de 50 ans, chasseur, a une sérologie de Lyme positive en ELISA pour les IgG, négative en ELISA pour les IgM, et positive en western blot pour les IgG. Il se plaint de quelques nucalgies et rachialgies, d'une asthénie inhabituelle, et la pallesthésie des membres inférieurs est diminuée, témoin d'une polynévrite fruste. Laquelle est vraie ?",
+    "options": [
+      "L'absence d'IgM écarte toute idée de neuroborréliose.",
+      "L'absence d'IgM écarte toute idée d'infection active.",
+      "Il s'agit à l'évidence d'une cicatrice sérologique d'une ancienne maladie de Lyme guérie.",
+      "Je pratique une ponction lombaire, après avoir vérifié l'absence de contre-indication, pour rechercher une réaction méningée ou une synthèse intrathécale spécifique anti-Borrelia."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 202,
+    "question": "Une plage érythémateuse qui évolue de façon centrifuge sur plusieurs jours ou semaines, en zone endémique, et qui dépasse 5 cm. Laquelle est vraie ?",
+    "options": [
+      "C'est une borréliose, qui doit conduire à un traitement antibiotique sans sérologie préalable.",
+      "Elle nécessite une sérologie de Lyme avant traitement.",
+      "Elle doit relever d'une biopsie avec PCR afin de confirmer la borréliose avant traitement.",
+      "Elle doit conduire l'intéressé chez le dermatologue pour écarter un granulome annulaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 203,
+    "question": "Un garçon de 12 ans, habitué aux sports extérieurs (VTT, course d'orientation), présente une paralysie faciale droite 3 semaines après une morsure de tique. Laquelle est vraie ?",
+    "options": [
+      "La sérologie de Lyme est négative en IgG et IgM et j'exclus par conséquent le diagnostic de neuroborréliose.",
+      "La sérologie de Lyme est positive pour les IgM, négative pour les IgG ; je redemande une sérologie 15 jours plus tard et le place sous corticoïdes en attendant.",
+      "La sérologie de Lyme est positive en IgM, négative en IgG ; j'affirme une neuroborréliose et je traite sans la ponction lombaire.",
+      "La sérologie de Lyme est positive en IgM et en IgG par ELISA et western blot : j'affirme une neuroborréliose et la traite sans effectuer de ponction lombaire.",
+      "La méningite borrélienne est confirmée par la ponction lombaire : j'utilise la ceftriaxone sans y associer de corticoïdes."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 204,
+    "question": "Un homme de 25 ans, chercheur de champignons, a des morsures de tiques fréquentes. La sérologie de Lyme est positive en IgG et IgM par technique ELISA, confirmée positive en western blot. Quel symptôme est très évocateur de la maladie de Lyme ?",
+    "options": [
+      "Un syndrome fébrile persistant inexpliqué par ailleurs",
+      "Un rhumatisme rhizomélique des membres supérieurs et inférieurs, symétrique",
+      "Des scapulalgies à recrudescence nocturne",
+      "Une polyarthrite distale symétrique des mains",
+      "Un syndrome inflammatoire biologique avec CRP à 25 mg/l"
+    ],
+    "correctAnswerIndex": 2
+  }
+]
