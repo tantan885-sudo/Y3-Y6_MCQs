@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "question": "Concernant l'hémiplégie corticale :",
+    "options": [
+      "L'hémiplégie corticale est proportionnelle",
+      "L'hémiplégie corticale est non proportionnelle et souvent associée à des signes neurologiques d'atteinte corticale (aphasie, troubles sensitifs, hémianopsie, ...)",
+      "L'hémiplégie corticale respecte toujours la face",
+      "L'hémiplégie corticale associe souvent une paralysie d'un nerf crânien",
+      "L'hémiplégie corticale ne touche que les membres"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "Concernant l'hémiplégie capsulaire (capsule interne) :",
+    "options": [
+      "L'hémiplégie capsulaire est proportionnelle",
+      "L'hémiplégie capsulaire est non proportionnelle et souvent associée à des signes neurologiques d'atteinte corticale (aphasie, troubles sensitifs, hémianopsie, ...)",
+      "L'hémiplégie capsulaire respecte toujours la face",
+      "L'hémiplégie capsulaire associe souvent une paralysie d'un nerf crânien",
+      "L'hémiplégie capsulaire ne touche que les membres"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Concernant l'hémiplégie du tronc cérébral :",
+    "options": [
+      "L'hémiplégie du tronc cérébral ne donne pas de trouble de conscience",
+      "L'hémiplégie du tronc cérébral est non proportionnelle et souvent associée à des signes neurologiques d'atteinte corticale (aphasie, troubles sensitifs, hémianopsie, ...)",
+      "L'hémiplégie au-dessus de la protubérance inférieure respecte toujours la face",
+      "L'hémiplégie du tronc cérébral associe souvent une paralysie d'un nerf crânien réalisant un syndrome alterne",
+      "L'hémiplégie du tronc cérébral ne touche que les membres"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 4,
+    "question": "Concernant l'étiologie de l'hémiplégie d'installation brutale en l'absence de contexte traumatique, à quelle étiologie préférentielle pensez-vous ?",
+    "options": [
+      "Tumeurs cérébrales",
+      "Abcès cérébral",
+      "Accident vasculaire cérébral",
+      "Hématome sous-dural chronique",
+      "Malformation vasculaire cérébrale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "En cas de suspicion d'un AVC, quel est l'examen morphologique indispensable de première intention à réaliser en urgence si l'état du malade le permet ?",
+    "options": [
+      "Électrocardiogramme (ECG)",
+      "Échocardiographie",
+      "Scanner cérébral sans injection",
+      "Radiographie du poumon",
+      "Écho-Doppler des vaisseaux du cou"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "En cas de suspicion d'un AVC, quelle est la décision à prendre (famille ou personnel de santé) ?",
+    "options": [
+      "Faire hospitaliser le patient en urgence dans une unité neurovasculaire",
+      "Garder le patient pour le soigner à la maison",
+      "Traiter par les médicaments traditionnels",
+      "Donner une perfusion de sérum glucosé",
+      "Faire abaisser rapidement la pression artérielle"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "Si l'athérosclérose est la cause d'un AVC ischémique et si le patient arrive trop tard, c'est-à-dire au-delà de 4 h 30 min, quel est le médicament spécifique à prescrire ?",
+    "options": [
+      "Neuroprotecteur",
+      "Anticoagulant",
+      "Antiagrégant plaquettaire",
+      "Antihypertenseur",
+      "Antibiotique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Si une cause cardiaque d'embolie est retrouvée, quel est le médicament spécifique à prescrire ?",
+    "options": [
+      "Neuroprotecteur",
+      "Anticoagulant",
+      "Antiagrégant plaquettaire",
+      "Antihypertenseur",
+      "Antibiotique"
+    ],
+    "correctAnswerIndex": 1
+  }
+]
