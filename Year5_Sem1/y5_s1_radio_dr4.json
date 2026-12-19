@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Concernant la tuberculose, quel est la triade radiologique caractéristique en scanner d’une méningite tuberculeuse ?",
+    "options": [
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’une hydrocéphalie et d’un infarctus artériel des noyaux gris centraux",
+      "évidence radiologique d’un rehaussement en anneau périphérique, d’une atrophie cérébrale et d’un infarctus artériel cérébraux",
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’une hydrocéphalie et d’une atrophie cérébrale",
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’une atrophie cérébrale et d’un rehaussement périphérique des lésions cérébrale multiples",
+      "évidence radiologique d’un rehaussement des méninges basilaires, d’un ramollissement cérébral et d’un œdème cérébral"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "concernant la maladie granulomateuse du SNC, laquelle est la plus fréquente ?",
+    "options": [
+      "tuberculome",
+      "sarcoïdose",
+      "coccidioidomycose",
+      "toxoplasmose",
+      "cryptococcose"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "l’examen radiologique de premier choix pour l’HSD aigu est",
+    "options": [
+      "CT sans injection de contraste",
+      "CT avec contraste",
+      "IRM",
+      "examen du LCR",
+      "Radiographie du crâne"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "concernant la maladie infectieuse du SNC, la plus fréquente lésion cérébrale calcifiée est",
+    "options": [
+      "abcès cérébral",
+      "encéphalite",
+      "tuberculome",
+      "méningite",
+      "empyème péri- cérébral"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "un enfant âgé de 5 ans avec oto- mastoïdite chronique droite présente une céphalée intense depuis une semaine. le CT avec injection de contraste donne une énorme lésion cérébrale hypodense centrale avec un rehaussement en anneau régulier dans l’hémisphère cérébelleux droit. Quelle est le diagnostic le plus possible ?",
+    "options": [
+      "astrocytome cérébelleux",
+      "kyste hydatique",
+      "abcès cérébelleux",
+      "tumeur kystique infecté",
+      "empyème cérébral"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "quelle est la complication secondaire constituant les caractères de gravité dans le traumatisme crânien ?",
+    "options": [
+      "HED énorme",
+      "Fractures du crâne avec enfoncement",
+      "Hémorragie méningée diffuse",
+      "Hydrocéphalie",
+      "Gonflement cérébral malin et œdème cérébral"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 7,
+    "question": "un garçon de 18mois est admis pour douleur abdominal paroxystique et selles sanglantes. Quel est l’examen en imagerie de premier choix vous voulez demander ?",
+    "options": [
+      "échographie abdominale",
+      "Radiographie ASP",
+      "CT abdominal",
+      "TOGD",
+      "Lavement opaque"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "échographie abdominale chez un enfant de 18mois avec douleur abdominal paroxystique et selles sanglantes a démontré une image en coupe d’oignon en transversale et image réniforme en longitudinale, quel est le diagnostic le plus possible ?",
+    "options": [
+      "Invagination intestinale aiguë",
+      "entérocolite",
+      "tumeur intestinale",
+      "appendicite aiguë",
+      "diverticulite de Mickel’s"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 9,
+    "question": "un nouveau-né âgé de 21 jours présente des vomissements lactés post-tétés avec une alcalose sanguine. Qu’est le diagnostic le plus possible ?",
+    "options": [
+      "malrotation intestinale",
+      "volvulus",
+      "sténose hypertrophique du pylore",
+      "sténose duodénale",
+      "reflux gastro-oesophagien"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "l’examen en imagerie de premier choix pour une suspicion d’une sténose hypertrophique du pylore est",
+    "options": [
+      "échographie abdominale",
+      "TOGD",
+      "ASP",
+      "IRM",
+      "CT abdominal"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
