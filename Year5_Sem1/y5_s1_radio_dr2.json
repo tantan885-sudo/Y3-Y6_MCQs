@@ -1,0 +1,552 @@
+[
+  {
+    "id": 1,
+    "question": "la cause de l’AVC hémorragique chez le sujet jeune:",
+    "options": [
+      "une hypertension artérielle chronique",
+      "une hypertension artérielle aiguë",
+      "une maladie mitrale",
+      "une malformation vasculaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 2,
+    "question": "AVC ischémique transitoire:",
+    "options": [
+      "une persistance de signe neurologique supérieur à 24heurs",
+      "une régression clinique inférieure à 24 heurs sans séquelle",
+      "une perte de circulation cérébrale typiquement supérieure à une heure",
+      "une zone d'hypodensité cérébrale en Scanner"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "AVC ischémique constitué:",
+    "options": [
+      "une zone d'hypodensité cérébrale en Scanner avec déficit neurologique >24heurs",
+      "une zone d'hyperdensité intra cérébrale",
+      "la cause est malformation vasculaire",
+      "une attente chez le sujet jeune"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "L'œdème de l'AVC ischémique est :",
+    "options": [
+      "œdème vasogénique",
+      "œdème cytotoxique",
+      "œdème interstitiel",
+      "apparition maximale dès l'accident"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "le zone de pénombre de l'AVC ischémique:",
+    "options": [
+      "irréversible",
+      "absence de perte de fonction et réversible",
+      "une perte de fonction avec réversible",
+      "non vue en scanner ou IRM"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Facteur de risque le plus fréquent de l'AVC ischémique:",
+    "options": [
+      "insuffisance cardiaque",
+      "malformation vasculaire",
+      "hypertension artérielle",
+      "sédentarité"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "L'hypodensité de l'AVC ischémique constitué:",
+    "options": [
+      "non systématisée",
+      "en doigt de gant",
+      "nette et systématisée avec effacement corticaux",
+      "de la substance blanche sans extension corticale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "AVC ischémique précoce:",
+    "options": [
+      "IRM plus mieux que scanner",
+      "IRM plus mieux que scanner avec hyposignal en séquence Flair",
+      "IRM plus mieux que scanner avec hypersignal en séquence Flair, diffusion etT2",
+      "Scanner plus performance que l'IRM"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "Leuco-araïose:",
+    "options": [
+      "hypodensité nette et systématisée",
+      "hypodensité des gyrus corticaux",
+      "hypodensité diffuse de substance blanche sans extension corticale",
+      "secondaire à une contraceptif"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "AVC hémorragique:",
+    "options": [
+      "toujours non gravité",
+      "la cause le plus fréquence est l'hypertension artérielle chronique et aiguë",
+      "hypodensité en scanner",
+      "hypersignal en T2*"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 11,
+    "question": "Après un traumatisme du rachis cervical, présence d'une paralysie radiale:",
+    "options": [
+      "une atteinte de la racine C3 à C5",
+      "une atteinte de la racine C6",
+      "une atteinte de la racine C7",
+      "une atteinte de la racine C8"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "Après un traumatisme du rachis, présence d'une tétraplégie avec anesthésie complète:",
+    "options": [
+      "une contusion de la moelle épinière",
+      "une section de la moelle épinière cervicale ou thoracique",
+      "un oedème de la moelle épinière",
+      "une sidération"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "Signe de radiographie d'une entorse grave du rachis cervical:",
+    "options": [
+      "un recouvrement articulaire < 50% avec écarte inter-épineux",
+      "un recouvrement articulaire > 50%",
+      "anthélistésis moins de 3,5 mm",
+      "lordose cervicale normale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "Une fracture du rachis:",
+    "options": [
+      "une fracture stable et instable sont toujours chirurgical",
+      "une fracture stable, c'est fracture de l'arc antérieur et postérieur",
+      "une fracture instable, c'est fracture de l'arc antérieur seul",
+      "une fracture instable, c'est fracture de l'arc antérieur et postérieur avec indication chirurgical"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 15,
+    "question": "Moyenne d'exploration en cas d'un traumatisme du rachis:",
+    "options": [
+      "IRM plus performance que scanner pour chercher une lésion osseuse",
+      "Scanner plus performance que IRM pour chercher une lésion médullaire",
+      "Scanner pour chercher une séquelle médullaire post traumatique",
+      "IRM pour chercher une lésion médullaire et une séquelle médullaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 16,
+    "question": "Traumatisme du rachis:",
+    "options": [
+      "plus atteint chez le sujet âgé",
+      "plus atteinte chez l'adulte jeune ( 15-40 ans)",
+      "Moins fréquente que la pathologie tumorale",
+      "atteint la femme plus que l'homme"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "Traumatisme du rachis:",
+    "options": [
+      "toujours présence d'une corrélation entre lésion osseuse et médullaire",
+      "pas toujours de corrélation entre lésion osseuse et médullaire",
+      "toujours donne une complication médullaire",
+      "un bon pronostic en cas de l'âge > 60 ans"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 18,
+    "question": "Complication tardive d'un traumatisme du rachis:",
+    "options": [
+      "une crise épileptique",
+      "Syringomyélie ou atrophie médullaire",
+      "atrophie musculaire",
+      "tumeur osseuse du corps vertébral"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "Indication en urgence en cas de traumatisme du rachis:",
+    "options": [
+      "syndrome infectieux",
+      "syndrome médullaire/ radiculaire",
+      "une suspicion d'une fracture osseuse",
+      "pour bilan neurologique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 20,
+    "question": "Œdème médullaire en IRM:",
+    "options": [
+      "hypersignal en T1",
+      "hyposignal en T2",
+      "hypersignal en T2 et hyposignal en T1",
+      "Absence de signal en T1 et T2"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 21,
+    "question": "Moyenne d'exploration de référence en cas d'un traumatisme crânien:",
+    "options": [
+      "Radiographie standard",
+      "Scanner cérébral sans ou avec injection",
+      "IRM cérébrale",
+      "Fluoroscopie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 22,
+    "question": "L'embarrure se caractérise:",
+    "options": [
+      "détachement osseux du crâne à l'extérieure",
+      "détachement d'un fragment osseux du crâne à l'intérieur",
+      "une hernie d'une partie encéphalique à l'extérieure",
+      "par toujours une indication chirurgicale"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "l'hématome est dans le stade aiguë:",
+    "options": [
+      "toujours hyperdense de densité entre 60-80 UH en scanner",
+      "isodense en scanner",
+      "hypodesne en scanner",
+      "hétérogène en scanner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 24,
+    "question": "l'hématome au stade séquelle:",
+    "options": [
+      "hypersignal T1",
+      "hypersignal T2",
+      "hyposignal en T1 et T2",
+      "hyposignal T1 et hypersignal en T2"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 25,
+    "question": "Hématome extra dural:",
+    "options": [
+      "Biconvexe et ne dépasse pas la suture par rupture de l'artère méningée moyenne",
+      "en croissant et ne dépasse pas la structure",
+      "par une rupture de la veine cérébrale",
+      "toujours chirurgicale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 26,
+    "question": "Hématome sous dural:",
+    "options": [
+      "Biconvexe et ne dépasse pas la suture par rupture de l'artère méningée moyenne",
+      "en croissant et dépasse la suture par rupture veine corticale ou sinus veineux",
+      "collection sanguine entre dure mère et table interne du crâne",
+      "toujours s'accompagne d'un mydriase."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "Hématome au stade chronique ( méthémoglobine libre):",
+    "options": [
+      "hyposignal en T1 et T2",
+      "hypersignal en T1 et T2",
+      "asignal en T1 et T2",
+      "Hypersignal T1 et hyposignal T2"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "Engagement sous falcoriel:",
+    "options": [
+      "Déviation des structures médianes avec dilatation ventriculaire contro-latérale",
+      "Effacement des citernes de la base",
+      "hypodensité du parenchyme cérébrale diffuse",
+      "Diminution de taille du ventricule"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 29,
+    "question": "Engagement amygdalien:",
+    "options": [
+      "Diminution de taille du ventricule",
+      "Effacement des citernes pré bulbaire et mieux visible sur le plan sagittale",
+      "Dilatation du 4ème ventricule",
+      "présence d'une mydriase"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 30,
+    "question": "Lésions axonales hémorragique post traumatique crânienne:",
+    "options": [
+      "Mieux visible en scanner cérébral",
+      "hyposignal en T2* en IRM cérébrale",
+      "Non vue en IRM cérébrale",
+      "Aspect cérébral normal en scanner et IRM"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 31,
+    "question": "Une bonne indication d'ASP debout:",
+    "options": [
+      "dans le cas d'une suspicion d'une perforation ou d'une occlusion",
+      "dans le cas d'une suspicion d'une ascite",
+      "dans le cas d'une suspicion d'une hémorragie digestive",
+      "dans le cas d'un bilan abdominal sans douleur"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 32,
+    "question": "Une bonne indication d'ASP couché:",
+    "options": [
+      "dans le cas d'une suspicion d'une perforation ou d'une occlusion",
+      "dans le cas d'une suspicion d'une ascite",
+      "dans le cas d'une suspicion d'une hémorragie digestive",
+      "dans le cas d'une suspicion d'une lithiase rénale symptomatique ou d'un CE"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 33,
+    "question": "Abdomen aiguë non traumatique:",
+    "options": [
+      "Une douleur abdominale qui persiste supérieur à quelques heurs avec défense",
+      "Une douleur abdominale dans quelques minutes",
+      "Une douleur abdominale minime sans contracture musculaire",
+      "toujours sans cause évidente décelable"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 34,
+    "question": "Méthode d'exploration simple et peut diagnostique d'étiologie de l'abdomen aiguë:",
+    "options": [
+      "Échographie abdomino-pelvienne",
+      "Scanner abdominal",
+      "IRM abdominal",
+      "Artériographie"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 35,
+    "question": "Scanner abdomino-pelvien d'un abdomen aiguë non traumatique",
+    "options": [
+      "toujours sans injection de produit de contraste",
+      "sans et/ou avec injection de produit de contraste",
+      "avec injection de produit de contraste",
+      "l'examen de fonction rénale (créatinine) n'est pas nécessaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 36,
+    "question": "Appendicite aiguë:",
+    "options": [
+      "appendice hypertrophié > 6mm de diamètre",
+      "appendice hypertrophié et non rehaussement après injection",
+      "appendice hypertrophié, peu détectée par l'échographie et rehaussé après injection",
+      "appendice non hypertrophié et non rehaussement après injection"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 37,
+    "question": "Une occlusion du grêle ou du colon :",
+    "options": [
+      "calibre du grêle > 2.5cm et du colon > 6cm en scanner",
+      "calibre du grêle = 2.5cm et du colon = 6cm en scanner",
+      "calibre du grêle < 2.5cm et du colon < 6cm en scanner",
+      "scanner abdomino-pelvien avec injection n'étant pas nécessaire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 38,
+    "question": "Cause plus fréquence (90%) de l'occlusion colique:",
+    "options": [
+      "Un bride adhérente",
+      "injection entéro-colique",
+      "abcès",
+      "Tumeur du colon"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 39,
+    "question": "Une perforation grastique:",
+    "options": [
+      "présence de croissant gazeux sur l'ASP debout",
+      "présence de pneumatose pariétale sur le scanner",
+      "présence de stercolith en échographie",
+      "présence des niveau hydrique sur l'ASP"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 40,
+    "question": "une ischémie artérielle aiguë mésentérique:",
+    "options": [
+      "segment digestif ischémique non rehaussé en scanner avec injection",
+      "Dilatation du segment digestif ischémique",
+      "Diminution du calibre avec rehaussement normal du segment ischémique",
+      "cause par une occlusion de quelques minutes de perfusion"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 41,
+    "question": "L'étiologie d'une sciatique commune plus fréquence :",
+    "options": [
+      "une tumeur intra canal lombaire",
+      "une inflammatoire",
+      "une hernie discale",
+      "un traumatisme du rachis lombaire"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 42,
+    "question": "Le diagnostic positif d'une sciatique basé sur:",
+    "options": [
+      "un examen para-clinique biologique",
+      "des signes cliniques",
+      "le scanner du rachis",
+      "IRM du rachis"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 43,
+    "question": "la radiographie du rachis lombaire dans le contexte d'une sciatique:",
+    "options": [
+      "recherche d'une hernie discale",
+      "recherche des signes ostéo-discarthrose",
+      "recherche d'une tumeur intra canal lombaire",
+      "recherche d'une infection du rachis"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 44,
+    "question": "Une hernie discale postérieure paramédian gauche en L4/L5:",
+    "options": [
+      "atteinte racine L4 gauche",
+      "atteinte racine L5 gauche toujours",
+      "atteinte racines L4 et L5 gauche",
+      "atteinte racines L5 gauche et S1 gauche si une grosse saillie discale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 45,
+    "question": "indication d'une myélographie:",
+    "options": [
+      "dans contexte d'une sciatique rebelle au traitement",
+      "dans contexte d'une sciatique hyperalgique",
+      "dans contexte d'une discordance entre signes cliniques et IRM lombaire",
+      "dans contexte d'une sciatique paralysante"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 46,
+    "question": "Signes indirect dans le pathologie discale dans radiographie standard:",
+    "options": [
+      "Un pincement discal",
+      "vide discal",
+      "ostéophytes",
+      "un pincement discal, vide discal, ostéophytes et listel marginal éversé"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 47,
+    "question": "Disque normal:",
+    "options": [
+      "hypersignal en T2, hyposignal en T1",
+      "hypersignal en T1",
+      "hyposignal en T2",
+      "asignal en T1 et T2"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 48,
+    "question": "Dégénérescence discale:",
+    "options": [
+      "asignal en T1 et T2",
+      "hypersignal T2 et T1",
+      "hypersignal T2",
+      "non vue en IRM"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 49,
+    "question": "Spondylolisthésis :",
+    "options": [
+      "glissement latéral du corps vertébral",
+      "écartement de l'apophyse épineux",
+      "glissement vers l'avant d'un corps vertébral par rapport du vertébral sous jacent",
+      "toujours par rupture isthmique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 50,
+    "question": "Méthode d'exploration le plus performance d'une sciatique:",
+    "options": [
+      "Radiographie standard",
+      "Scanner du rachis",
+      "IRM du rachis",
+      "Myélographie"
+    ],
+    "correctAnswerIndex": 2
+  }
+]
