@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "question": "Quelles anomalies sont observées habituellement à la numération formule sanguine dans la fièvre typhoïde ?",
+    "options": [
+      "Leuconeutropénie",
+      "Neutrophilie",
+      "Hyperleucocytose",
+      "Hyperéosinophilie",
+      "Lymphocytose"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Le meilleur examen pour faire le diagnostic de fièvre typhoïde au début est :",
+    "options": [
+      "La numération formule sanguine",
+      "L'électrocardiogramme",
+      "Le sérodiagnostic de Widal",
+      "Le prélèvement de gorge",
+      "Aucune des réponses précédentes n'est exacte"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Après traitement correct d'une fièvre typhoïde, un sujet reste porteur de salmonelle. Que doit-on rechercher ?",
+    "options": [
+      "Un abcès splénique",
+      "Une lithiase biliaire",
+      "Un ulcère de l'estomac",
+      "Un diverticule de Meckel",
+      "Un abcès appendiculaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Au cours d'une fièvre typhoïde, quels sont les signes ou complications qui relèvent de l'inondation endotoxinique de l'organisme ?",
+    "options": [
+      "Bradycardie",
+      "Perforations digestives",
+      "Tuphos",
+      "Splénomégalie",
+      "Collapsus cardio-vasculaire"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "Un traitement efficace des fièvres typhoïdes peut être réalisé par :",
+    "options": [
+      "Pénicilline G",
+      "Ampicilline",
+      "Ofloxacine",
+      "Sulfaméthoxazole - triméthoprime",
+      "Gentamicine"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Un traitement efficace des fièvres typhoïdes peut être réalisé par :",
+    "options": [
+      "Ceftriaxone",
+      "Ampicilline",
+      "Doxycycline",
+      "Sulfaméthoxazole - triméthoprime",
+      "Péfloxacine"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "Quel est l'élément de diagnostic de certitude positif au cours du premier septénaire de la fièvre typhoïde ?",
+    "options": [
+      "Vitesse de sédimentation",
+      "Hémogramme",
+      "Hémoculture",
+      "Coproculture",
+      "Sérodiagnostic de Widal et de Wright"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Quelles sont les deux propriétés essentielles que doit présenter un antibiotique pour être efficace dans le traitement de la fièvre typhoïde ?",
+    "options": [
+      "Se concentrer dans le système nerveux splanchnique",
+      "Se concentrer dans les ganglions lymphatiques et dans la lymphe",
+      "Se concentrer dans le plancher du IVème ventricule cérébral",
+      "S'éliminer sous forme active dans la bile",
+      "S'éliminer dans les urines"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "La fièvre typhoïde est une maladie du péril fécal qui :",
+    "options": [
+      "Se transmet par voie sexuelle",
+      "Se transmet par voie entérale",
+      "Se transmet par voie parentérale",
+      "Est à l'origine d'une bactériémie à point de départ lymphatique",
+      "Se manifeste par des vésicules en bouquet"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 10,
+    "question": "Les complications de la fièvre typhoïde sont :",
+    "options": [
+      "De type endotoxinique",
+      "Dues à un plasmodium",
+      "Dues à la consommation de laitages crus non pasteurisés",
+      "De type thrombophlébitique",
+      "À l'origine d'une contamination par transfusion"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Au 2ème septénaire, le tableau clinique de la fièvre typhoïde associe :",
+    "options": [
+      "Fièvre, ictère, diarrhées, splénomégalie, convulsions",
+      "Fièvre, syndrome méningé, constipation",
+      "Fièvre, hémorragies digestives, hépatomégalie",
+      "Fièvre, tuphos, taches rosées lenticulaires, diarrhées, pouls dissocié, splénomégalie",
+      "Fièvre, convulsions, diarrhées"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 12,
+    "question": "En cas de suspicion de méningite et de purpura fulminans, quel examen bactériologique demandez-vous ?",
+    "options": [
+      "Culture de prélèvement de la gorge",
+      "Biopsie cutanée purpurique pour examen bactériologique",
+      "Sérologie",
+      "Coproculture",
+      "Hémoculture et ponction lombaire exploratrice"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 13,
+    "question": "Le mode de transmission de la méningite à méningocoque est :",
+    "options": [
+      "Indirect par des sécrétions nasales",
+      "Direct par des sécrétions respiratoires ou salivaires à courte distance interhumaine",
+      "Par les matières fécales",
+      "Par voie sanguine",
+      "Direct par les urines"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "Tous les cas suspects d'infection à méningocoques doivent :",
+    "options": [
+      "Être suivis au cabinet médical",
+      "Être admis au dispensaire",
+      "Recevoir un traitement ambulatoire à la maison",
+      "Être admis à l'hôpital de référence",
+      "Ne nécessiter aucun suivi"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 15,
+    "question": "Le sérodiagnostic de Widal-Félix est une réaction :",
+    "options": [
+      "De fixation du complément",
+      "D'agglutination conditionnée (indirecte)",
+      "De précipitation",
+      "D'immunofluorescence",
+      "D'agglutination directe"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 16,
+    "question": "Quelles anomalies sont observées habituellement à la numération formule sanguine dans la fièvre typhoïde ?",
+    "options": [
+      "Leuconeutropénie",
+      "Neutrophilie",
+      "Hyperleucocytose",
+      "Hyperéosinophilie",
+      "Lymphocytose"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
