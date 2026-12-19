@@ -1,0 +1,391 @@
+[
+  {
+    "id": 1,
+    "question": "Parmi les réponses ci-dessous, quel est le facteur de risque principal de la glomérulopathie diabétique ?",
+    "options": [
+      "Dyslipidémie",
+      "Obésité",
+      "HTA",
+      "Le mauvais équilibre chronique de la glycémie",
+      "Sédentarité"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 2,
+    "question": "Au stade I de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "Lésions rénales histologiques sans traduction clinique",
+      "Pas de lésions histologiques, pression artérielle normale",
+      "HTA volodépendante",
+      "Croissance annuelle de 20 à 50 %",
+      "Augmentation de la filtration glomérulaire"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Au stade II de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "Pas de lésions histologiques, pression artérielle normale",
+      "Obstructions glomérulaires",
+      "Lésions rénales histologiques sans traduction clinique",
+      "Augmentation de la filtration glomérulaire",
+      "Albuminurie normale < 20 μg/min ou 30 mg/24h"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 4,
+    "question": "Au stade III de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "Albuminurie normale < 20 μg/min ou 30 mg/24h",
+      "Filtration glomérulaire < 10 ml/min",
+      "Augmentation de la filtration glomérulaire de 20 à 40 %",
+      "Obstructions glomérulaires",
+      "Augmentation annuelle de la pression artérielle de 3 à 4 mmHg (micro HTA)"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 5,
+    "question": "Au stade IV de la néphropathie diabétique, parmi les propositions suivantes, quelle est la proposition qui est vraie ?",
+    "options": [
+      "HTA volodépendante, filtration glomérulaire < 10 ml/min",
+      "Augmentation de la filtration glomérulaire",
+      "Néphropathie incipiens",
+      "Augmentation de la filtration glomérulaire de 20 à 40 %",
+      "Albuminurie (> 20 μg/min ou 30 mg/24h, soit environ 20 mg/l)"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Une patiente de 75 ans est entrée pour son diabète de type II évoluant depuis 20 ans. À l'examen on trouve : augmentation de la filtration glomérulaire, albuminurie > 20 μg/min (ou > 30 mg/24h) (croissance annuelle de 20 à 50 %), augmentation annuelle de la pression artérielle de 3 à 4 mmHg (micro HTA). Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "Une patiente de 55 ans est entrée pour son diabète de type II évoluant depuis 25 ans. À l'examen on trouve : obstructions glomérulaires, filtration glomérulaire < 10 ml/min, HTA volodépendante. Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "Une patiente de 49 ans est entrée pour son diabète de type II évoluant depuis 10 ans. À l'examen on trouve : pas de lésions histologiques, pas de signes cliniques, pression artérielle normale, albuminurie normale (< 20 μg/min ou 30 mg/24h), augmentation de la taille des 2 reins et du volume glomérulaire. Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 9,
+    "question": "Une patiente de 53 ans est entrée pour son diabète de type II évoluant depuis 16 ans. À l'examen on trouve : lésions rénales histologiques sans traduction clinique. Quel est le stade de la néphropathie diabétique chez cette patiente ?",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "On évoque le diagnostic de néphropathie diabétique lorsque la microalbuminurie est en valeur de :",
+    "options": [
+      "< 20 mg/24h",
+      "> 10 mg/24h",
+      "> 30 mg/24h (ou 20 μg/min)",
+      "Égale à 22 mg/24h"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "Au stade de néphropathie incipiens ou stade III, la clairance de la créatinine :",
+    "options": [
+      "Commence à décroître",
+      "Est augmentée (jusqu'à 200 ml/mn)",
+      "Hyperfiltration glomérulaire",
+      "Microalbuminurie est de 30 mg/24h",
+      "La clairance de la créatinine a une valeur normale"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 12,
+    "question": "Le diagnostic de néphropathie diabétique est certain en cas de :",
+    "options": [
+      "Protéinurie croissante succédant à une microalbuminurie croissante, présence d'une HTA au stade de protéinurie",
+      "Glomérulopathies membraneuses, à IgA, post-streptococciques",
+      "Prostatite chronique, médicaments",
+      "Sténose bilatérale de l'artère rénale avec HTA d'aggravation brutale",
+      "Augmentation importante de la créatininémie sous IEC"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Concernant la surveillance du traitement et son efficacité clinique, parmi les propositions suivantes, laquelle est vraie ?",
+    "options": [
+      "TA, poids, créatininémie",
+      "HbA1c, microalbuminurie ou protéinurie sur urines de 24h",
+      "Recherche OMI, ionogramme sanguin",
+      "Protéinurie sur urines de 24h, TA, poids",
+      "TA, poids, recherche OMI"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 14,
+    "question": "Il faut arrêter le traitement par metformine chez le sujet diabétique de type II lorsque la clairance est à :",
+    "options": [
+      "> 200 ml/mn",
+      "> 100 ml/mn",
+      "= 60 ml/mn",
+      "< 30 ml/mn",
+      "< 150 ml/mn"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 15,
+    "question": "Principaux signes de rétinopathie (à l'examen du fond d'œil et/ou à l'angiographie) : au cours de la rétinopathie non proliférante nous montre :",
+    "options": [
+      "Hémorragies intrarétiniennes",
+      "Néovaisseaux (+ ou -)",
+      "Dilatations veineuses",
+      "Microanévrismes, hémorragies punctiformes, occlusions capillaires, exsudats durs (circinés)",
+      "Exsudats cotonneux"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 16,
+    "question": "Principaux signes de rétinopathie (à l'examen du fond d'œil et/ou à l'angiographie) : au cours de la rétinopathie proliférante nous montre :",
+    "options": [
+      "Microanévrismes",
+      "Hémorragies punctiformes",
+      "Occlusions capillaires",
+      "Exsudats durs (circinés)",
+      "Hémorragies intrarétiniennes"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 17,
+    "question": "Les symptômes de la gastroparésie diabétique sont les suivants, quelle est la réponse qui n'est pas vraie ?",
+    "options": [
+      "Douleur abdominale vive et insupportable",
+      "Douleur de l'épigastre",
+      "Une sensation de réplétion avec nausées et vomissements",
+      "Des épisodes de diarrhée, le transit est normal, ni douleur, ni ténesme",
+      "Ou se caractérise même par une constipation"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "Monsieur D, âgé de 65 ans, diagnostiqué depuis 10 ans d'un diabète de type 2, sa glycémie est incontrôlable. À quel taux de LDL-cholestérol doit-il être traité ?",
+    "options": [
+      "LDL-cholestérol = 120 g/l",
+      "LDL-cholestérol = 140 g/l",
+      "LDL-cholestérol = 100 g/l",
+      "LDL-cholestérol < 1 g/l",
+      "LDL-cholestérol = 190 g/l"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "Sa femme rapporte que son mari se plaignait de problèmes abdominaux fréquents. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Au niveau des coronaires",
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 20,
+    "question": "Monsieur X, âgé de 55 ans, diagnostiqué depuis 15 ans d'un diabète de type 2, sa glycémie est incontrôlable, il se plaignait de crises d'angor fréquentes. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales",
+      "Au niveau des coronaires"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 21,
+    "question": "Monsieur X, âgé de 55 ans, diagnostiqué depuis 14 ans d'un diabète de type 2, sa glycémie est incontrôlable, il se plaignait de problèmes d'érection. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales",
+      "Au niveau des coronaires"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 22,
+    "question": "Monsieur X, âgé de 45 ans, diagnostiqué depuis 10 ans d'un diabète de type 2, sa glycémie est incontrôlable, il se plaignait de HTA. Quelle artère voit sa lumière obstruée progressivement, et quel est l'aboutissement de ce processus ?",
+    "options": [
+      "Les artères à destinée digestive (insuffisance ou infarctus mésentérique)",
+      "Les artères à destinée pelvienne",
+      "Les artères des membres inférieurs",
+      "Les artères rénales",
+      "Au niveau des coronaires"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 23,
+    "question": "Une patiente présente un syndrome néphrotique avec les résultats paracliniques suivants : protéinurie, œdème. Quel type de dyslipidémie présente-t-elle ?",
+    "options": [
+      "Hypertriglycéridémie",
+      "Hypertriglycéridémie/hyperlipidémie mixte",
+      "Hyperlipidémie mixte",
+      "Hypercholestérolémie",
+      "Cholestase"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 24,
+    "question": "Un patient présente une insuffisance rénale chronique avec une créatinine sérique élevée. Quel type de dyslipidémie présente-t-il ?",
+    "options": [
+      "Hyperlipidémie mixte",
+      "Hypertriglycéridémie",
+      "Cholestase",
+      "Hypercholestérolémie",
+      "Hyperlipidémie mixte/hypertriglycéridémie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 25,
+    "question": "Une patiente en hypothyroïdie présente les résultats suivants : TSH élevée = 6 uUI/ml (valeurs de référence : 0,27 – 4,20 uUI/ml), T4 et T3 basses. Quel type de dyslipidémie présente-t-elle ?",
+    "options": [
+      "Hyperlipidémie mixte",
+      "Hypertriglycéridémie",
+      "Hypercholestérolémie/hyperlipidémie mixte/cholestase",
+      "Hyperlipidémie mixte/hypertriglycéridémie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 26,
+    "question": "À l'examen de laboratoire, on trouve les types hypercholestérolémie/hyperlipidémie mixte/cholestase. Quelle est leur étiologie ? (une seule réponse correcte)",
+    "options": [
+      "Cholestase",
+      "Insuffisance rénale chronique",
+      "Hypothyroïdie",
+      "Diabète",
+      "HTA"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 27,
+    "question": "Quel type de dyslipidémie est secondaire à un syndrome néphrotique ?",
+    "options": [
+      "Hypertriglycéridémie",
+      "Hypercholestérolémie",
+      "Hyperlipidémie mixte",
+      "Chylomicronémie",
+      "HypoHDL"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 28,
+    "question": "Vous avez un patient qui présente 3 facteurs de risque. À quelle valeur de LDL-cholestérol doit-il être traité ?",
+    "options": [
+      "2,5 g/l",
+      "3 g/l",
+      "0,45 g/l",
+      "1,3 g/l",
+      "1 g/l"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "Une autre patiente âgée de 65 ans, diabétique depuis 5 ans. À quelle valeur de LDL-cholestérol doit-elle être traitée ?",
+    "options": [
+      "≥ 1 g/l",
+      "2 g/l",
+      "1,9 g/l",
+      "1,6 g/l",
+      "1,3 g/l"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 30,
+    "question": "Il y a une seule proposition vraie : laquelle montre un bon facteur de protection pour les patients qui présentent une dyslipidémie ?",
+    "options": [
+      "Triglycéridémie",
+      "LDL-cholestérol",
+      "HDL-cholestérol = 60 mg/l",
+      "HDL-cholestérol < 0,35 g/l",
+      "Cholestérol/HDL-cholestérol = 4,5"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 31,
+    "question": "Sous antibiothérapie, le traitement de votre patient atteint de spondylite et sacro-coxite infectieuses est bien considéré. Quels sont les marqueurs les plus spécifiques et les plus faciles, considérés par tous les praticiens ?",
+    "options": [
+      "L'hyperleucocytose est diminuée",
+      "La VS est diminuée",
+      "La douleur persiste",
+      "La température, la douleur et l'état général sont améliorés"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 32,
+    "question": "Quel phénomène donne une enthésopathie ?",
+    "options": [
+      "Hyperuricémie",
+      "Infection virale de l'articulation",
+      "Arthrose des articulations",
+      "Arthrite réactionnelle",
+      "Arthrite infectieuse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 33,
+    "question": "Quel type de lipoprotéine a le contenu le plus riche en triglycérides ? (une seule réponse la plus correcte)",
+    "options": [
+      "VLDL",
+      "Les HDL",
+      "LDL",
+      "IDL",
+      "Les chylomicrons"
+    ],
+    "correctAnswerIndex": 4
+  }
+]
