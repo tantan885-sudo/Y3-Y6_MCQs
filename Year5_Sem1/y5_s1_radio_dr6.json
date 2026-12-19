@@ -1,0 +1,455 @@
+[
+  {
+    "id": 1,
+    "question": "Quelle est la méthode de la première intention de l’imagerie utile de l’examen dans les pathologies ostéo-articulaires?",
+    "options": [
+      "Echographie.",
+      "Radiographie standard",
+      "Tomodensitométrie (TDM)",
+      "Imagerie par résonance magnétique (IRM)",
+      "Arthrographie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "La radiographie est utilisée:",
+    "options": [
+      "Vibration dont la fréquence est trop élevée",
+      "Radioactive",
+      "Energie de proton X",
+      "Résonance magnétique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Question La tomodensitométrie, la fenêtre osseuse: QRU",
+    "options": [
+      "La fenêtre large",
+      "La fenêtre étroite",
+      "La fenêtre pour l’analyse des structures tissulaires",
+      "La fenêtre pour utiliser avec le produit de contraste iodé"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Au principe, quel atome principal que l’on utiliser a l’IRM?",
+    "options": [
+      "Azote",
+      "Hydrogène",
+      "Oxygène",
+      "Calcium"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "En général petit grain créé l’image en 2D, c’est",
+    "options": [
+      "Digital",
+      "Pixel",
+      "Numérique",
+      "Voxel"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 6,
+    "question": "En général, on utile le produit de contraste pour:",
+    "options": [
+      "Bien analysé les images de la lésion",
+      "Bien rehaussement de la lésion",
+      "Bien opacification des vaisseaux",
+      "Bien consommation des énergies"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "Aspect d’une image de cartilage articulaire",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Aspect d’une image de périoste",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "Os compact cortical",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hypo dense au scanner"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "Os spongieux",
+    "options": [
+      "Hypo dense a la radiographie",
+      "Hyper dense a la radiographie",
+      "Transparent a la radiographie",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Os compact cortical",
+    "options": [
+      "Signal élevé en IRM",
+      "Même signal en IRM",
+      "Pas signal en IRM",
+      "Hypo dense au scanner"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "Os spongieux",
+    "options": [
+      "Signal élevé en IRM",
+      "Même signal en IRM",
+      "Pas signal en IRM",
+      "Hyper dense au scanner"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Aspect de l’image de cartilage articulaire",
+    "options": [
+      "Radio transparent.",
+      "Radio condensant.",
+      "Dense en TDM",
+      "Signal élevé en IRM"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "Aspect de l’igame de l’os compact cortical",
+    "options": [
+      "Radio transparent.",
+      "Radio condensant.",
+      "Hypo dense en TDM",
+      "Signal élevé en IRM"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 15,
+    "question": "Aspect de l’image de l’os spongieux médullaire",
+    "options": [
+      "Radio condensant",
+      "Dense en TDM",
+      "Pas de signal en IRM",
+      "Signal élevé en IRM"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 16,
+    "question": "On distingue un os long en trois parties",
+    "options": [
+      "Spongieux, corticale et médullaire.",
+      "Corticale, médullaire et périoste.",
+      "Os compact, périoste et cartilage.",
+      "Epiphyse, métaphyse et diaphyse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 17,
+    "question": "Quelle technique radiographique est la meilleure ?",
+    "options": [
+      "Digital Radiographie (DR)",
+      "Computer Radiographie (CR)",
+      "Radiographie Analogique",
+      "Radiographie coupe écran-film"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 18,
+    "question": "Cartilage de conjugaison (ou physe) situé entre",
+    "options": [
+      "Corticale et médullaire",
+      "Corticale et périoste",
+      "Diaphyse et métaphyse",
+      "Epiphyse et métaphyse"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Question Fracture diaphysaire des os long : QRU",
+    "options": [
+      "Après l’épiphyse, c’est la diaphyse",
+      "Après le cartilage de croissance, c’est la diaphyse",
+      "Après la métaphyse, c’est la diaphyse",
+      "Après le cartilage articulaire, c’est la diaphyse"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 20,
+    "question": "Question Fracture parcellaire : QRU",
+    "options": [
+      "Fracture diaphysaire",
+      "Fracture métaphysaire",
+      "Fracture épiphysaire",
+      "Fracture de cartilage de croissant"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 21,
+    "question": "Fracture engrenée",
+    "options": [
+      "Diaphyse",
+      "Corps vertébraux",
+      "Cartilage de croissant",
+      "Fracture chez l’enfant"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 22,
+    "question": "Ce qu’il n’est de déplacement de la fracture diaphysaire?",
+    "options": [
+      "Baïonnette",
+      "Engrenée",
+      "Angulation",
+      "Rotation"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "Combiens clichés minimum doit être de réaliser pour la fracture diaphysaire ?",
+    "options": [
+      "Un",
+      "Deux",
+      "Trois",
+      "Quatre"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 24,
+    "question": "Quel examen de l’imagerie de première intention pour la fracture diaphysaire ?",
+    "options": [
+      "Echographie",
+      "Radiographie",
+      "Tomodensitométrie",
+      "Imagerie par résonance magnétique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 25,
+    "question": "Quelle fracture est plus fréquence dans le traumatisme de l’épaule sur le sujet âgé?",
+    "options": [
+      "Fracture de la claviculaire",
+      "Fracture de l’omoplate",
+      "Fracture de l’extrémité proximale de l’humérus",
+      "Fracture de l’acromion"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 26,
+    "question": "Quelle fracture peut donner une ostéonécrose aseptique de la tête fémorale ?",
+    "options": [
+      "Fracture sous capitale",
+      "Fracture inter trochantérienne",
+      "Fracture per trochantérienne",
+      "Fracture de l’aile iliaque"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 27,
+    "question": "Luxation est la plus fréquente de l’épaule, c’est",
+    "options": [
+      "En arrière",
+      "Antero-interne",
+      "Inferieure",
+      "Vers le haut"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "Quelle fracture n’est pas de fracture complexe?",
+    "options": [
+      "Fracture multi fragmentaire",
+      "Fracture ouverte",
+      "Fracture articulaire",
+      "Fracture engrenée"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 29,
+    "question": "Question Evaluation et prise en change initiale: traumatisme des membres",
+    "options": [
+      "Image radiologique en micro géode mouchetée, c’est une complication post traumatique de",
+      "Infection",
+      "Ostéonécrose aseptique",
+      "Algodystrophie",
+      "Cal vicieux"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 30,
+    "question": "Lacune dans le processus destructif",
+    "options": [
+      "Zone riche en calcium",
+      "Zone sans calcium",
+      "Zone de néo-ostéogenèse",
+      "Zone de réaction périostée"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 31,
+    "question": "Vertèbre d’ivoire, c’est",
+    "options": [
+      "Tumeur bénigne",
+      "Tumeur primitive",
+      "Tumeur secondaire",
+      "Lésion banale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 32,
+    "question": "Tumeur bénigne ostéogénique",
+    "options": [
+      "Ostéochondrome",
+      "Ostéome",
+      "Ostéosarcome",
+      "Chondrome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 33,
+    "question": "Tumeur bénigne vasculaire",
+    "options": [
+      "Lymphome primitif",
+      "Lymphangiome",
+      "Hodgkin",
+      "Sarcome d’Ewing"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 34,
+    "question": "Tumeur bénigne cartilagineuse",
+    "options": [
+      "Ostéochondrome",
+      "Ostéoblastome",
+      "Ostéome",
+      "Chondrosarcome"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 35,
+    "question": "Tumeur de l’hémopathie",
+    "options": [
+      "Sarcome d’Ewing",
+      "Sarcome parostéal",
+      "Sarcome périosté",
+      "Sarcome des tissus mous"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 36,
+    "question": "Tumeur maligne vasculaire",
+    "options": [
+      "Lymphome primitif",
+      "Lymphangiome",
+      "Hémangiome",
+      "Angiosarcome"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 37,
+    "question": "Tumeur bénigne conjonctive",
+    "options": [
+      "Lymphangiome",
+      "Lipome",
+      "Hémangiome",
+      "Dysplasie fibreuse"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 38,
+    "question": "Pseudotumeurs",
+    "options": [
+      "Lipome",
+      "Fibrome",
+      "Neurofibrome",
+      "Myosite ossifiant"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 39,
+    "question": "Densité de liquide",
+    "options": [
+      "- 2000 UH",
+      "- 100 UH",
+      "+ 5 UH",
+      "+ 100 UH"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 40,
+    "question": "Densité de graisse",
+    "options": [
+      "- 2000 UH",
+      "- 100 UH",
+      "+ 5 UH",
+      "+ 100 UH"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 41,
+    "question": "Densité de l’air",
+    "options": [
+      "- 2000 UH",
+      "- 100 UH",
+      "+ 5 UH",
+      "+ 100 UH"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
