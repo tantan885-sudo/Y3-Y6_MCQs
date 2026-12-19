@@ -1,0 +1,325 @@
+[
+  {
+    "id": 1,
+    "question": "La bilharziose est une maladie causée par les schistosomes. Dans quelle région du Cambodge existe-t-elle ?",
+    "options": [
+      "Kampot et Kep",
+      "Prey Veng et Svay Rieng",
+      "Siem Reap et Kampong Thom",
+      "Stung Treng et Kratie",
+      "Koh Kong et Sre Ambil"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 2,
+    "question": "Le mollusque hôte intermédiaire de la bilharziose à S. japonicum appartient au genre :",
+    "options": [
+      "Oncomelania",
+      "Bulinus",
+      "Biomphalaria",
+      "Lymnea",
+      "Tricula"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Selon l'épidémiologie, les groupes suivants sont à risque pour cette maladie, sauf un :",
+    "options": [
+      "Les enfants (baignades)",
+      "Les femmes (lessive, corvée d'eau)",
+      "Les nourrissons",
+      "Les cultivateurs et les personnels agricoles travaillant sur des terres inondées ou irriguées sont particulièrement exposés",
+      "Les touristes le sont occasionnellement"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 4,
+    "question": "La bilharziose urinaire se retrouve :",
+    "options": [
+      "En Polynésie",
+      "Aux Antilles",
+      "En Asie du Sud-Est",
+      "En Afrique",
+      "En Amérique du Sud"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 5,
+    "question": "Les manifestations urinaires (hématurie) sont causées par quel schistosome ?",
+    "options": [
+      "Schistosoma mansoni",
+      "Schistosoma haematobium",
+      "Schistosoma intercalatum",
+      "Schistosoma japonicum",
+      "Schistosoma mekongi"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 6,
+    "question": "La bilharziose intestinale est causée par :",
+    "options": [
+      "Schistosoma mansoni et Schistosoma intercalatum",
+      "Schistosoma mekongi et japonicum",
+      "Schistosoma haematobium",
+      "Schistosoma japonicum",
+      "Schistosoma mekongi"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "La fièvre de Katayama est une phase d'état de quelle maladie ?",
+    "options": [
+      "Filariose",
+      "Onchocercose",
+      "Loase",
+      "Dracunculose",
+      "Bilharziose"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 8,
+    "question": "Les manifestations cutanées de la bilharziose peuvent, sauf une :",
+    "options": [
+      "Être dues à une embolisation aberrante d'œufs",
+      "S'observer au cours de la phase d'invasion",
+      "S'observer au cours de la phase d'état",
+      "Être dues à une réaction allergique",
+      "Évoquer un syndrome de larva migrans"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 9,
+    "question": "Dans la bilharziose à la phase d'état, l'essentiel du pouvoir pathogène est dû à :",
+    "options": [
+      "L'action mécanique des parasites adultes",
+      "L'action des toxines élaborées par les parasites adultes",
+      "La présence d'œufs dans les tissus",
+      "La migration sous-cutanée des formes larvaires",
+      "L'hématophagie des parasites adultes"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "Quelle est la question la plus pertinente à poser à un patient chez lequel vous suspectez une bilharziose en phase d'invasion ?",
+    "options": [
+      "Avez-vous consommé des crudités ou des fruits non épluchés ?",
+      "Vous êtes-vous baigné en eau douce ?",
+      "Avez-vous eu des rapports sexuels non protégés ?",
+      "Vous êtes-vous protégé contre les piqûres de moustiques ?",
+      "Avez-vous bu de l'eau non traitée ?"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 11,
+    "question": "Quels sont les examens les plus utiles pour le diagnostic d'une bilharziose en phase d'invasion ?",
+    "options": [
+      "Recherche des œufs dans les urines",
+      "Recherche des œufs dans les selles",
+      "Sérologie bilharzienne et numération formule sanguine",
+      "Examen des selles et PCR",
+      "Radiographie abdominale"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "Le diagnostic de certitude de la bilharziose uro-génitale repose sur la recherche des œufs :",
+    "options": [
+      "Dans les urines de 24 heures et sur biopsie rectale",
+      "Dans les urines de début de miction",
+      "Sur hémoculture et formule sanguine",
+      "En uroculture et coproculture",
+      "Sur un frottis du col utérin"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Les complications majeures de la bilharziose hépatique sont les suivantes, sauf :",
+    "options": [
+      "Hypersplénisme",
+      "Hypertension portale",
+      "Rupture de varices œsophagiennes",
+      "Ascite",
+      "Surinfection bactérienne intestinale"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 14,
+    "question": "Le traitement médical des bilharzioses repose sur :",
+    "options": [
+      "Métronidazole (Flagyl®)",
+      "Kétoconazole (Nizoral®)",
+      "Flubendazole (Fluvermal®)",
+      "Atovaquone-proguanil (Malarone®)",
+      "Praziquantel (Biltricide®)"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "La transmission de la filariose à Loa loa est assurée :",
+    "options": [
+      "Par voie orale",
+      "Par piqûre de moustiques",
+      "Par piqûre de Culex",
+      "Par pénétration cutanée de cercaires",
+      "Par un Chrysops"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 16,
+    "question": "Quelle est la manifestation clinique de la filariose lymphatique ?",
+    "options": [
+      "Hépatomégalie",
+      "Splénomégalie",
+      "Hématurie",
+      "Raideur de la nuque",
+      "Hydrocèle"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 17,
+    "question": "Parasitose dans laquelle les parasites pénètrent par voie transcutanée :",
+    "options": [
+      "Amibiase",
+      "Ascaridiose",
+      "Bilharziose / schistosomiase",
+      "Filarioses",
+      "Loa loa"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "La piqûre d'anophèle ou de Culex peut transmettre :",
+    "options": [
+      "La bilharziose",
+      "La filariose lymphatique",
+      "Les trypanosomiases",
+      "La leishmaniose"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "L'éléphantiasis et l'hydrocèle sont les manifestations de quelle maladie ?",
+    "options": [
+      "Bilharziose",
+      "Loase",
+      "Onchocercose",
+      "Dracunculose",
+      "Filariose lymphatique"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 20,
+    "question": "Quel est l'hôte intermédiaire de la dracunculose ?",
+    "options": [
+      "La simulie",
+      "L'anophèle",
+      "Aedes",
+      "Mollusque",
+      "Cyclops"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 21,
+    "question": "Quel est l'hôte intermédiaire de l'onchocercose ?",
+    "options": [
+      "La simulie",
+      "L'anophèle",
+      "Aedes",
+      "Mollusque",
+      "Cyclops"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 22,
+    "question": "Quels sont les médicaments pour traiter la filariose ?",
+    "options": [
+      "Ivermectine (Mectizan®) et albendazole (Eskazole®) ou Notézine®",
+      "Ampicilline et gentamicine",
+      "Ivermectine et amoxicilline",
+      "Ciclosporine et prednisolone",
+      "Clindamycine et prednisolone"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 23,
+    "question": "Quelle maladie présente comme signes cliniques des œdèmes fugaces et mobiles de Calabar (Calabar swelling) ?",
+    "options": [
+      "Filariose",
+      "Schistosomiase",
+      "Loase",
+      "Dracunculose",
+      "Onchocercose"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 24,
+    "question": "Parmi les propositions suivantes concernant le diagnostic positif de l'onchocercose, quelle est la proposition qui ne correspond pas à l'onchocercose ?",
+    "options": [
+      "La notion de séjour en pays d'endémie ou cécité des rivières",
+      "L'onchocercose est une maladie d'Asie",
+      "Signes cliniques : prurit, nodules, œdèmes sous-cutanés",
+      "Hyperéosinophilie",
+      "La présence de microfilaires dans une biopsie cutanée ou dans l'œil (vers adultes)"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 25,
+    "question": "Parmi les propositions suivantes concernant le diagnostic de la dracunculose, quelle est la proposition qui ne correspond pas à la dracunculose ?",
+    "options": [
+      "L'œdème fugace de Calabar",
+      "La découverte d'un cordon induré, roulant sous la peau",
+      "L'hyperéosinophilie sanguine est absente",
+      "Une filaire calcifiée sur un cliché des parties molles signifie une infestation ancienne et non évolutive",
+      "La femelle perce le derme. Il se forme une phlyctène prurigineuse qui se rompt dès que la peau est au contact de l'eau"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 26,
+    "question": "La dracunculose est une maladie transmise par :",
+    "options": [
+      "Pénétration cutanée par le moustique",
+      "Ingestion d'eau contaminée par des cyclops infectés",
+      "Pénétration cutanée par des cercaires",
+      "Piqûre de l'anophèle",
+      "Piqûre de la simulie"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "Les propositions suivantes concernent la transmission et le cycle de la dracunculose, sauf une :",
+    "options": [
+      "La femelle de Dracunculus perce le derme",
+      "Il se forme une phlyctène prurigineuse qui se rompt dès que la peau est au contact de l'eau",
+      "L'utérus qui saille au fond de la plaie libère les microfilaires dans l'eau",
+      "Les femelles sont aussi dans l'eau",
+      "Elles doivent être avalées par le cyclops et le cyclops est avalé par l'homme"
+    ],
+    "correctAnswerIndex": 3
+  }
+]
