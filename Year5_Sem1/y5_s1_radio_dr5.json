@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "question": "Signe clinique en faveur de cancer du sein.",
+    "options": [
+      ". Ombilication mamelonnaire acquise et épaississement cutané.",
+      ". Ombilication mamelonnaire congénitale san épaississement cutanée",
+      ". Nodule mobile et écoulement mamelonnaire bilatérale.",
+      ". Mamelon surnuméraire sans écoulement.",
+      ". Glande surnuméraire sans mamelon."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Les aspects mammographiques des seins sont varies selon :",
+    "options": [
+      ". ATCD familiale et personnel de cancer du sein",
+      ". L’âge et période d’activité génitale.",
+      ". L’incidence et nombre de cliché.",
+      ". ATCD et Facteur de risque.",
+      ". Taille et localisation de la tumeur."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Le moyen le plus efficace pour la détection précoce du cancer du sein est:",
+    "options": [
+      ". Scanner du sein",
+      ". IRM du sein",
+      ". Echographie mammaire.",
+      ". Mammographie.",
+      ". Galactographie."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 4,
+    "question": "Chez la femme jeune :",
+    "options": [
+      ". L’échographie est un examen le plus performant que mammographie pour détecter le nodule du sein.",
+      ". Mammographie est un examen le plus performant que l’échographie pour détecter le nodule du sein.",
+      ". La radiographie du thorax est un examen le plus efficace pour la détection de nodule du sein.",
+      ". IRM du sein est un examen de première intention pour le diagnostic du nodule mammaire.",
+      ". Scanner des seins compléter par l’échographie mammaire sont des examens de choix pour le meilleur diagnostic de la pathologie mammaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Parmi les calcifications suivantes, quelle est qui est typiques de bénignité, classé ACR 2 en mammographie?",
+    "options": [
+      ". Vermiculaire.",
+      ". Polymorphe.",
+      ". Ronde à centre claire.",
+      ". Coralliforme.",
+      ". Poussiéreuse."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Les micro calcification malignes :",
+    "options": [
+      ". Les calcifications vasculaires.",
+      ". Les micro calcifications Type 1 de Le Gal",
+      ". Les microcalcifications Type 4 de Le Gal",
+      ". Les calcifications rondes à centre clair.",
+      ". Les calcifications des parois kystiques."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "Signe mammographique en faveur de cancer du sein.",
+    "options": [
+      ". Opacité ovalaire à contours régulier sans d’autre signe associé.",
+      ". Opacité ovalaire à contours floue avec spicule et rétraction mamelonnaire.",
+      ". Opacité ovalaire à centre claire avec spicule fin et long et variable selon incidence.",
+      ". Opacité rondes à paroi calcifié.",
+      ". Opacité denses avec cicatrice post chirurgicale."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 8,
+    "question": "La classification BI-RADS 4 (ou ACR 4) en imagerie mammaire signifie :",
+    "options": [
+      ". Mammographie normale.",
+      ". Présence d'anomalie bénigne (kyste, lipome, calcifications bénignes).",
+      ". Anomalie suspecté nécessitant une cytoponction ou micro biopsie.",
+      ". A compléter avec d’autre examen.",
+      ". Anomalie probablement bénigne"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 9,
+    "question": "Apport de l’échographie mammaire en faveur de nodule bénin du sein",
+    "options": [
+      ". Grand axe transversale.",
+      ". Contours micro lobulé des lésions.",
+      ". Forme ovalaire, structure interne inhomogène avec atténuation postérieur.",
+      ". Contours nets et réguliers sans envahissement les tissue environnant.",
+      ". Contours irréguliers avec atténuation postérieur."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 10,
+    "question": "Apport de l’échographie mammaire dans le diagnostic des cancers du sein",
+    "options": [
+      ". Renforcement postérieur du faisceau ultrasonore est un élément caractéristique des lésions malignes.",
+      ". Forme triangulaire avec grande axe transversale.",
+      ". Grand axe parallèle à la peau.",
+      ". Structure interne homogène.",
+      ". Forme ovalaire avec contours réguliers."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 11,
+    "question": "Chez la femme ménopausée :",
+    "options": [
+      ". L’échographie mammaire est un examen le plus performant que la mammographie.",
+      ". L’échographie mammaire est un examen de choix pour la recherche de micro calcification maligne.",
+      ". IRM du sein est un examen de première intention pour détecter le cancer du sein.",
+      ". Scanner du sein est un examen de première intention pour détecter précoce les cancers du sein.",
+      ". Mammographie est un examen le plus performant pour détecter précoce les cancers du sein."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 12,
+    "question": "Une opacité nodulo-stellaire est compatible avec les diagnostics suivants.",
+    "options": [
+      ". Un kyste.",
+      ". Un lipome.",
+      ". Un hamartome .",
+      ". Un fibroadenome",
+      ". Un carcinome canalaire infiltrant"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 13,
+    "question": "Après imageries mammaires qui montrent des microcalcifications annulaires et en rail aux deux seins, quelle classification proposez-vous ?",
+    "options": [
+      ". ARC 3.",
+      ". ACR 0.",
+      ". ACR 5.",
+      ". ACR 2.",
+      ". ACR4."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "Dépistage précoce de cancer du sein :",
+    "options": [
+      ". Mammographie digital est la reine de l’imagerie mammaire.",
+      ". Mammographie analogique est la reine de l’imagerie mammaire.",
+      ". Mammographie est un moyen non efficace.",
+      ". Echographie des seins est le moyen le plus efficace.",
+      ". Scanner du sein est le moyen le plus efficace."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 15,
+    "question": "Au Cambodge :",
+    "options": [
+      ". Le cancer du sein est la première cause de mortalité chez la femme.",
+      ". Le cancer du sein est la deuxième cause de mortalité chez la femme.",
+      ". Le cancer du sein est la troisième cause de mortalité chez la femme.",
+      ". Le cancer du sein est la première cause de mortalité chez la jeune fille.",
+      ". Le cancer du sein est la deuxième cause de mortalité chez l’homme."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 16,
+    "question": "Incidence de cancer du sein :",
+    "options": [
+      ". Augment rapidement de 60 à 75 ans",
+      ". Augment rapidement de 35 à 50 ans",
+      ". Augment rapidement de 25 à 35 ans",
+      ". Augment rapidement selon histoire familiale.",
+      ". Augment rapidement selon la morphologie des femmes."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "Indication de recherche facteur génétique chez la femme ayant ATCD familial :",
+    "options": [
+      ". Une grand-mère cancer du sein et deux sœurs cancer du foie.",
+      ". Une cousine cancer du sein et deux tantes cancer de la thyroïde.",
+      ". Une tante et deux cousines ayant ATCD de cancer du sein.",
+      ". Une tante et deux cousines ayant cancer de poumon.",
+      ". Une tante cancer de l’ovaire et une cousine cancer du côlon."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "Devant une tuméfaction mobile isolé, sans signe cutané associé survenant chez une patiente de 20ans, quel examen complémentaire faites vous en 1ère intention.",
+    "options": [
+      ". Mammographie.",
+      ". Galactogroaphie.",
+      ". Ponction cytologique.",
+      ". Echographie mammaire.",
+      ". Micro biopsie."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Parmie les calcifications suivantes, quelles sont celles qui sont typique de bénignité, classé ACR 2 ?",
+    "options": [
+      ". Granuleuse.",
+      ". Ponctiforme.",
+      ". Vermiculaire.",
+      ". Groupé et polymorphe.",
+      ". En rail."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 20,
+    "question": "Une opacité nodulo-stellaire `a centre dense irrégulier est compatible avec les diagnostiques suivants.",
+    "options": [
+      ". Un nodule d’Aschoff.",
+      ". Un nodule bénin.",
+      ". Un nodule en faveur de lipome.",
+      ". Une superposition de fibrose.",
+      ". Un carcinome canalaire infiltrant."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 21,
+    "question": "Intérêt de la détection précoce de cancer du sein:",
+    "options": [
+      ". Pronostic défavorable.",
+      ". Pronostic favorable",
+      ". Traitement médicales.",
+      ". Traitement chirurgicale",
+      ". Pas de traitement."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 22,
+    "question": "Les micro calcifications vermiculaires , branchées sont:",
+    "options": [
+      ". Les microcalcifications bénignes type 4 de Le Gal.",
+      ". Les microcalcifications Type 5 de Le Gal",
+      ". Les microcalcifications Type 3 de Le Gal",
+      ". Les calcifications des fibro-adénomes.",
+      ". Les calcifications post opératoire de type cytosteatonerose."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "Chez la femme symtomatique avec nodule palpable du sein, on réalise.",
+    "options": [
+      ". Mammographie de dépistage.",
+      ". Examen clinique et scanner des seins complémentaire.",
+      ". Mammographie de diagnostic et échographie complémentaire.",
+      ". Examen clinique et biopsie sous stéréotaxie.",
+      ". Examen clinique et examen biologique dans six semaines."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 24,
+    "question": "Le facteur du risque de cancer du sein :",
+    "options": [
+      ". Antécédent familiaux du cancer du foie",
+      ". Antécédent personnel de cancer du sein.",
+      ". Antécédent familiaux du cancer de l’estomac.",
+      ". Antécédent personnel d’allaitement prolongé",
+      ". Antécédent personnel de premier enfant < 25ans."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 25,
+    "question": "Les trois tonalités du sein en mammographie sont:",
+    "options": [
+      ". Les tonalités adipeuses, gazeuses et hydriques",
+      ". Les tonalités hydriques, calciques et adipeuses.",
+      ". Les tonalités calciques, hydriques et osseuses.",
+      ". Les tonalités adipeuses, conjonctives et épithéliales.",
+      ". Les tonalités tissulaires, musculeuses et épithéliales"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 26,
+    "question": "Chez la femme ménopausée avec images kystiques typiquement bénin en mammographie et échographie, la classification ACR est:",
+    "options": [
+      ". ACR 0",
+      ". ACR 4",
+      ". ACR 3",
+      ". ACR 2",
+      ". ACR 5"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 27,
+    "question": "Echographie mammaire :",
+    "options": [
+      ". Rôle principal pour différencier lésion solide ou kystique",
+      ". Rôle principal pour détection des micro calcifications maligne",
+      ". Rôle faible dans le diagnostique primordial chez la femme jeune et dans la pathologie infectieuse",
+      ". Rôle principal pour diagnostique chez la femme âgé",
+      ". Rôle faible pour diagnostique chez la jeune fille."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 28,
+    "question": "Les phrases suivant son correcte sauf une.",
+    "options": [
+      ". Opacité nodulo stellaire maligne est concordance de taille avec nodule palpable.",
+      ". Opacité nodulo stellaire maligne dans mammographie est plus petite que nodule palpable.",
+      ". Opacité nodulo-stellaire malignes dans mammographie est plus grande que nodule palpable.",
+      ". Opacité nodulo stellaire maligne est souvent non palpable.",
+      ". Opacité nodulo stellaire bénigne est souvent palpable"
+    ],
+    "correctAnswerIndex": 1
+  }
+]
