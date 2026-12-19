@@ -1,0 +1,289 @@
+[
+  {
+    "id": 1,
+    "question": "Les moyens thérapeutiques d'un cancer vésiculaire différencié de la thyroïde comportent :",
+    "options": [
+      "L'exérèse chirurgicale, la radiothérapie externe, l'administration d'iode radioactif",
+      "L'exérèse chirurgicale, la chimiothérapie, l'administration d'iode radioactif",
+      "La radiothérapie externe, la chimiothérapie, l'administration d'iode radioactif",
+      "La chimiothérapie, la freination par les hormones thyroïdiennes, l'administration d'iode radioactif",
+      "L'exérèse chirurgicale, la freination par les hormones thyroïdiennes, l'administration d'iode radioactif"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 2,
+    "question": "Le cancer médullaire de la thyroïde :",
+    "options": [
+      "Fait partie des cancers différenciés de la cellule folliculaire",
+      "Représente plus de 30 % des cancers thyroïdiens",
+      "Est une affection génétique héréditaire dans moins de 10 % des cas",
+      "Sécrète de la calcitonine",
+      "A un meilleur pronostic que le cancer papillaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 3,
+    "question": "Parmi les formes histologiques suivantes de cancer thyroïdien, indiquez celle dont le pronostic est le meilleur sur le plan évolutif :",
+    "options": [
+      "Papillaire",
+      "Vésiculaire moyennement différencié (trabéculaire)",
+      "À cellules de Hürthle",
+      "Médullaire",
+      "Anaplasique"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Un des marqueurs biologiques ci-après peut s'élever en cas de métastases d'un cancer différencié de la thyroïde :",
+    "options": [
+      "Thyrocalcitonine",
+      "TSH",
+      "Thyroglobuline",
+      "T4 libre",
+      "Aucune des réponses précédentes n'est exacte"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "Parmi les différents cancers de la thyroïde, indiquez celui ou ceux qui déterminent le plus souvent des métastases ganglionnaires à distance :",
+    "options": [
+      "Papillaire",
+      "Vésiculaire (vésiculaire bien différencié)",
+      "Trabéculaire (vésiculaire moyennement différencié)",
+      "Anaplasique",
+      "Médullaire"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 6,
+    "question": "Certaines variétés de cancer de la thyroïde s'accompagnent d'une sécrétion anormalement élevée de thyrocalcitonine. Parmi les variétés ci-après, indiquez celle(s) qui a (ont) cette caractéristique :",
+    "options": [
+      "Cancer anaplasique",
+      "Cancer papillaire",
+      "Cancer médullaire à stroma amyloïde",
+      "Cancer vésiculaire peu différencié (trabéculaire)",
+      "Cancer épidermoïde"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "Parmi les localisations métastatiques suivantes, quelle est la plus fréquente au cours du cancer papillaire de la thyroïde ?",
+    "options": [
+      "Pulmonaire",
+      "Osseuse",
+      "Cérébrale",
+      "Ganglionnaire",
+      "Hépatique"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "Un cancer thyroïdien évoluant de façon subaiguë avec syndrome inflammatoire local et général, adénopathies locorégionales évoquera en premier lieu :",
+    "options": [
+      "Un cancer papillaire",
+      "Un carcinome indifférencié (ou anaplasique)",
+      "Un carcinome médullaire",
+      "Un cancer vésiculaire",
+      "Un sarcome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Quel est, parmi les signes ci-après, celui que l'on retrouve dans le cancer médullaire de la thyroïde ?",
+    "options": [
+      "Baisse de la calcémie",
+      "Baisse de la thyroglobuline",
+      "Élévation de la thyroxine",
+      "Élévation de FSH-LH"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "L'exérèse chirurgicale d'un cancer thyroïdien est contre-indiquée en cas de :",
+    "options": [
+      "Existence d'une trachéomalacie",
+      "Présence de métastases pulmonaires",
+      "Existence d'une paralysie récurrentielle",
+      "Présence d'adénopathies jugulo-carotidiennes bilatérales",
+      "Cancer blindant le cou et anaplasique à la biopsie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 11,
+    "question": "Quel cancer thyroïdien envisagez-vous devant l'association d'un nodule thyroïdien « froid », d'une diarrhée et d'une hypertension artérielle ?",
+    "options": [
+      "Cancer papillaire",
+      "Cancer vésiculaire",
+      "Cancer vésiculo-trabéculaire",
+      "Cancer médullaire",
+      "Cancer indifférencié"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 12,
+    "question": "Parmi ces propositions concernant le cancer thyroïdien, laquelle est exacte ?",
+    "options": [
+      "Le cancer papillaire donne surtout des métastases osseuses",
+      "Le cancer thyroïdien s'accompagne souvent de signes d'hypothyroïdie lors du diagnostic",
+      "Le pronostic du cancer thyroïdien semble meilleur chez le sujet âgé",
+      "L'image scintigraphique habituelle est un nodule froid",
+      "La scintigraphie à l'iode 131 avant la thyroïdectomie permet de reconnaître les métastases"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 13,
+    "question": "Dans quel cas la ponction cytologique d'un nodule thyroïdien peut-elle exclure la malignité dans un nodule hypofixant ?",
+    "options": [
+      "Nodule solide, la ponction ne ramène rien (ponction blanche)",
+      "Nodule solide, la ponction ramène du sang",
+      "La ponction amène du liquide brun foncé et n'effondre pas le nodule",
+      "La ponction effondre totalement le nodule et ramène du liquide citrin sans cellules",
+      "La ponction ramène des cellules normales"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "Après thyroïdectomie totale pour un nodule thyroïdien froid unique, bien encapsulé, d'épithélioma vésiculo-papillaire, sans métastase ganglionnaire, on décide de ne pas donner d'iode radioactif. Un traitement par hormone thyroïdienne :",
+    "options": [
+      "Est contre-indiqué car il stimulerait d'éventuelles métastases",
+      "Doit être prescrit à dose dégressive pendant un ou deux mois en tout",
+      "Doit être prescrit uniquement si la thyroglobuline plasmatique est élevée",
+      "Doit être prescrit à vie à la dose minimale suffisante pour éviter une hypothyroïdie",
+      "Doit être prescrit à vie à une dose qui freine bien la TSH"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "Cancer thyroïdien différencié : citez le caractère qui est un facteur de moins bon pronostic.",
+    "options": [
+      "Type papillaire",
+      "Localisation isthmique",
+      "Âge 60 ans",
+      "Pas de fixation de l'iode à la scintigraphie",
+      "Caractère hypoéchogène à l'échographie"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 16,
+    "question": "Cancer thyroïdien différencié : dans quel cas peut-on discuter une loboisthmectomie, plutôt qu'une thyroïdectomie totale ?",
+    "options": [
+      "Cancer vésiculaire lobaire de 1 cm de diamètre, patient de 40 ans",
+      "Cancer papillaire lobaire de 1 cm de diamètre, unifocal, patient de 12 ans",
+      "Cancer papillaire lobaire de 1 cm de diamètre, unifocal, patiente de 60 ans",
+      "Cancer papillaire lobaire de 1 cm de diamètre, unifocal, patient de 30 ans",
+      "Cancers papillaires de 1 cm de diamètre, multifocaux, patiente de 35 ans"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 17,
+    "question": "Différents examens ont été pratiqués sur un nodule thyroïdien. Lesquels de ces résultats sont suffisamment spécifiques du diagnostic de cancer thyroïdien pour vous faire porter une indication chirurgicale ?",
+    "options": [
+      "Caractère froid à la scintigraphie",
+      "Caractère hypoéchogène à l'échographie",
+      "Cytoponction rapportant des amas cellulaires de structures normales",
+      "Caractère hyperéchogène à l'échographie",
+      "Nodule dur avec adénopathies homolatérales"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 18,
+    "question": "Vous avez exploré un nodule thyroïdien avec différents examens : précisez quelle réponse est la plus spécifique de malignité.",
+    "options": [
+      "Nodule froid à la scintigraphie",
+      "Nodule hypoéchogène à l'échographie",
+      "TSH normale",
+      "Cellules avec noyau d'aspect dépoli et structures papillaires à la cytoponction",
+      "Consistance ferme à la palpation"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 19,
+    "question": "Dans quelle situation est-il justifié de doser la thyroglobuline ?",
+    "options": [
+      "Nodule thyroïdien avec adénopathie cervicale homolatérale",
+      "Volumineux goitre nodulaire",
+      "Nodule thyroïdien froid à la scintigraphie",
+      "Nodule thyroïdien avec cytoponction très en faveur de la malignité",
+      "Suivi d'un patient traité par thyroïdectomie totale et totalisation isotopique pour cancer thyroïdien"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 20,
+    "question": "Chez quel patient doit-on utiliser un traitement par lévothyroxine à des doses permettant de freiner la TSH ?",
+    "options": [
+      "Femme 60 ans, hypothyroïdie par thyroïdite de Hashimoto, ATCD coronarien",
+      "Femme 30 ans, hypothyroïdie par thyroïdite atrophique, pas d'ATCD cardiaques",
+      "Homme 65 ans, thyroïdectomie totale pour cancer papillaire",
+      "Homme 65 ans, goitre nodulaire",
+      "Femme 70 ans, goitre simple"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 21,
+    "question": "Marqueurs des cancers thyroïdiens : indiquez la réponse exacte.",
+    "options": [
+      "Le dosage de la thyroglobuline est un bon outil de dépistage des cancers thyroïdiens différenciés",
+      "Le dosage de la thyroglobuline est un bon outil de suivi des cancers thyroïdiens médullaires après chirurgie",
+      "Un taux de thyroglobuline dans les valeurs normales 1 an après thyroïdectomie totale pour cancer papillaire signe sa guérison",
+      "Pour interpréter un taux de thyroglobuline il faut s'assurer de l'absence de surcharge iodée",
+      "Les anticorps anti-thyroglobuline peuvent interférer avec le dosage de la thyroglobuline"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 22,
+    "question": "Chez un patient de 60 ans, le traitement d'un cancer thyroïdien papillaire de 3 cm de diamètre du lobe droit doit comprendre :",
+    "options": [
+      "Une lobectomie droite",
+      "Une thyroïdectomie totale",
+      "Une parathyroïdectomie",
+      "Une radiothérapie externe",
+      "Une chimiothérapie adjuvante"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 23,
+    "question": "Devant un nodule thyroïdien, quels critères vous orientent vers un cancer thyroïdien ?",
+    "options": [
+      "Antécédent de radiographie cervicale",
+      "Nodule dur à la palpation",
+      "Aspect hyperéchogène à l'échographie",
+      "Prise d'amiodarone",
+      "Concentration plasmatique de calcitonine de base"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 24,
+    "question": "La suspicion clinique de cancer est plus forte si :",
+    "options": [
+      "Le nodule est mobile à la déglutition",
+      "La consistance du nodule est pierreuse",
+      "La palpation de la thyroïde est très douloureuse",
+      "Une augmentation brusque du volume du nodule a été observée",
+      "L'examen clinique identifie des adénopathies mobiles à la palpation"
+    ],
+    "correctAnswerIndex": 1
+  }
+]
