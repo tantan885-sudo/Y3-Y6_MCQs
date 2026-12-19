@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "Cochez une réponse correcte concernant des moyens d’exploration d’un ulcère gastrique",
+    "options": [
+      "Echographie abdominale",
+      "CT-Scan abdominale avec injection",
+      "IRM abdominale avec injection",
+      "ASP",
+      "TOGD"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 2,
+    "question": "Cochez une réponse correcte concernant des moyens d’exploration d’un ulcère gastrique",
+    "options": [
+      "Echographie abdominale",
+      "CT-Scan abdominal avec injection",
+      "IRM abdominal avec injection",
+      "ASP",
+      "Fibroscopie"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 3,
+    "question": "Les signes radiologiques d’un TOGD suivants dans l’ulcère gastrique sont corrects, sauf un, quel est?",
+    "options": [
+      "Image addition(La niche)",
+      "Image de soustraction",
+      "Encoche",
+      "Rigidité segmentaire",
+      "Racourcissement"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Un épaississement de la paroi du tube digestif à l’échographie peuvent être visibles dans les pathologies suivantes, sauf une, Quelle est?",
+    "options": [
+      "Maladie coeliaque",
+      "Tuberculose digestive",
+      "Maladie de Crohn",
+      "Colite pseudo-membraneux",
+      "Lymphome du tube digestif"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Les moyens d’exploration d’une tumeur du colon suivants sont corrects, sauf un, quel est ?",
+    "options": [
+      "Echographie abdominale",
+      "Coloscopie",
+      "Scanner abdominal avec injection de produit de contraste iodé.",
+      "ASP",
+      "Lavement au produit opaque"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 6,
+    "question": "Cochez une réponse correcte d’un examen radiologique qui évalue T dans la classification TNM d’un cancer du rectum",
+    "options": [
+      "Echographie endorectal",
+      "Scanner abdominale avec injection",
+      "Coloscopie",
+      "ASP",
+      "Echographie abdominale par voie sus pubien"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 7,
+    "question": "Les signes radiologiques d’un TOGD suivants peuvent être trouvés dans une œsophagite peptique, sauf un, quel est ?",
+    "options": [
+      "Hypertrophie de la muqueuse œsophagienne",
+      "Une image addition",
+      "Une sténose de l’œsophage",
+      "Un raccourcissement cicatriciel de l’œsophage",
+      "Une image de soustraction"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 8,
+    "question": "L’un de ces examens radiologiques est contre-indiqué dans la perforation gastrique, quel est ?",
+    "options": [
+      "L’échographie abdominale",
+      "ASP debout",
+      "CT-Scan abdominale avec injection",
+      "TOGD avec sulfate de baryum",
+      "IRM abdominale"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 9,
+    "question": "Image en tire bouchon vue en TOGD est visible dans une pathologie, laquelle ?",
+    "options": [
+      "Oesophagite",
+      "Tumeur de l’œsophage",
+      "Paralysie oesophagienne",
+      "Les varices oesophagiennes",
+      "Maladie de spasmes étagés de l’oesophage"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 10,
+    "question": "L’une de ces pathologies est contre-indiquée avec lavement en double contraste, laquelle ?",
+    "options": [
+      "Tuberculose colique",
+      "Tumeur du colon",
+      "Colite pseudo-membraneux avec méga-côlon toxique",
+      "Maladie de crohn",
+      "Diverticule colique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "L’une de ces pathologies n’est pas contre-indiquée avec lavement en double contraste, laquelle ?",
+    "options": [
+      "Colectasie",
+      "Occlusion",
+      "Perforation du côlon",
+      "Biopsie récente du côlon",
+      "Rectocolite ulcéro-hémorragique"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 12,
+    "question": "La niche en TOGD est visible dans une pathologie gastrique, laquelle ?",
+    "options": [
+      "Gastrite",
+      "Ulcère",
+      "Adénome",
+      "Leiomyome",
+      "Schwanome"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "Une image scannographique avec aspect en accordéon est visible dans une pathologie colique, laquelle ?",
+    "options": [
+      "Colite amibienne",
+      "Colite pseudo-membraneux",
+      "Tuberculose colique",
+      "Maladie de crohn",
+      "Rectocolite ulcéro-hémorragique"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "Une image scannographique avec une masse mésentérique rétractile est visible dans une pathologie colique, laquelle ?",
+    "options": [
+      "Tumeur carcinoïde",
+      "Tumeur villeuse",
+      "Lipome",
+      "Lymphome",
+      "Endométriome"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
