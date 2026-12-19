@@ -1,0 +1,1125 @@
+[
+  {
+    "id": 1,
+    "question": "Quelle est la tension de la radiographie standard du thorax pour regarder le parenchyme pulmonaire ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Il est nécessaire de la haute tension (environ 115kv à 130kv) pour faire la radiographie standard du thorax.",
+      "Il n`est pas nécessaire de la haute tension pour la radiographie standard du thorax.",
+      "Il est nécessaire de la basse tension (80Kv) pour la radiographie standard du thorax.",
+      "Il est nécessaire de la plus haute tension ( > 140kv ) pour la radiographie standard du thorax.",
+      "Il est nécessaire de la plus basse tension ( < 50Kv ) pour la radiographie standard du thorax."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Qu`est ce que la radiographie standard utilist-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "La radiographie standard utilise des ultrsons.",
+      "La radiographie standard utilise des rayons X.",
+      "La radiographie standard utilise des protons hydrogènes.",
+      "La radiographie standard utilise des produits de contrastes.",
+      "La radiographie standard utilise des radio-actifs."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Qu`est ce que le scanner utilist-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Le scanner utilise des rayons X.",
+      "Le scanner utilise des ultrsons.",
+      "Le scanner utilise des protons hydrogènes.",
+      "Le scanner utilise des produits de contrastes.",
+      "Le scanner utilise des radio-actifs."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Parmi des réponses cités ci-dessous, cochez une réponse exacte :",
+    "options": [
+      "Os est forte absorption des rayons X (Rx).",
+      "Graisse est forte absorption des Rx",
+      "Air est forte absorption des Rx",
+      "Structure mixte est forte absorption des Rx.",
+      "Eau est forte absorption des Rx."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Quelle est la loi de tangence ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Le bord d`une image est bien visible si le rayon X est tangentiel à ce bord ( par example ombre du sein ).",
+      "Le bord d`une image est bien visible si le rayon n`est pas tangentiel à ce bor",
+      "Le bord d`une image est bien visible si le rayon est parallèle à ce bor",
+      "Le bord d`une image est bien visible si le rayon n`est pas parallèle à ce bor",
+      "Le bord d`une image est bien visible si le rayon est perpendiculaire à ce bor"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "On parle la radiographie du thorax est trop dure (ce cliché est plus noir) car elle est trop pénetrée par des rayons X et elle est trop mou (ce cliché est plus blanc) car elle n`est pas assez pénétrée par des rayons X. Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "On peut lire ce cliché.",
+      "Sans problème pour lire ce cliché.",
+      "On ne peut pas lire ce cliché.",
+      "On doit refaire ce cliché pour interprèter.",
+      "On ne doit pas refaire ce cliché."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 7,
+    "question": "Cochez une réponse exacte citée ci-dessous :",
+    "options": [
+      "Poumon gauche a cinq lobes.",
+      "Poumon a droit a cinq lobes.",
+      "Poumon droit a deux lobes.",
+      "Poumon droit a quadre lobes.",
+      "Poumon droit a trois lobes."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 8,
+    "question": "On dit que : le cliché de profil du thorax est inutile en cas de :(Cochez une réponse exacte ci- dessous)",
+    "options": [
+      "Radiographie de face est anormal",
+      "Radiographie de face est strictement normal",
+      "Radiographie de face est presque normal",
+      "Radiographie de face ne présente pas de lésion.",
+      "Radiographie de face montre un niveau hydro aériqu"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Pour la radiographie du thorax debout on observe : (Cochez une réponse exacte ci-dessous)",
+    "options": [
+      "Des vaisseaux pulmonaires prédominant aux bases pulmonaires.",
+      "Des vaisseaux pulmonaires n`est pas prédominant aux bases pulmonaires.",
+      "Des vaisseaux pulmonaires prédominant en hauts pulmonaires.",
+      "Des vaisseaux pulmonaires prédominant à la périphéries pulmonaires.",
+      "Des vaisseaux pulmonaires présentent le rapport apex sur base pulmonaire sont identiques."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Pour la radiographie du thorax de face et couchée, on observe :(Cochez une réponse exacte ci- dessous)",
+    "options": [
+      "Des vaisseaux pulmonaires montre un rapport apex pulmonaire sur base pulmonaire est 1 sur 1.",
+      "Des vaisseaux pulmonaires prédominant aux sommets pulmonair",
+      "Des vaisseaux pulmonaires prédominant aux bases pulmonair",
+      "Des vaisseaux pulmonaires montre un rapport apex pulmonaire sur base pulmonaire est 0,5 sur 1.",
+      "Des vaisseaux pulmonaires montre un rapport apex pulmonaire sur base pulmonaire est 1 sur 2."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Dans la radiographie de face du thorax normal, on voit des vaisseaux pulmonaires s`arrêtent de la paroi thoracique :(Cochez une réponse exacte ci-dessous)",
+    "options": [
+      "De 1,5 cm de la paroi thoraciqu",
+      "De 3 cm de la paroi thoraciqu",
+      "De 5 cm de la paroi thoraciqu",
+      "De 7 cm de la paroi thoraciqu",
+      "De 0,5 cm de la paroi thoraciqu"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 12,
+    "question": "Qui est un unité anatomique du poumon ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      "Lobule pulmonaire secondair",
+      "Lobule pulmonaire primair",
+      "Acinus.",
+      "Traché",
+      "Bronchiole respiratoir"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 13,
+    "question": "Parmi les lignes médiastinales cités ci-dessous, cochez une réponse exacte :",
+    "options": [
+      "Ligne médiastinale antérieure est constant",
+      "Ligne parvertébrale est constant",
+      "Ligne médiastinale postérieure est constant",
+      "Ligne paraortique gauche est constant",
+      "Ligne paroesophagienne est constant"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 14,
+    "question": "Pour le cliché couché du thorax normal de face en position antéro-postérieure on voit : Cochez une réponse exacte cité ci-dessous :",
+    "options": [
+      "Coeur est de taille normal.",
+      "Coeur est plus grande taill",
+      "Coeur est de taille petit",
+      "Coeur est de taille plus petit",
+      "Coeur est un peu grande taill"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 15,
+    "question": "Pour le cliché normal du thorax de face, on voit :(Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      "Hile droit est un peu bas de 1,5 cm environ que hile gauch",
+      "Hile droit est un peu haut que hile gauch",
+      "Hile droit est même niveau que hile gauch",
+      "Hile droit est un plus bas que hile gauch",
+      "Hile droit est un plus haut que hile gauch"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "Pour le sujet situs inversus , on retrouve la poche à air gastrique est : Cochez une réponse exacte cité ci-dessous.",
+    "options": [
+      "Au dessous de la coupole diaphragmatique gauch",
+      "Au dessus de la coupole diaphragmatique gauch",
+      "Au dessous de la coupole diaphragmatique droit.",
+      "Au dessus de la coupole diaphragmatique droit",
+      "Au milieu de la coupole diaphragmatiqu"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 17,
+    "question": "Dans le cliché thorax de face, on retrouve généralement la coupole diaphragmatique droit est : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      "Plus haute environ 8m que celle de la gauch",
+      "Plus basse 3cm environ que celle de la gauch",
+      "Elle est haute environ 3cm que celle de la gauch",
+      "Plus haute environ 5cm que celle de la gauch",
+      "Même niveau que celle de la gauch"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 18,
+    "question": "Parmi des moyens d`explorations d`imagerie thoracique cités ci-dessous, quel est le moyen d`imagerie du premier choix dans la pathologie du thorax ? Cochez une réponse exacte cité ci- dessous",
+    "options": [
+      "Scanner.",
+      "Radiographi",
+      "IRM.",
+      "Bromchographi",
+      "Echographi"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "Un malade peut atteindre :(Cochez une réponse exacte cités ci-dessous) :",
+    "options": [
+      "Un syndrome ou plus.",
+      "Deux syndromes.",
+      "Trois syndromes.",
+      "Quadre syndromes.",
+      "Cinq syndromes."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "Pour éviter le problème d`agrandissement des structures thoraciques, on doit faire :(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Cliché de face en AP.",
+      "Cliché de face en P",
+      "Cliché oblique droit.",
+      "Cliché oblique gauch",
+      "Cliché de profil droit."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 21,
+    "question": "Pour visualiser le niveau hydro-aérique dans le cliché thoracique,On doit faire la radiographie en position debout : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Nécessair",
+      "Pas nécessair",
+      "N`importe quoi.",
+      "Absolument.",
+      "Pas absolument."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 22,
+    "question": "Dans le cliché du thorax de face, on retrouve généralement : (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Poche à air gastrique au dessous de la coupole diaphragmatique gauch",
+      "Poche à air gastrique au dessous de la coupole diaphragmatique droit.",
+      "Poche à air gastrique au dessous de la coupole diaphragmatique soit à gauche soit à droit.",
+      "Poche à air gastrique au milieu de la coupole diaphragmatiqu",
+      "Poche à air gastrique au dessus de la coupole diaphragmatique gauch"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 23,
+    "question": "Deux images de même densité hydrique, s`il y a un effacement du bord d`une autre image, on les pense être silhouette positif : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Même plan dans le médiastin.",
+      "Même plan dans le thorax.",
+      "Même plan dans la plèvr",
+      "Même plan dans le coeur.",
+      "Même plan dans la partie moll"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 24,
+    "question": "Quels sont des signes radiographies standards de face du syndrome alvéolaire ? Cochez une réponse exact",
+    "options": [
+      "Condensation plumonaire non rétractil",
+      "Condensation pulmonaire rétractil",
+      "Atélectasi",
+      "Une cavern",
+      "Une image niveau hydro-aériqu"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 25,
+    "question": "Quels sont des signes radiographies standards de face du syndrome bronchique ? Cochez une réponse exact",
+    "options": [
+      "Image cavitair",
+      "Bronchogramme et l`alvéologramme aérien.",
+      "Opacité de densité hydrique à contours flous.",
+      "Aspect en ailes de papillon.",
+      "Bronchectasi"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 26,
+    "question": "Quels sont des signes radiologiques standard du thorax du syndrome interstitiel ? Cochez une réponse exact",
+    "options": [
+      "Condensation pulmonair",
+      "Opacité réticulo-nodulair",
+      "Cavern",
+      "Atélectasie rond",
+      "Masse pulmonair"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "Quelle est la tention du radiographie thoracique pour visualiser la cage thoracique ?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Basse tension environ 80kv.",
+      "Basse tension environ 40kv.",
+      "Basse tension environ 20kv.",
+      "Basse tension environ 25kv.",
+      "Basse tension environ 15kv."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 28,
+    "question": "Combien des espaces clairs du cliché thoracique de profil ?(Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Il y a 4.",
+      "Il y a 5.",
+      "Il y a 3",
+      "Il y a 2",
+      "Il y a 6."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 29,
+    "question": "Dans le cliché thoracique de face, quand on ne voit pas des ombres des seins, nous pensons en général : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Homm",
+      "Femm",
+      "Obès",
+      "Sujet maigr",
+      "Soit homme soit femm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 30,
+    "question": "Pour la radiographie de face du thorax, le problème agrandissement du silhouette cardio- médiastinal causé par :(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Position du patient en antéro-postérieur.",
+      "Position du patient en postéro-antérieur.",
+      "Position du patient pas bien de fac",
+      "Position du patient en obliqu",
+      "Position du patient en inspiration insuffisanc"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 31,
+    "question": "Signe de silouhette négatif est :(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Effacé le bord du médiastin par un autre opacité.",
+      "Non effacé le bord du médistin.",
+      "Effacé le bord du sein.",
+      "Effacé le bord de la coupole diaphragmatiqu",
+      "Même plan avec le médiastin."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 32,
+    "question": "Quel est le signe de convergence hilaire d`origine non vasculaire ? (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité hilair",
+      "Opacité hilaire avec visibilité des vaisseaux à l`intérieur.",
+      "Opacité hilaire avec rétraction du hil",
+      "Opacité hilaire non visiblité des vaisseaux à l`intérieur.",
+      "Opacité hilaire avec hile flou."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 33,
+    "question": "Pourquoi on voit des vaisseaux et du rachis derrière du cœur sur la radiographie du thorax de face ?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "On règle la tention (Kv) et l`intensité (mAs) correct",
+      "On règle la tention et l`intensité incorrect",
+      "On règle la tention correct",
+      "On règle l`intensité correct",
+      "On règle la tention correcte et l`intensité incorrect"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 34,
+    "question": "Qui est le signe cervico-thoracique exact?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité du médiastin supérieur.",
+      "Opacité du médiastin moyen.",
+      "Opacité du médiastin inférieur.",
+      "Opacité du médiastin antérieur.",
+      "Opacité du médiastin supérieur et on prend la clavicule qui est son repèr"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 35,
+    "question": "Qui est le signe thoraco-abdominal exact ?(Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité du médistin inférieur.",
+      "Opacité du médistin supérieur.",
+      "Opacité du médistin moyen.",
+      "Opacité du médistin postérieur.",
+      "Opacité du médistin inférieur avec son bord inférieur de cette lésion rejoint ou non rejoint le rachis."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 36,
+    "question": "Quel organe du corp humain est plus irradié aux rayons X ?(Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Testicul",
+      "Os.",
+      "Peau.",
+      "Utérus.",
+      "Muscl"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 37,
+    "question": "Quel est le signe d`OAP d`origine du cœur sur la radiographie du thorax de fac (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      "Opacité en ailes de papillon.",
+      "Opacité alvéolaire localisé.",
+      "Opacité alvéolaire multipl",
+      "Opacité alvéoalire en ailes de papillon avec gros artère pulmonair",
+      "Opacité en ailes de papillon, gros artère pulmonaire des deux hiles, pleurésie et cardiomégali"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 38,
+    "question": "Qui est le signe radiologique de l`abcès du poumon ?(Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      "Image cavitair",
+      "Image cavitaire avec niveau hydro-aériqu",
+      "Image cavitaire sans niveau.",
+      "Image cavitaire et contours net.",
+      "Image cavitaire avec niveau hydro-aérique et ses contours floux."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 39,
+    "question": "Devant une image cavitaire dans la radiographie standard du thorax, qui est son étiologie exacte ? Cochez une répons",
+    "options": [
+      "Caverne tuberculeus",
+      "Pneumoni",
+      "Tuberculose pulmonair",
+      "Emphysèm",
+      "Bronchectasi"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 40,
+    "question": "Pourquoi hile gauche est plus haut que hile droit à environ 15 mm ? Cochez une réponse exact",
+    "options": [
+      "Artère pulmonaire gauche monte sur le bord supérieur de la bronche souche gauch",
+      "Bronche souche gauche monte sur l`artère pulmonaire gauch",
+      "Artère pulmonaire droit descends au dessous de la bronche souche droit",
+      "Artère pulmonaire gauche monte sur la bronche souche droit",
+      "Bronche souche droite monte sur l`artère pulmonaire droit."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 41,
+    "question": "Il est utile de faire le cliché thoracique de profil dans le cas : (Cochez une réponse exacte cité ci- dessous)",
+    "options": [
+      "Pleurésie de grande abondance unilatéral",
+      "Pneumonie gauch",
+      "Cardiomégali",
+      "Traumatisme du thorax.",
+      "Emphysèm"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "Quels sont des signes radiographies standards de face du thorax du syndrome médiastinal ? Cochez une réponse exact",
+    "options": [
+      "Opacités micronodulaires",
+      "Miliaires",
+      "Ligne de Kerley.",
+      "Images en nids d`abeilles (ou en rayons de miel).",
+      "Opacité convexe à contour externe net, contour interne non visible et raccordement en pence douce avec médiastin."
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 43,
+    "question": "Quels sont des signes radiologiques standard du thorax pour le syndrome pleural ? Cochez une réponse exact",
+    "options": [
+      "Opacité à contour supérieur concave vers le haut.",
+      "Opacité à contour supérieur convexe vers le haut.",
+      "Opacité en nid d`abeill",
+      "Opacité en ailes de papillons.",
+      "Opacité arrondi"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 44,
+    "question": "Quels sont des signes radiologiques standard du thorax pour le syndrome pariétal ? Cochez une réponse exact",
+    "options": [
+      "Lyse costal",
+      "Opacité ronde pulmonair",
+      "Atélectasi",
+      "Cavern",
+      "Condensation pulmonair"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 45,
+    "question": "Quelle est la réponse exacte cité ci-dessous dans le syndrome parenchymateuse ? Cochez une réponse exat",
+    "options": [
+      "Epaississement de la paroi bronchiqu",
+      "Epanchement pleural.",
+      "Dilatation des bronches.",
+      "Image en ailes de papillon.",
+      "Emphysèm"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 46,
+    "question": "Tumeur médiastinale antérieure le plus fréquent (cochez une réponse plus exacte) :",
+    "options": [
+      "Thymom",
+      "Kyste bronchogéniqu",
+      "Tumeur vertébral.",
+      "Adénopathies.",
+      "Tératom"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 47,
+    "question": "Quel est le signe spécifique de radiographie standard pour la pneumothorax ? Cochez un",
+    "options": [
+      "Hyper clarté diffus",
+      "Disparition des vaisseaux à la périphérie de la paroi thoraciqu",
+      "Opacité à limite supérieure concave vers le haut.",
+      "Visibilité de la plèvre pariétal",
+      "Visibilité de la plèvre viscéral"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 48,
+    "question": "Quelle est la tension pour faire la radiographie standard du thorax ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ".120kv",
+      ". 140kv.",
+      ". 100kv.",
+      ". 90kv.",
+      ". 80kv."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 49,
+    "question": "La radiographie standard utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ".Ultra-sons",
+      ". Rayons X",
+      ". Protons hydrogènes.",
+      ".Gels.",
+      ". Radio-actifs."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 50,
+    "question": "Le scanner utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ". Rayons X.",
+      ". Ultra-sons.",
+      ". Protons hydrogènes.",
+      ". Gels.",
+      ". Radio-actifs."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 51,
+    "question": "L`IRM utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ". Rayons X.",
+      ". Ultra-sons.",
+      ". Protons hydrogènes",
+      ". Gels."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 52,
+    "question": "L`UIV utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ". Rayons X.",
+      ". Ultra-sons.",
+      ". Protons hydrogènes.",
+      ". Produit de contraste iodé",
+      ". Radio-actifs."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 53,
+    "question": "L`échographie utilise-t-elle ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ". Rayons X.",
+      ". Ultra-sons",
+      ". Protons hydrogènes.",
+      ". Gels.",
+      ". Radio-actifs."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 54,
+    "question": "Parmi des réponses cités ci-dessous, qui est juste en cas de l`absorption des rayons X ? cochez une réponse exacte :",
+    "options": [
+      ". Os",
+      ". Graisse",
+      ". Air",
+      ". Eau"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 55,
+    "question": "Quelle est la loi de tangence ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ".Bord d`une image est bien visible si le rayon X est tangentiel à ce bord",
+      ".Bord d`une image est bien visible si le rayon X n`est pas tangentiel à ce bord.",
+      ".Bord d`une image est bien visible si le rayon X est parallèle à ce bord.",
+      ".Bord d`une image est bien visible si le rayon X est angulaire à ce bord."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 56,
+    "question": "On parle la radiographie du thorax est trop dure car elle est trop pénetrée par des rayons X et elle est trop mou car elle n`est pas assez pénétrée par des rayons X. Cochez une réponse exacte ci- dessous :",
+    "options": [
+      ".On peut lire ce cliché.",
+      ".On ne nécessite pas refaire ce cliché.",
+      ".On ne peut pas lire ce cliché.",
+      ".On doit refaire ce cliché"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 57,
+    "question": "Cochez une réponse exacte citée ci-dessous :",
+    "options": [
+      ". Poumon gauche a 3 lobes.",
+      ". Poumon gauche a 2 lobes",
+      ". Poumon droit a 4 lobes.",
+      ". Poumon droit a 2lobes."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 58,
+    "question": "On dit que : le cliché de profil du thorax est inutile en cas de :(Cochez une réponse exacte ci- dessous)",
+    "options": [
+      ". Radiographie de face est anormale.",
+      ". Radiographie de face est strictement normale",
+      ". Radiographie de face présente la lésion.",
+      ".Radiographie de ¾ est normale."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 59,
+    "question": "On dit que le cliché de profil du thorax est indispensable pour : (Cochez une réponse exacte ci- dessous)",
+    "options": [
+      ".Différencier un nodule intra pulmonaire ou extra-pulmonaire",
+      ".Différencier un nodule pulmonaire et pleurésie.",
+      ".Différencier l`atélectasie d`un poumon.",
+      ".Différencier la pleurésie de grande abondance.",
+      ".Différencier la pneumonectomie d`un poumon."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 60,
+    "question": "Radiographie du thorax en position debout, on observe : (Cochez une réponse exacte ci-dessous)",
+    "options": [
+      ".Vaisseaux pulmonaires prédominant aux bases pulmonaires",
+      ".Vaisseaux pulmonaires n`est pas prédominant aux bases du poumon",
+      ".Vaisseaux pulmonaires prédominant aux sommets pulmonaires.",
+      ".Vaisseaux pulmonaires présentent le rapport de l` apex sur base pulmonaire est égal 1/1."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 61,
+    "question": "Pour la radiographie du thorax de face en position couchée, on observe (Cochez une réponse exacte ci-dessous) :",
+    "options": [
+      ".Vaisseaux pulmonaires montre un rapport apex pulmonaire sur base est égal 1/1",
+      ".Vaisseaux pulmonaires prédominant aux sommets.",
+      ".Vaisseaux pulmonaires prédominant aux bases pulmonaire.",
+      ".Vaisseaux pulmonaires montre un rapport apex pulmonaire sur base est égal 0,5 sur 1."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 62,
+    "question": "Radiographie de face du thorax normal, on voit généralement les vaisseaux pulmonaires s`arrêtent de la paroi thoracique (Cochez une réponse exacte ci-dessous) :",
+    "options": [
+      ".1,5 cm de la paroi thoracique",
+      ".3 cm de la paroi thoracique.",
+      ".5 cm de la paroi thoracique.",
+      ".à la paroi thoracique."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 63,
+    "question": "Qui est un unité anatomique du poumon ? Cochez une réponse exacte ci-dessous :",
+    "options": [
+      ".Lobule pulmonaire secondaire",
+      ".Lobule pulmonaire primaire.",
+      ".Acinus.",
+      ".Bronches.",
+      ".Vaisseux pulmonaires."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 64,
+    "question": "Cochez une réponse exacte cité ci-dessous avec les lignes médistinales:",
+    "options": [
+      ". Ligne médiastinale antérieure est constante.",
+      ". Ligne médistinale postérieure est constante.",
+      ". Ligne para-vertébrale est constante.",
+      ". Ligne para-aortique gauche est constante",
+      ". Ligne para-oesophagienne est constante."
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 65,
+    "question": "Pour le cliché en position couchée du thorax normal de face, on observe (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".Coeur est de taille normal.",
+      ".Coeur est de petite taille.",
+      ".Coeur est plus gande taille.",
+      ".Coeur est une cardiomégalie modérée"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 66,
+    "question": "Pour éliminer une lésion extra-thoracique, on doit faire absolument le chiché (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".Le chiché de profil et d`oblique.",
+      ".Le chiché de profil seul.",
+      ".Le chiché de face et de profil",
+      ".Le chiché de face seul."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 67,
+    "question": "Pour le cliché normal du thorax de face, on voit : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      ". Hile droit est un peu bas de 1,5 cm environ que hile gauche",
+      ". Hile droit est un peu haut que hile gauche.",
+      ". Hile droit est même niveau que hile gauche.",
+      ". Hile droit est plus bas que hile gauche.",
+      ". Hile droit est plus haut que hile gauche."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 68,
+    "question": "Pour le sujet situs inversus , on retrouve la poche à air gastrique : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      ". Au dessous de la coupole diaphragmatique gauche.",
+      ". Au dessus de la coupole diaphragmatique gauche.",
+      ". Au dessous de la coupole diaphragmatique droit",
+      ". Au dessus de la coupole diaphragmatique droite.",
+      ". Au milieu de la coupole diaphragmatique."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 69,
+    "question": "Dans le cliché thorax de face, on retrouve généralement la coupole diaphragmatique droit est (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      ".Plus haute que celle de la gauche.",
+      ".Plus basse que celle de la gauche.",
+      ".Plus haute environ 3cm que celle de la gauche",
+      ".Plus haute environ 5cm que celle de la gauche.",
+      ".Même niveau que celle de la gauche."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 70,
+    "question": "Dans le cliché du thorax de face, si l`épaisseur de la coupole diaphragmatique gauche épaisse plus de 2cm, on pense : (Cochez une réponse exacte cité ci-dessous)",
+    "options": [
+      ".Pleurésie sous pulmonaire gauche",
+      ".Pleurésie sous pulmonaire droite.",
+      ".Pleurésie scissurale gauche.",
+      ".Pleurésie scissurale droite.",
+      ".Pas de pleurésie."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 71,
+    "question": "Parmi des moyens d`explorations d`imagerie thoracique cités ci-dessous, quel est le premier choix dans la pathologie du thorax ? Cochez une réponse exacte cité ci-dessous :",
+    "options": [
+      ".Scanner.",
+      ".Radiographie",
+      ".IRM.",
+      ".Bromchographie.",
+      ".Echographie."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 72,
+    "question": "Dans la maladie du thorax, un malade peut atteindre : (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      ".Un syndrome ou plus",
+      ".Deux syndromes.",
+      ".Trois syndromes.",
+      ".Quadre syndromes.",
+      ".Cinq syndromes."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 73,
+    "question": "Pour éviter le problème d`agrandissement des structures thoraciques du radiothoracique, on doit faire : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".Cliché de face en AP.",
+      ".Cliché de face en PA",
+      ".Cliché oblique droit.",
+      ".Cliché de profil droit."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 74,
+    "question": "Pour visualiser le niveau hydro-aérique dans le cliché, la radiographie thoracique doit être : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".Debout",
+      ".Couchée.",
+      ".N`importe quoi de position.",
+      ".Oblique."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 75,
+    "question": "Dans le cliché du thorax de face, on retrouve généralement : (Cochez une réponse exacte cité ci- dessous) :",
+    "options": [
+      ".Coupole diaphragmatique droite est un peu haute que celle de la gauche environ 3cm",
+      ".Coupole diaphragmatique droite est un peu basse que celle de la gauche.",
+      ".Coupole diaphragmatique droite est un même niveau que celle de la gauche.",
+      ".Coupole diaphragmatique droite est plus haute que celle de la gauche."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 76,
+    "question": "Signe de la silhouette : deux images de même densité hydrique, s`il y a un effacement d`une image sur le bord du coeur, on pense à cettelésion est : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".Même plan dans le médiastin",
+      ".Même plan dans le thorax.",
+      ".Même plan dans la plèvre.",
+      ".Différente plan dans le médiastin."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 77,
+    "question": "Pour la maladie insuffisance mitrale à forme aiguë, on observe dans la radiographie standart du thorax une OAP, mais cochez une réponse exacte cité ci-dessous :",
+    "options": [
+      ".Une OAP à cœur normal",
+      ".Une OAP avec cardiomégalie.",
+      ".Une OAP avec hypertrophie du ventricule gauche.",
+      ".Une OAP avec petit bouton aortique.",
+      ".Une OAP avec insuffisance cardiaque globale."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 78,
+    "question": "Dans le cas d`une hypertension de l`artère pulmonaire montre une image cité ci-dessous dans la radiographie du thorax : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".Un gros artère pulmonaire plus de 2cm .",
+      ".Un petit artère pulmonaire moins de 1cm.",
+      ".Un artère pulmonaire de calibre normal.",
+      ".Un arc moyen gauche est convexe."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 79,
+    "question": "Dans la maladie rétrécissement mitrale évoluée montre des anomalies dans la radiographie thoracique de face commeci-dessous : (Cochez une réponse plus exacte)",
+    "options": [
+      ".Double bosses de l`arc moyen gauche.",
+      ".Arc moyen gauche convexe.",
+      ".Double arcs inférieur droit.",
+      ".Elargissement de la carène.",
+      ".Arc moyen gauche convexe, double arcs inférieur droit et élargissement de la carène"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 80,
+    "question": "Quelle est la tention du radiographie thoracique pour visualiser Les côtes du thorax ? (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".80kv",
+      ".90kv.",
+      ".100kv.",
+      ".125kv.",
+      ".175kv."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 81,
+    "question": "Combien des espaces claires du cliché thoracique ? (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".2.",
+      ".3.",
+      ".4",
+      ".5.",
+      ".6."
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 82,
+    "question": "Dans le cliché thoracique de face, quand on ne voit pas des ombres des seins, nous pençons : (Cochez une réponse exacte cité ci-dessous) :",
+    "options": [
+      ".Homme.",
+      ".Femme.",
+      ".Soit homme soit femme.",
+      ".Plupart l`homme que la femme"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 83,
+    "question": "Parmi les signes suivants quel est celui qui est le plus fiable pour différencier une collection pleurale purulente et un abcès pulmonaire ?",
+    "options": [
+      ". Présence d’air dans la collection.",
+      ". Angle de raccordement à la paroi",
+      ". Condensation alvéolaire associée",
+      ". Epaisseur de la paroi de la collection",
+      ". Refoulement du parenchyme pulmonaire en cas de collection pleurale."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 84,
+    "question": "Choississez une réponse exacte. Devant la pneumonie, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ". Condensation pulmonaire non rétractile",
+      ". Dilatation des bronches.",
+      ". Micronodules multiples.",
+      ". Cavernes.",
+      ". Niveau hydro-aérique."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 85,
+    "question": "Choississez une réponse exacte. Devant la broncho- pneumonie, on retrouve des images radiographique du thorax comme cités ci- dessous :",
+    "options": [
+      ". Condensation pulmonaire non rétractile.",
+      ". Foyers de condensations pulmonaires multiples bilatéraux",
+      ". Bronchectasie.",
+      ". Cavernes.",
+      ". Niveau hydro-aérique."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 86,
+    "question": "Choississez une réponse exacte. Devant la pneumonie lobaire, on retrouve des images radiographique du thorax comme cités ci- dessous :",
+    "options": [
+      ".Opacité alvéolaire multiple.",
+      ".Condensation pulmonaire d`un lobe",
+      ".Condensation pulmonaire d`un poumon.",
+      ".Opacité alvéolaire bilatérale.",
+      ".Opacité alvéolaire d`un segment pulmonaire."
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 87,
+    "question": "Choississez une réponse exacte. Devant la pneumopathie d`inhalation, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Opacité alvéolaire localisé à la base pulmonaire",
+      ".Condensation pulmonaire d`un lobe",
+      ".Condensation pulmonaire d`un poumon.",
+      ".Opacité alvéolaire bilatérale.",
+      ".Opacité alvéolaire d`un segment pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 88,
+    "question": "Choississez une réponse exacte. Devant la pneumopathie virale, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Opacités alvéolaires multiples bilatérales",
+      ".Condensation pulmonaire d`un lobe",
+      ".Opacité réticulaire.",
+      ".Pleurésie.",
+      ".Gros cœur avec opacité en ailes de papillons."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 89,
+    "question": "Choississez une réponse exacte. Devant la tuberculose pulmonaire primaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Opacité alvéolaire localisé à l`apex pulmonaire",
+      ".Condensation pulmonaire d`un lobe.",
+      ".Caverne.",
+      ".Cavité avec niveau hydro-aérique.",
+      ".Opacité nodulaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 90,
+    "question": "Choississez une réponse exacte. Devant la tuberculose pulmonaire post-primaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Condensation pulmonaire de l`apex avec une excavation",
+      ".Opacité réticulaire.",
+      ".Condensation pulmonaire rétractile d`un poumon.",
+      ".Dilatation des bronches.",
+      ".Opacité alvéolaire d`un segment pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 91,
+    "question": "Choississez une réponse exacte. Devant la miliaire tuberculeuse pulmonaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Opacités micronodulaires multiples des deux poumons",
+      ".Opacités réticulaires bilatérales.",
+      ".Condensation pulmonaire rétractile d`un poumon.",
+      ".Dilatation des bronches.",
+      ".Opacité macronodulaires bilatérales."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 92,
+    "question": "Choississez une réponse exacte. Devant la tuberculose pulmonaire non évolutive, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Condensation pulmonaire du sommet avec calcification marquée",
+      ".Opacité réticulaire.",
+      ".Condensation pulmonaire rétractile d`un poumon.",
+      ".Dilatation des bronches.",
+      ".Aspergillome."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 93,
+    "question": "Choississez une réponse exacte. Devant la caverne tuberculeuse pulmonaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Lésion située dans la région apicale avec bronche de drainage et entouré par des micronodules périphériques",
+      ".Lésion située dans la région basale avec bronche de drainage et entouré par des micronodules périphériques.",
+      ".Condensation pulmonaire rétractile d`un lobe supérieur.",
+      ".Dilatation des bronches du sommet.",
+      ".Opacité alvéolaire d`un segment apical du lobe inférieur pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 94,
+    "question": "Choississez une réponse exacte. Devant l`abcès pulmonaire, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Lésion située dans la région déclive, contours flou avec niveau hydro-aérique de diamètre identique face et profile",
+      ".Lésion située dans la région haute contours flou avec niveau hydro-aérique.",
+      ".Lésion située dans la région déclive, contours flou avec niveau hydro-aérique de diamètre non identique face et profile.",
+      ".Masse pulmonaire.",
+      ".Opacité nodulaire."
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 95,
+    "question": "Choississez une réponse exacte. Devant la tumeur excavée, on retrouve des images radiographique du thorax comme cités ci-dessous :",
+    "options": [
+      ".Lésion de bords nets en dedans et épais > 16mm avec séquestre possible",
+      ". Lésion de bords nets en dedans et mince < 10mm avec séquestre possible.",
+      ".Lésion de bords flou en dedans et épais > 16mm avec niveau hydro-aérique possible.",
+      ". Lésion de bords flou en dedans et mince < 10mm avec niveau hydro- aérique possible.",
+      ".Masse pulmonaire."
+    ],
+    "correctAnswerIndex": 0
+  }
+]
