@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "question": "Vous recevez le 12 février 2016 en consultation un homme âgé de 54 ans pour fièvre prolongée et dyspnée. Principal antécédent : diabète sucré de type 2 déséquilibré. Apparition de la fièvre, de la toux et d'une douleur thoracique fin décembre 2015. La fièvre persiste et se complique d'un hydropneumothorax droit pendant l'hospitalisation. État général altéré, amaigrissement. TA : 110/56 mmHg, pouls : 112/min, T : 38,5 °C, FR : 22/min, SpO2 : 93 %.\n\nQuel est le germe responsable de la mélioïdose ?",
+    "options": [
+      "Histoplasma capsulatum",
+      "Burkholderia pseudomallei",
+      "Pneumocystis jirovecii",
+      "Pseudomonas aeruginosa",
+      "Penicillium marneffei"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "Quel est le pays ou le continent connu comme hyperendémique de la mélioïdose dans le monde ?",
+    "options": [
+      "États-Unis",
+      "Union européenne",
+      "Argentine",
+      "Asie du Sud-Est",
+      "Amérique latine"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 3,
+    "question": "Quel facteur de risque ou comorbidité favorise la mélioïdose ?",
+    "options": [
+      "Insuffisance en insuline",
+      "Insuffisance cardiaque",
+      "Insuffisance hépatocellulaire",
+      "Insuffisance rénale aiguë",
+      "Insuffisance respiratoire"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Quel(s) facteur(s) de risque ou comorbidité(s) favorise(nt) la mélioïdose ?",
+    "options": [
+      "Insuffisance cardiaque chronique",
+      "Insuffisance hépatocellulaire",
+      "Insuffisance en Hb par thalassémie",
+      "Insuffisance vasculaire cérébrale",
+      "Insuffisance respiratoire chronique"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "Quel est le métier qui favorise le plus la mélioïdose ?",
+    "options": [
+      "Pêcheur",
+      "Femme de ménage",
+      "Électricien",
+      "Ouvrier",
+      "Cultivateur"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 6,
+    "question": "Quel est le signe clinique de la mélioïdose le plus vraisemblable ?",
+    "options": [
+      "Malaria-like",
+      "Mycobactériose-like",
+      "Mycoplasmose-like",
+      "Mononucléose-like",
+      "Myosite-like"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Quelle est l'antibiothérapie de choix pour le traitement intensif visant à diminuer la mortalité et la morbidité de la mélioïdose ?",
+    "options": [
+      "Ceftriaxone (Rocéphine)",
+      "Céfotaxime (Claforan)",
+      "Céfobactam (Sulbactam)",
+      "Ceftazidime (Fortum)",
+      "Céfalexine (Keforal)"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "Quelle est l'antibiothérapie de choix pour le traitement d'éradication visant à éviter la rechute de la mélioïdose ?",
+    "options": [
+      "Cotrimoxazole + doxycycline",
+      "Rifampicine + isoniazide",
+      "Amoxicilline + acide clavulanique",
+      "Lamivudine + ténofovir",
+      "Ceftriaxone + métronidazole"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
