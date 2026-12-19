@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "question": "What is the recrudescence of malaria?",
+    "options": [
+      "Parasites re-appear in blood circulation after remaining below microscopic detection level.",
+      "Usually in P. falciparum / P. malariae infections.",
+      "Parasites remain undetected in blood after infection within 28 days from primary attack.",
+      "Can occur in all malaria species.",
+      "All are true"
+    ],
+    "correctAnswerIndex": 4
+  },
+  {
+    "id": 2,
+    "question": "Reactivation of the dormant hypnozoite stage in liver cells occurs with which Plasmodium below?",
+    "options": [
+      "Plasmodium malariae",
+      "Plasmodium falciparum",
+      "Plasmodium ovale and Plasmodium vivax",
+      "Plasmodium vivax",
+      "Plasmodium knowlesi"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Regarding the cause of severe or complicated malaria, all are true, EXCEPT:",
+    "options": [
+      "The blood cells stick to the walls of small blood vessels",
+      "Sequestered red blood cells can breach the blood-brain barrier",
+      "The blockage of the microvasculature",
+      "Relapses after initial treatment due to the dormant stage in the liver",
+      "The parasite displays adhesive proteins on the surface of the infected blood cells"
+    ],
+    "correctAnswerIndex": 3
+  },
+  {
+    "id": 4,
+    "question": "Which stage is released in the salivary glands of the female Anopheles?",
+    "options": [
+      "The sporozoites",
+      "The oocysts",
+      "Ookinetes",
+      "Gametocytes",
+      "The zygotes"
+    ],
+    "correctAnswerIndex": 0
+  }
+]
